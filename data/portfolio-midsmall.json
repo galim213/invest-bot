@@ -1,6 +1,6 @@
 {
   "startingCapital": 300,
-  "cash": 15.808712279085334,
+  "cash": 13.977173293038241,
   "positions": {
     "CERT": {
       "shares": 3.9691688964096543,
@@ -11,11 +11,6 @@
       "shares": 0.14479838851280144,
       "avgCost": 100.41500091552734,
       "openedAt": "2026-11-03"
-    },
-    "MTN": {
-      "shares": 0.0635382129815841,
-      "avgCost": 160.1750030517578,
-      "openedAt": "2026-11-04"
     },
     "PVH": {
       "shares": 0.5615754418142761,
@@ -61,6 +56,11 @@
       "shares": 0.06076825159367008,
       "avgCost": 178.39999389648438,
       "openedAt": "2026-11-17"
+    },
+    "LCII": {
+      "shares": 0.09940288958282849,
+      "avgCost": 105.41999816894531,
+      "openedAt": "2026-11-30"
     }
   },
   "shorts": {},
@@ -353,6 +353,27 @@
       "usdAmount": 10.84105571341077,
       "fee": 0.005420527856705385,
       "reason": "Señal técnica de compra (score 65): Tendencia de corto plazo alcista: SMA20 (170.82) por encima de SMA50 (164.36). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 10.2%. RSI 62: zona neutral."
+    },
+    {
+      "date": "2026-11-30",
+      "action": "SELL",
+      "ticker": "MTN",
+      "shares": 0.0635382129815841,
+      "price": 136.25,
+      "usdAmount": 8.652752977981462,
+      "fee": 0.004328540759370417,
+      "realizedPnl": -1.524480480247008,
+      "reason": "Stop-loss: precio -14.9% desde el precio de entrada (umbral -12%)."
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "ticker": "LCII",
+      "shares": 0.09940288958282849,
+      "price": 105.41999816894531,
+      "usdAmount": 10.479052437809653,
+      "fee": 0.005239526218904826,
+      "reason": "Señal técnica de compra (score 68): Tendencia de corto plazo alcista: SMA20 (99.75) por encima de SMA50 (90.30). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 8.6%. RSI 63: zona neutral."
     }
   ],
   "dailySnapshots": [
@@ -523,6 +544,13 @@
       "cash": 15.808712279085334,
       "pnl": -33.775696935602014,
       "pnlPct": -11.258565645200672
+    },
+    {
+      "date": "2026-11-30",
+      "totalValue": 265.74408270387346,
+      "cash": 13.977173293038241,
+      "pnl": -34.25591729612654,
+      "pnlPct": -11.418639098708846
     }
   ],
   "createdAt": "2026-10-26T20:07:55.768Z"

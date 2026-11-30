@@ -1,50 +1,18 @@
 {
-  "date": "2026-11-27",
-  "generatedAt": "2026-11-27T20:07:18.208Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T20:07:22.160Z",
   "name": "global",
   "label": "Internacional (ADRs)",
   "universeLabel": "empresas internacionales en bolsas de EEUU",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-11-27",
-    "totalValue": 261.56365906568385,
+    "date": "2026-11-30",
+    "totalValue": 261.7466558525741,
     "cash": 14.281689550158468,
-    "pnl": -38.43634093431615,
-    "pnlPct": -12.81211364477205
+    "pnl": -38.25334414742588,
+    "pnlPct": -12.751114715808626
   },
-  "trades": [
-    {
-      "date": "2026-11-27",
-      "action": "SELL",
-      "ticker": "DAO",
-      "shares": 2.2644267528956243,
-      "price": 16.65999984741211,
-      "usdAmount": 37.70648668303814,
-      "fee": 0.0188626746788585,
-      "realizedPnl": -5.793149166942192,
-      "reason": "Stop-loss: precio -13.3% desde el precio de entrada (umbral -12%)."
-    },
-    {
-      "date": "2026-11-27",
-      "action": "BUY",
-      "ticker": "DMRA",
-      "shares": 0.9108222999261052,
-      "price": 26.06999969482422,
-      "usdAmount": 23.745137081112656,
-      "fee": 0.011872568540556329,
-      "reason": "Señal técnica de compra (score 73): Tendencia de corto plazo alcista: SMA20 (23.20) por encima de SMA50 (21.68). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 18.2%. RSI 62: zona neutral."
-    },
-    {
-      "date": "2026-11-27",
-      "action": "BUY",
-      "ticker": "ALC",
-      "shares": 0.2648394508812035,
-      "price": 78.58999633789062,
-      "usdAmount": 20.813731474882747,
-      "fee": 0.010406865737441373,
-      "reason": "Señal técnica de compra (score 70): Tendencia de corto plazo alcista: SMA20 (74.71) por encima de SMA50 (69.43). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 9.4%. RSI 64: zona neutral."
-    }
-  ],
+  "trades": [],
   "positions": [
     {
       "ticker": "MTC",
@@ -282,6 +250,13 @@
       "cash": 14.281689550158468,
       "pnl": -38.43634093431615,
       "pnlPct": -12.81211364477205
+    },
+    {
+      "date": "2026-11-30",
+      "totalValue": 261.7466558525741,
+      "cash": 14.281689550158468,
+      "pnl": -38.25334414742588,
+      "pnlPct": -12.751114715808626
     }
   ]
 }

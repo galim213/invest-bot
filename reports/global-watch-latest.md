@@ -1,4 +1,4 @@
-# Seguimiento global — empresas internacionales en bolsas de EEUU (candidatos, sin operar) — 2026-11-27
+# Seguimiento global — empresas internacionales en bolsas de EEUU (candidatos, sin operar) — 2026-11-30
 
 > 🌍 **Solo seguimiento — el satellite NO compra ni vende nada de esta lista todavía.** Empresas domiciliadas fuera de EEUU que cotizan en NYSE/Nasdaq/AMEX (ADRs y similares), >= $500M de market cap. Mismo motor técnico, sin validación histórica posible (no hay dataset point-in-time gratuito) — ver GRADUATION_CRITERIA.md. Riesgo adicional a tener en cuenta: algunas ADRs (sobre todo chinas) tuvieron casos históricos de fraude contable o deslisting forzado — no es lo mismo que una empresa del S&P 500. No es asesoría financiera real.
 
@@ -8,51 +8,51 @@ _541 empresas evaluadas hoy._
 
 | Ticker | País | Sector | Score | Señal | Precio | Motivo principal |
 |---|---|---|---|---|---|---|
-| DMRA | Denmark | Health Care | 73 | BUY | $26.07 | Tendencia de corto plazo alcista: SMA20 (23.20) por encima de SMA50 (21.68). |
-| GMAB | Denmark | Health Care | 72 | BUY | $57.75 | Tendencia de corto plazo alcista: SMA20 (53.83) por encima de SMA50 (44.76). |
-| ALC | Switzerland | Health Care | 70 | BUY | $78.59 | Tendencia de corto plazo alcista: SMA20 (74.71) por encima de SMA50 (69.43). |
-| TU | Canada | Telecommunications | 69 | BUY | $10.79 | Tendencia de corto plazo alcista: SMA20 (9.55) por encima de SMA50 (8.82). |
-| PLBL | Indonesia | Consumer Discretionary | 68 | BUY | $8.23 | Tendencia de corto plazo alcista: SMA20 (6.91) por encima de SMA50 (6.11). |
-| HLF | Cayman Islands | Health Care | 67 | BUY | $17.77 | Tendencia de corto plazo alcista: SMA20 (15.50) por encima de SMA50 (14.02). |
-| CRTO | France | Consumer Discretionary | 66 | BUY | $19.57 | Tendencia de corto plazo alcista: SMA20 (17.33) por encima de SMA50 (16.15). |
-| SNY | France | Health Care | 66 | BUY | $53.34 | Tendencia de corto plazo alcista: SMA20 (48.01) por encima de SMA50 (43.78). |
-| DCBO | Canada | Technology | 65 | BUY | $32.86 | Tendencia de corto plazo alcista: SMA20 (29.28) por encima de SMA50 (26.14). |
-| ATAT | China | Consumer Discretionary | 64 | BUY | $40.92 | Tendencia de corto plazo alcista: SMA20 (36.66) por encima de SMA50 (33.93). |
-| BIP | Bermuda | Consumer Discretionary | 63 | BUY | $45.88 | Tendencia de corto plazo alcista: SMA20 (40.63) por encima de SMA50 (38.08). |
-| JHX | Ireland | Industrials | 63 | BUY | $29.04 | Tendencia de corto plazo alcista: SMA20 (27.97) por encima de SMA50 (26.64). |
-| STN | Canada | Consumer Discretionary | 63 | BUY | $87.41 | Tendencia de corto plazo alcista: SMA20 (80.36) por encima de SMA50 (73.52). |
-| BSP | Italy | Technology | 62 | BUY | $45.03 | Tendencia de corto plazo alcista: SMA20 (43.21) por encima de SMA50 (41.36). |
-| HTHT | China | Consumer Discretionary | 62 | BUY | $52.59 | Tendencia de corto plazo alcista: SMA20 (50.94) por encima de SMA50 (46.88). |
-| TGLS | Colombia | Consumer Discretionary | 62 | HOLD | $59.35 | Tendencia de corto plazo alcista: SMA20 (46.82) por encima de SMA50 (40.81). |
-| INFY | India | Technology | 61 | BUY | $13.07 | Tendencia de corto plazo alcista: SMA20 (12.35) por encima de SMA50 (11.78). |
+| GMAB | Denmark | Health Care | 77 | BUY | $57.33 | Tendencia de corto plazo alcista: SMA20 (53.84) por encima de SMA50 (45.21). |
+| DMRA | Denmark | Health Care | 76 | BUY | $25.50 | Tendencia de corto plazo alcista: SMA20 (23.40) por encima de SMA50 (21.74). |
+| HLF | Cayman Islands | Health Care | 69 | BUY | $17.67 | Tendencia de corto plazo alcista: SMA20 (15.73) por encima de SMA50 (14.14). |
+| TGLS | Colombia | Consumer Discretionary | 69 | BUY | $56.43 | Tendencia de corto plazo alcista: SMA20 (47.71) por encima de SMA50 (41.23). |
+| VCRE | Sweden | Health Care | 68 | BUY | $11.57 | Tendencia de corto plazo alcista: SMA20 (10.40) por encima de SMA50 (9.80). |
+| SNY | France | Health Care | 67 | BUY | $53.65 | Tendencia de corto plazo alcista: SMA20 (48.48) por encima de SMA50 (44.00). |
+| CPA | Panama | Consumer Discretionary | 66 | BUY | $151.98 | Tendencia de corto plazo alcista: SMA20 (143.17) por encima de SMA50 (137.15). |
+| ICLR | Ireland | Health Care | 66 | BUY | $202.82 | Tendencia de corto plazo alcista: SMA20 (199.07) por encima de SMA50 (184.80). |
+| JHX | Ireland | Industrials | 65 | BUY | $28.77 | Tendencia de corto plazo alcista: SMA20 (28.05) por encima de SMA50 (26.70). |
+| PLBL | Indonesia | Consumer Discretionary | 65 | BUY | $7.82 | Tendencia de corto plazo alcista: SMA20 (7.04) por encima de SMA50 (6.16). |
+| DCBO | Canada | Technology | 63 | BUY | $32.15 | Tendencia de corto plazo alcista: SMA20 (29.51) por encima de SMA50 (26.35). |
+| BIP | Bermuda | Consumer Discretionary | 62 | HOLD | $46.82 | Tendencia de corto plazo alcista: SMA20 (41.10) por encima de SMA50 (38.30). |
+| RDWR | Israel | Consumer Discretionary | 62 | BUY | $37.75 | Tendencia de corto plazo alcista: SMA20 (33.03) por encima de SMA50 (31.58). |
+| CRTO | France | Consumer Discretionary | 61 | BUY | $19.31 | Tendencia de corto plazo alcista: SMA20 (17.56) por encima de SMA50 (16.21). |
 | MGRT | Hong Kong | Technology | 61 | HOLD | $154.87 | Tendencia de corto plazo alcista: SMA20 (126.21) por encima de SMA50 (117.29). |
-| CHKP | Israel | Technology | 60 | HOLD | $168.57 | Tendencia de corto plazo alcista: SMA20 (150.85) por encima de SMA50 (143.62). |
-| HDB | India | Finance | 60 | HOLD | $28.53 | Tendencia de corto plazo alcista: SMA20 (25.77) por encima de SMA50 (23.86). |
+| QGEN | Netherlands | Health Care | 61 | BUY | $49.24 | Tendencia de corto plazo alcista: SMA20 (49.95) por encima de SMA50 (47.84). |
+| CHKP | Israel | Technology | 60 | HOLD | $170.04 | Tendencia de corto plazo alcista: SMA20 (151.74) por encima de SMA50 (144.36). |
+| HDB | India | Finance | 60 | HOLD | $28.77 | Tendencia de corto plazo alcista: SMA20 (26.10) por encima de SMA50 (23.97). |
+| ATAT | China | Consumer Discretionary | 58 | BUY | $40.51 | Tendencia de corto plazo alcista: SMA20 (37.08) por encima de SMA50 (34.10). |
+| BEP | Canada | Utilities | 58 | BUY | $32.57 | Tendencia de corto plazo alcista: SMA20 (30.42) por encima de SMA50 (29.41). |
 
 ## Las más bajistas (score más bajo)
 
 | Ticker | País | Sector | Score | Señal | Precio | Motivo principal |
 |---|---|---|---|---|---|---|
-| QURE | Netherlands | Health Care | -80 | SELL | $22.26 | Tendencia de corto plazo bajista: SMA20 (22.28) por debajo de SMA50 (25.30). |
-| ASX | Taiwan | Technology | -80 | SELL | $31.34 | Tendencia de corto plazo bajista: SMA20 (33.60) por debajo de SMA50 (39.67). |
-| UMC | Taiwan | Technology | -79 | SELL | $13.44 | Tendencia de corto plazo bajista: SMA20 (14.61) por debajo de SMA50 (19.23). |
-| STM | Switzerland | Technology | -79 | SELL | $41.01 | Tendencia de corto plazo bajista: SMA20 (43.94) por debajo de SMA50 (47.91). |
-| CLS | Canada | Technology | -79 | SELL | $203.24 | Tendencia de corto plazo bajista: SMA20 (228.65) por debajo de SMA50 (291.99). |
-| ARM | United Kingdom | Technology | -79 | SELL | $171.55 | Tendencia de corto plazo bajista: SMA20 (182.09) por debajo de SMA50 (233.25). |
-| TSEM | Israel | Technology | -78 | SELL | $129.89 | Tendencia de corto plazo bajista: SMA20 (141.14) por debajo de SMA50 (185.80). |
-| IMOS | Taiwan | Technology | -78 | SELL | $41.58 | Tendencia de corto plazo bajista: SMA20 (46.03) por debajo de SMA50 (59.16). |
-| GSM | United Kingdom | Basic Materials | -78 | SELL | $2.47 | Tendencia de corto plazo bajista: SMA20 (2.78) por debajo de SMA50 (3.58). |
-| AGBK | Cayman Islands | Finance | -78 | SELL | $5.88 | Tendencia de corto plazo bajista: SMA20 (5.42) por debajo de SMA50 (5.97). |
-| TSM | Taiwan | Technology | -77 | SELL | $353.34 | Tendencia de corto plazo bajista: SMA20 (375.58) por debajo de SMA50 (416.72). |
-| SIMO | Taiwan | Technology | -77 | SELL | $150.04 | Tendencia de corto plazo bajista: SMA20 (164.00) por debajo de SMA50 (213.88). |
-| HIMX | Taiwan | Technology | -77 | SELL | $7.98 | Tendencia de corto plazo bajista: SMA20 (8.55) por debajo de SMA50 (11.32). |
-| EPRX | Canada | Health Care | -77 | SELL | $6.34 | Tendencia de corto plazo bajista: SMA20 (6.82) por debajo de SMA50 (7.29). |
-| BLSH | Cayman Islands | Finance | -77 | SELL | $19.92 | Tendencia de corto plazo bajista: SMA20 (21.35) por debajo de SMA50 (28.30). |
-| OPRA | Norway | Technology | -76 | SELL | $14.01 | Tendencia de corto plazo bajista: SMA20 (14.67) por debajo de SMA50 (16.49). |
-| ANL | Cayman Islands | Health Care | -76 | SELL | $9.31 | Tendencia de corto plazo bajista: SMA20 (9.70) por debajo de SMA50 (11.94). |
-| NOK | Finland | Technology | -75 | SELL | $7.58 | Tendencia de corto plazo bajista: SMA20 (7.85) por debajo de SMA50 (9.04). |
-| HDL | Singapore | Consumer Discretionary | -75 | SELL | $9.73 | Tendencia de corto plazo bajista: SMA20 (10.19) por debajo de SMA50 (10.72). |
-| HBM | Canada | Basic Materials | -75 | SELL | $18.61 | Tendencia de corto plazo bajista: SMA20 (19.98) por debajo de SMA50 (23.16). |
+| GSM | United Kingdom | Basic Materials | -79 | SELL | $2.58 | Tendencia de corto plazo bajista: SMA20 (2.71) por debajo de SMA50 (3.54). |
+| UMC | Taiwan | Technology | -77 | SELL | $13.87 | Tendencia de corto plazo bajista: SMA20 (14.47) por debajo de SMA50 (19.01). |
+| STM | Switzerland | Technology | -77 | SELL | $42.04 | Tendencia de corto plazo bajista: SMA20 (43.71) por debajo de SMA50 (47.75). |
+| OBE | Canada | Energy | -76 | SELL | $8.78 | Tendencia de corto plazo bajista: SMA20 (9.16) por debajo de SMA50 (10.42). |
+| CLS | Canada | Technology | -76 | SELL | $218.82 | Tendencia de corto plazo bajista: SMA20 (226.31) por debajo de SMA50 (289.72). |
+| ARM | United Kingdom | Technology | -76 | SELL | $171.86 | Tendencia de corto plazo bajista: SMA20 (180.38) por debajo de SMA50 (231.18). |
+| IMOS | Taiwan | Technology | -75 | SELL | $44.64 | Tendencia de corto plazo bajista: SMA20 (45.54) por debajo de SMA50 (58.83). |
+| CRESY | Argentina | Finance | -75 | SELL | $8.49 | Tendencia de corto plazo bajista: SMA20 (8.84) por debajo de SMA50 (10.00). |
+| QURE | Netherlands | Health Care | -74 | SELL | $21.65 | Tendencia de corto plazo bajista: SMA20 (22.12) por debajo de SMA50 (24.85). |
+| EPRX | Canada | Health Care | -74 | SELL | $6.51 | Tendencia de corto plazo bajista: SMA20 (6.80) por debajo de SMA50 (7.25). |
+| PICS | Brazil | Finance | -73 | SELL | $5.84 | Tendencia de corto plazo bajista: SMA20 (6.20) por debajo de SMA50 (8.98). |
+| HDL | Singapore | Consumer Discretionary | -73 | SELL | $9.20 | Tendencia de corto plazo bajista: SMA20 (10.15) por debajo de SMA50 (10.68). |
+| STVN | Italy | Health Care | -72 | SELL | $14.97 | Tendencia de corto plazo bajista: SMA20 (14.96) por debajo de SMA50 (17.97). |
+| POET | Canada | Technology | -72 | SELL | $4.09 | Tendencia de corto plazo bajista: SMA20 (4.51) por debajo de SMA50 (5.81). |
+| BLSH | Cayman Islands | Finance | -72 | SELL | $18.93 | Tendencia de corto plazo bajista: SMA20 (21.11) por debajo de SMA50 (27.91). |
+| ALM | Canada | Basic Materials | -72 | SELL | $7.39 | Tendencia de corto plazo bajista: SMA20 (7.83) por debajo de SMA50 (9.93). |
+| XPRO | Cayman Islands | Energy | -71 | SELL | $12.29 | Tendencia de corto plazo bajista: SMA20 (12.90) por debajo de SMA50 (15.02). |
+| TSM | Taiwan | Technology | -71 | SELL | $366.26 | Tendencia de corto plazo bajista: SMA20 (373.58) por debajo de SMA50 (415.36). |
+| SA | Canada | Basic Materials | -71 | SELL | $21.06 | Tendencia de corto plazo bajista: SMA20 (23.18) por debajo de SMA50 (25.65). |
+| RIG | Switzerland | Energy | -71 | SELL | $5.14 | Tendencia de corto plazo bajista: SMA20 (5.20) por debajo de SMA50 (5.52). |
 
 ---
-_Generado automáticamente el 2026-11-27T20:07:18.185Z. Fuente del universo: screener público de Nasdaq (api.nasdaq.com), filtrado por país != EEUU y market cap >= $500M. No genera trades._
+_Generado automáticamente el 2026-11-30T20:07:22.128Z. Fuente del universo: screener público de Nasdaq (api.nasdaq.com), filtrado por país != EEUU y market cap >= $500M. No genera trades._

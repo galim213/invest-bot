@@ -1,0 +1,243 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T20:07:22.312Z",
+  "otherMarkets": [
+    {
+      "ticker": "ETH-USD",
+      "name": "Ethereum",
+      "category": "Cripto",
+      "lastClose": 1621.02001953125,
+      "momentum1m": -0.23949278275604316,
+      "momentum3m": -0.3970919441191408
+    },
+    {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin",
+      "category": "Cripto",
+      "lastClose": 57988.890625,
+      "momentum1m": -0.22910843497622646,
+      "momentum3m": -0.30554396971501824
+    },
+    {
+      "ticker": "VYM",
+      "name": "Alto dividendo EEUU (ETF)",
+      "category": "ETF — dividendos",
+      "lastClose": 160.77499389648438,
+      "momentum1m": -0.024542004902216738,
+      "momentum3m": -0.018886930572554254
+    },
+    {
+      "ticker": "SCHD",
+      "name": "Dividendo de calidad EEUU (ETF)",
+      "category": "ETF — dividendos",
+      "lastClose": 35.53499984741211,
+      "momentum1m": -0.002106171346642745,
+      "momentum3m": 0.018486685842563758
+    },
+    {
+      "ticker": "VXUS",
+      "name": "Resto del mundo ex-EEUU (ETF, un solo fondo)",
+      "category": "ETF — internacional",
+      "lastClose": 80.13500213623047,
+      "momentum1m": -0.042020314710466536,
+      "momentum3m": -0.08228352706945362
+    },
+    {
+      "ticker": "VEA",
+      "name": "Mercados desarrollados ex-EEUU (ETF)",
+      "category": "ETF — internacional",
+      "lastClose": 67.12169647216797,
+      "momentum1m": -0.04751390223548726,
+      "momentum3m": -0.07951593310991999
+    },
+    {
+      "ticker": "VWO",
+      "name": "Mercados emergentes (ETF)",
+      "category": "ETF — internacional",
+      "lastClose": 55.060001373291016,
+      "momentum1m": -0.02720843007679943,
+      "momentum3m": -0.09021809390571861
+    },
+    {
+      "ticker": "QQQ",
+      "name": "Nasdaq-100 (ETF, cargado a tecnología)",
+      "category": "ETF — mercado amplio EEUU",
+      "lastClose": 658.47998046875,
+      "momentum1m": -0.07948673952535172,
+      "momentum3m": -0.08131038074505875
+    },
+    {
+      "ticker": "VTI",
+      "name": "Mercado total EEUU (ETF, ~3600 empresas)",
+      "category": "ETF — mercado amplio EEUU",
+      "lastClose": 361.45001220703125,
+      "momentum1m": -0.04438974846879597,
+      "momentum3m": -0.044162321721535225
+    },
+    {
+      "ticker": "BND",
+      "name": "Bonos EEUU diversificados (ETF)",
+      "category": "ETF — renta fija diversificada",
+      "lastClose": 71.41010284423828,
+      "momentum1m": 0.0004217650879619629,
+      "momentum3m": -0.011488026634445217
+    },
+    {
+      "ticker": "EURUSD=X",
+      "name": "EUR/USD",
+      "category": "Forex",
+      "lastClose": 1.0892059803009033,
+      "momentum1m": -0.025999334599534348,
+      "momentum3m": -0.06066875363034013
+    },
+    {
+      "ticker": "USDCLP=X",
+      "name": "USD/CLP",
+      "category": "Forex — relevante para Chile",
+      "lastClose": 1034.3800048828125,
+      "momentum1m": 0.047081103784418196,
+      "momentum3m": 0.1055320301488774
+    },
+    {
+      "ticker": "DBC",
+      "name": "Canasta amplia de commodities (ETF)",
+      "category": "Materias primas — diversificado",
+      "lastClose": 29.379899978637695,
+      "momentum1m": -0.12870999658804078,
+      "momentum3m": -0.06134502572605086
+    },
+    {
+      "ticker": "NG=F",
+      "name": "Gas natural (futuro)",
+      "category": "Materias primas — energía",
+      "lastClose": 3.381999969482422,
+      "momentum1m": 0.14566398405373787,
+      "momentum3m": 0.1522998417095563
+    },
+    {
+      "ticker": "CL=F",
+      "name": "Petróleo WTI (futuro)",
+      "category": "Materias primas — energía",
+      "lastClose": 82.55000305175781,
+      "momentum1m": -0.19068624459060968,
+      "momentum3m": -0.03743002570561445
+    },
+    {
+      "ticker": "GC=F",
+      "name": "Oro (futuro)",
+      "category": "Materias primas — metales",
+      "lastClose": 3658.300048828125,
+      "momentum1m": -0.09254846022561904,
+      "momentum3m": -0.18368848625948342
+    },
+    {
+      "ticker": "SI=F",
+      "name": "Plata (futuro)",
+      "category": "Materias primas — metales",
+      "lastClose": 43.30500030517578,
+      "momentum1m": -0.17025926433232239,
+      "momentum3m": -0.3460533687784132
+    },
+    {
+      "ticker": "HG=F",
+      "name": "Cobre (futuro)",
+      "category": "Materias primas — metales",
+      "lastClose": 5.558000087738037,
+      "momentum1m": -0.15544746795550612,
+      "momentum3m": -0.1570486127282505
+    },
+    {
+      "ticker": "VNQ",
+      "name": "REITs — bienes raíces EEUU (ETF)",
+      "category": "Real estate",
+      "lastClose": 95.95999908447266,
+      "momentum1m": 0.022264794681352295,
+      "momentum3m": -0.004977222571362209
+    },
+    {
+      "ticker": "IEF",
+      "name": "Bonos del Tesoro EEUU 7-10 años (ETF)",
+      "category": "Renta fija",
+      "lastClose": 91.66449737548828,
+      "momentum1m": 0.004542436991652397,
+      "momentum3m": -0.011596943207407735
+    },
+    {
+      "ticker": "TLT",
+      "name": "Bonos del Tesoro EEUU 20+ años (ETF)",
+      "category": "Renta fija",
+      "lastClose": 81.57499694824219,
+      "momentum1m": 0.001043061562165617,
+      "momentum3m": -0.011451766035713
+    }
+  ],
+  "techniques": [
+    {
+      "id": "short-selling",
+      "name": "Venta en corto (short selling)",
+      "riskLevel": "ALTO",
+      "howItWorks": "Pedís prestadas acciones que no tenés, las vendés al precio actual, y más adelante las recomprás para devolverlas. Ganás si el precio bajó entre la venta y la recompra; perdés si subió. Necesita una cuenta de margen: el bróker exige dejar una fracción del valor de la posición como colateral (Reg T en EEUU: ~50%) y puede forzar el cierre (margin call) si la posición se mueve mucho en contra.",
+      "example": "Shorteás 10 acciones a $100 (recibís $1000). Si bajan a $80, recomprás por $800 y ganás $200 menos comisiones. Si en cambio suben a $150, recomprás por $1500 y perdés $500 — el doble de lo que habrías perdido comprando 10 acciones y que cayeran un 50%.",
+      "risks": [
+        "Pérdida sin techo: una acción puede subir indefinidamente (a diferencia de comprar, donde lo máximo que perdés es el 100% invertido).",
+        "Short squeeze: si muchos shorteistas cubren al mismo tiempo porque el precio sube, la propia carrera por recomprar empuja el precio más arriba todavía.",
+        "Costo de mantener la posición (borrow fee) y tenés que pagar los dividendos que reparta la acción mientras la tengas shorteada.",
+        "Un bróker puede prohibir temporalmente el short selling en una acción (circuit breakers regulatorios) justo cuando más necesitarías cerrar la posición."
+      ],
+      "whenAProUsesIt": "Convicción bajista fuerte sobre un nombre específico (no solo 'el mercado puede bajar'), o para cubrir (hedge) una cartera larga sin vender las posiciones de largo plazo.",
+      "implementedInBot": {
+        "status": "Implementado en el motor del satellite (lib/portfolio.js: shortSell/coverShort, lib/decide.js), con stop obligatorio (no opcional, dado el riesgo sin techo) y tamaño de posición más chico que las compras largas. Apagado en producción (ALLOW_SHORTING_IN_PRODUCTION=false en config.js) hasta validarlo fuera de muestra con validate.js — ver GRADUATION_CRITERIA.md para el resultado.",
+        "simulatedInPaperBot": true
+      }
+    },
+    {
+      "id": "options-basics",
+      "name": "Opciones: conceptos base (call y put)",
+      "riskLevel": "MEDIO-ALTO",
+      "howItWorks": "Una opción es un contrato que da el derecho (no la obligación) de comprar (call) o vender (put) 100 acciones a un precio fijo (strike) antes de una fecha (vencimiento). El comprador paga una prima; el vendedor la cobra pero asume la obligación si el comprador ejerce.",
+      "example": "Call de AAPL, strike $200, vencimiento en 30 días, prima $3/acción ($300 por el contrato de 100 acciones). Si AAPL sube a $220, el call vale al menos $20/acción — ganaste $17 netos de la prima pagada. Si AAPL se queda en $190, el call vence sin valor y perdés toda la prima ($300).",
+      "risks": [
+        "Comprar opciones: podés perder el 100% de la prima pagada si el precio no se mueve como esperabas antes del vencimiento — el tiempo juega en contra (decay).",
+        "Vender opciones 'descubiertas' (sin tener el activo subyacente o el colateral): riesgo potencialmente ilimitado, similar o peor al short selling.",
+        "Requiere entender griegas básicas (delta, theta) para no subestimar cuánto valor se pierde solo por el paso del tiempo."
+      ],
+      "whenAProUsesIt": "Base para estrategias más acotadas en riesgo como covered call o protective put (ver abajo) — rara vez se compran/venden opciones sueltas sin un objetivo de hedge o de generar ingreso.",
+      "implementedInBot": {
+        "status": "No implementado todavía. Requiere un modelo de pricing (Black-Scholes con volatilidad histórica, ya que no hay datos gratuitos de cadenas de opciones en vivo) y lógica de vencimiento/ejercicio día por día en el motor de simulación — más trabajo que shorts, queda como próximo paso.",
+        "simulatedInPaperBot": false
+      }
+    },
+    {
+      "id": "covered-call",
+      "name": "Covered call (venta de call cubierta)",
+      "riskLevel": "BAJO-MEDIO",
+      "howItWorks": "Tenés 100+ acciones de algo y vendés una call contra ellas. Cobrás la prima ahora mismo. Si el precio se queda por debajo del strike, te quedás con las acciones Y la prima (ingreso extra). Si sube por encima del strike, te las 'llaman' (assignment): vendés tus acciones al strike, perdiendo la suba por encima de ese precio, pero quedándote con la prima.",
+      "example": "Tenés 100 acciones de JNJ a $160. Vendés un call strike $170 a 30 días por $2/acción ($200). Si JNJ cierra en $165: te quedás con las acciones y los $200 (ingreso extra de ~1.25% en 30 días). Si cierra en $185: te las llaman a $170 — vendiste $15 más bajo de lo que hubieras podido, pero igual ganaste $10/acción + la prima de $2.",
+      "risks": [
+        "Limita la ganancia si la acción sube fuerte por encima del strike — 'cap' en el upside.",
+        "No protege de una caída: si la acción se desploma, seguís teniendo toda la pérdida de las acciones, solo amortiguada levemente por la prima cobrada."
+      ],
+      "whenAProUsesIt": "Generar ingreso extra (yield enhancement) sobre posiciones de largo plazo en las que no esperás una suba explosiva en el corto plazo — calza natural con el sleeve core de este bot (acciones con dividendo, buy & hold).",
+      "implementedInBot": {
+        "status": "No implementado todavía (mismo motivo que options-basics: necesita modelo de pricing). Es el candidato más natural para el core (JNJ, PG, KO, XOM, etc. — posiciones que ya se mantienen a largo plazo sin tradearse).",
+        "simulatedInPaperBot": false
+      }
+    },
+    {
+      "id": "protective-put",
+      "name": "Protective put (compra de put como seguro)",
+      "riskLevel": "BAJO-MEDIO",
+      "howItWorks": "Tenés acciones y comprás una put sobre ellas como seguro. Si el precio cae por debajo del strike, la put gana valor y compensa gran parte de la pérdida de las acciones. Si el precio sube o se mantiene, la put vence sin valor y perdiste solo la prima — como pagar un seguro que no usaste.",
+      "example": "Tenés 100 acciones de XOM a $120. Comprás una put strike $110 a 60 días por $3/acción ($300). Si XOM cae a $95: sin la put perderías $2500; con la put, la put vale al menos $15/acción ($1500), así que la pérdida neta es mucho menor. Si XOM sube a $130, perdiste los $300 de prima, pero tus acciones ganaron $1000.",
+      "risks": [
+        "Cuesta la prima siempre, se use o no — en mercados que suben la mayoría del tiempo, comprar seguro todos los meses erosiona el retorno.",
+        "Solo protege hasta donde alcance el tamaño/duración del put comprado — no es una garantía permanente."
+      ],
+      "whenAProUsesIt": "Proteger ganancias no realizadas antes de un evento con incertidumbre alta (resultados trimestrales, una decisión regulatoria) sin tener que vender la posición y pagar impuestos por la ganancia.",
+      "implementedInBot": {
+        "status": "No implementado todavía (mismo motivo: necesita modelo de pricing). Candidato natural para posiciones del satellite con ganancia no realizada grande antes de resultados.",
+        "simulatedInPaperBot": false
+      }
+    }
+  ]
+}
