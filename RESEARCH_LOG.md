@@ -408,3 +408,9 @@ Bitácora fechada de la rutina de investigación y mejora continua: qué se inve
 **Estado revisado:** `node track-record.js`: 110 entradas, 17 tickers únicos; la más vieja es del 2026-11-18 (hace 12 días) → sin 30+ días, sin lectura todavía (primera con sentido ~2026-12-18). `npm test`: 193/193 en verde.
 
 **Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
+
+## 2026-12-01
+
+**Estado revisado:** `node track-record.js`: 126 entradas, 17 tickers únicos; la más vieja es del 2026-11-18 (hace 13 días) → sin 30+ días, sin lectura todavía (primera con sentido ~2026-12-18). `npm test`: 193/193 en verde.
+
+**Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
