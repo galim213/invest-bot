@@ -1,4 +1,4 @@
-# Seguimiento S&P SmallCap 600 (candidatos, sin operar) — 2026-11-30
+# Seguimiento S&P SmallCap 600 (candidatos, sin operar) — 2026-12-01
 
 > 🔭 **Solo seguimiento — el satellite NO compra ni vende nada de esta lista todavía.** El motor técnico puntúa estas 600 empresas igual que el S&P 500, pero no hay dataset gratuito de membresía histórica para validar esto con `validate.js` (a diferencia del S&P 500). Hasta tener esa validación o un track record real en papel, esto es contexto — ver GRADUATION_CRITERIA.md. No es asesoría financiera real.
 
@@ -8,51 +8,51 @@ _602 empresas evaluadas hoy._
 
 | Ticker | Sector | Score | Señal | Precio | Motivo principal |
 |---|---|---|---|---|---|
-| CWK | Real Estate | 74 | BUY | $14.30 | Tendencia de corto plazo alcista: SMA20 (13.69) por encima de SMA50 (12.65). |
-| AMTM | Industrials | 73 | BUY | $24.05 | Tendencia de corto plazo alcista: SMA20 (22.30) por encima de SMA50 (20.71). |
-| KSS | Consumer Discretionary | 73 | BUY | $28.21 | Tendencia de corto plazo alcista: SMA20 (24.34) por encima de SMA50 (22.18). |
-| TENB | Information Technology | 73 | BUY | $49.55 | Tendencia de corto plazo alcista: SMA20 (44.12) por encima de SMA50 (41.73). |
-| TRUP | Financials | 73 | BUY | $38.02 | Tendencia de corto plazo alcista: SMA20 (35.20) por encima de SMA50 (29.85). |
-| CVCO | Consumer Discretionary | 72 | BUY | $711.15 | Tendencia de corto plazo alcista: SMA20 (660.91) por encima de SMA50 (591.72). |
-| PENN | Consumer Discretionary | 71 | BUY | $18.82 | Tendencia de corto plazo alcista: SMA20 (18.04) por encima de SMA50 (16.34). |
-| COTY | Consumer Staples | 70 | BUY | $4.34 | Tendencia de corto plazo alcista: SMA20 (4.03) por encima de SMA50 (3.37). |
-| PRG | Financials | 69 | BUY | $42.81 | Tendencia de corto plazo alcista: SMA20 (39.39) por encima de SMA50 (34.54). |
-| BMI | Information Technology | 68 | BUY | $166.35 | Tendencia de corto plazo alcista: SMA20 (159.36) por encima de SMA50 (143.82). |
-| CBRL | Consumer Discretionary | 68 | BUY | $76.50 | Tendencia de corto plazo alcista: SMA20 (70.19) por encima de SMA50 (63.91). |
-| LCII | Consumer Discretionary | 68 | BUY | $105.42 | Tendencia de corto plazo alcista: SMA20 (99.75) por encima de SMA50 (90.30). |
-| UPBD | Consumer Discretionary | 68 | BUY | $28.82 | Tendencia de corto plazo alcista: SMA20 (25.36) por encima de SMA50 (19.89). |
-| ENR | Consumer Staples | 67 | BUY | $28.25 | Tendencia de corto plazo alcista: SMA20 (25.95) por encima de SMA50 (23.46). |
-| SKY | Consumer Discretionary | 67 | BUY | $98.79 | Tendencia de corto plazo alcista: SMA20 (93.29) por encima de SMA50 (86.58). |
-| XNCR | Health Care | 67 | BUY | $39.48 | Tendencia de corto plazo alcista: SMA20 (35.99) por encima de SMA50 (29.64). |
-| ABG | Consumer Discretionary | 66 | BUY | $205.39 | Tendencia de corto plazo alcista: SMA20 (202.68) por encima de SMA50 (186.79). |
-| FA | Industrials | 66 | BUY | $21.83 | Tendencia de corto plazo alcista: SMA20 (21.82) por encima de SMA50 (20.47). |
-| SHAK | Consumer Discretionary | 66 | BUY | $80.00 | Tendencia de corto plazo alcista: SMA20 (74.07) por encima de SMA50 (68.37). |
-| ALKS | Health Care | 65 | BUY | $51.06 | Tendencia de corto plazo alcista: SMA20 (47.03) por encima de SMA50 (44.11). |
+| AMTM | Industrials | 77 | BUY | $24.10 | Tendencia de corto plazo alcista: SMA20 (22.38) por encima de SMA50 (20.79). |
+| MIR | Information Technology | 77 | BUY | $18.39 | Tendencia de corto plazo alcista: SMA20 (17.68) por encima de SMA50 (16.55). |
+| XNCR | Health Care | 76 | BUY | $41.19 | Tendencia de corto plazo alcista: SMA20 (36.59) por encima de SMA50 (29.97). |
+| KSS | Consumer Discretionary | 74 | BUY | $27.59 | Tendencia de corto plazo alcista: SMA20 (24.49) por encima de SMA50 (22.37). |
+| GFF | Industrials | 73 | BUY | $108.85 | Tendencia de corto plazo alcista: SMA20 (104.92) por encima de SMA50 (99.18). |
+| SHAK | Consumer Discretionary | 71 | BUY | $79.69 | Tendencia de corto plazo alcista: SMA20 (74.45) por encima de SMA50 (68.83). |
+| TENB | Information Technology | 71 | BUY | $48.76 | Tendencia de corto plazo alcista: SMA20 (44.15) por encima de SMA50 (41.97). |
+| TGTX | Health Care | 71 | BUY | $68.29 | Tendencia de corto plazo alcista: SMA20 (64.58) por encima de SMA50 (59.09). |
+| ENR | Consumer Staples | 70 | BUY | $27.41 | Tendencia de corto plazo alcista: SMA20 (26.12) por encima de SMA50 (23.58). |
+| UPBD | Consumer Discretionary | 70 | BUY | $28.27 | Tendencia de corto plazo alcista: SMA20 (25.61) por encima de SMA50 (20.12). |
+| CWK | Real Estate | 69 | BUY | $14.10 | Tendencia de corto plazo alcista: SMA20 (13.67) por encima de SMA50 (12.67). |
+| ITRI | Information Technology | 69 | BUY | $103.44 | Tendencia de corto plazo alcista: SMA20 (98.81) por encima de SMA50 (92.52). |
+| ALKS | Health Care | 68 | BUY | $50.72 | Tendencia de corto plazo alcista: SMA20 (47.34) por encima de SMA50 (44.25). |
+| CVCO | Consumer Discretionary | 68 | BUY | $711.92 | Tendencia de corto plazo alcista: SMA20 (663.09) por encima de SMA50 (594.98). |
+| PRG | Financials | 68 | BUY | $43.36 | Tendencia de corto plazo alcista: SMA20 (39.64) por encima de SMA50 (34.71). |
+| PTON | Consumer Discretionary | 68 | BUY | $5.66 | Tendencia de corto plazo alcista: SMA20 (5.51) por encima de SMA50 (5.27). |
+| ATEN | Information Technology | 67 | BUY | $34.03 | Tendencia de corto plazo alcista: SMA20 (29.20) por encima de SMA50 (27.51). |
+| STEP | Financials | 67 | BUY | $49.28 | Tendencia de corto plazo alcista: SMA20 (46.21) por encima de SMA50 (44.44). |
+| COTY | Consumer Staples | 66 | BUY | $4.42 | Tendencia de corto plazo alcista: SMA20 (4.08) por encima de SMA50 (3.41). |
+| MFP | Industrials | 66 | BUY | $47.97 | Tendencia de corto plazo alcista: SMA20 (45.00) por encima de SMA50 (42.86). |
 
 ## Las más bajistas (score más bajo)
 
 | Ticker | Sector | Score | Señal | Precio | Motivo principal |
 |---|---|---|---|---|---|
-| SM | Energy | -79 | SELL | $29.73 | Tendencia de corto plazo bajista: SMA20 (30.65) por debajo de SMA50 (34.41). |
-| UNIT | Communication | -78 | SELL | $4.20 | Tendencia de corto plazo bajista: SMA20 (4.39) por debajo de SMA50 (5.92). |
-| PENG | Information Technology | -77 | SELL | $41.47 | Tendencia de corto plazo bajista: SMA20 (43.63) por debajo de SMA50 (53.61). |
-| CRGY | Energy | -77 | SELL | $10.96 | Tendencia de corto plazo bajista: SMA20 (11.29) por debajo de SMA50 (12.43). |
-| MXL | Information Technology | -75 | SELL | $47.26 | Tendencia de corto plazo bajista: SMA20 (51.45) por debajo de SMA50 (71.31). |
-| MARA | Information Technology | -75 | SELL | $5.80 | Tendencia de corto plazo bajista: SMA20 (6.36) por debajo de SMA50 (8.35). |
-| UCTT | Information Technology | -73 | SELL | $38.70 | Tendencia de corto plazo bajista: SMA20 (42.55) por debajo de SMA50 (55.42). |
-| KLIC | Information Technology | -73 | SELL | $62.71 | Tendencia de corto plazo bajista: SMA20 (65.14) por debajo de SMA50 (77.97). |
-| DAVE | Financials | -72 | SELL | $243.48 | Tendencia de corto plazo bajista: SMA20 (268.70) por debajo de SMA50 (315.48). |
-| AXTI | Information Technology | -72 | SELL | $38.40 | Tendencia de corto plazo bajista: SMA20 (39.47) por debajo de SMA50 (56.64). |
-| AESI | Energy | -72 | SELL | $5.09 | Tendencia de corto plazo bajista: SMA20 (5.61) por debajo de SMA50 (8.82). |
-| PARR | Energy | -71 | SELL | $61.59 | Tendencia de corto plazo bajista: SMA20 (67.29) por debajo de SMA50 (75.93). |
-| ICHR | Information Technology | -71 | SELL | $26.95 | Tendencia de corto plazo bajista: SMA20 (32.17) por debajo de SMA50 (43.85). |
-| PRIM | Industrials | -70 | SELL | $59.06 | Tendencia de corto plazo bajista: SMA20 (65.07) por debajo de SMA50 (71.23). |
-| ALHC | Health Care | -70 | SELL | $6.70 | Tendencia de corto plazo bajista: SMA20 (7.12) por debajo de SMA50 (7.72). |
-| NOG | Energy | -69 | SELL | $23.41 | Tendencia de corto plazo bajista: SMA20 (23.52) por debajo de SMA50 (24.65). |
-| NE | Energy | -69 | SELL | $39.67 | Tendencia de corto plazo bajista: SMA20 (39.97) por debajo de SMA50 (41.92). |
-| HOS | Energy | -69 | SELL | $5.61 | Tendencia de corto plazo bajista: SMA20 (5.58) por debajo de SMA50 (6.69). |
-| ACAD | Health Care | -69 | SELL | $18.07 | Tendencia de corto plazo bajista: SMA20 (18.76) por debajo de SMA50 (19.88). |
-| MATX | Industrials | -68 | SELL | $187.88 | Tendencia de corto plazo bajista: SMA20 (205.91) por debajo de SMA50 (219.35). |
+| UNIT | Communication | -79 | SELL | $4.11 | Tendencia de corto plazo bajista: SMA20 (4.35) por debajo de SMA50 (5.81). |
+| PARR | Energy | -76 | SELL | $63.76 | Tendencia de corto plazo bajista: SMA20 (66.89) por debajo de SMA50 (75.57). |
+| ICHR | Information Technology | -72 | SELL | $28.34 | Tendencia de corto plazo bajista: SMA20 (31.75) por debajo de SMA50 (43.30). |
+| DAVE | Financials | -72 | SELL | $247.51 | Tendencia de corto plazo bajista: SMA20 (265.02) por debajo de SMA50 (313.43). |
+| CLSK | Information Technology | -72 | SELL | $5.46 | Tendencia de corto plazo bajista: SMA20 (6.08) por debajo de SMA50 (8.77). |
+| ASTH | Health Care | -71 | SELL | $29.74 | Tendencia de corto plazo bajista: SMA20 (32.15) por debajo de SMA50 (34.85). |
+| CNR | Energy | -70 | SELL | $74.12 | Tendencia de corto plazo bajista: SMA20 (81.78) por debajo de SMA50 (86.08). |
+| WINA | Consumer Discretionary | -68 | SELL | $242.56 | Tendencia de corto plazo bajista: SMA20 (263.81) por debajo de SMA50 (278.43). |
+| FIVN | Information Technology | -68 | SELL | $24.58 | Tendencia de corto plazo bajista: SMA20 (27.07) por debajo de SMA50 (32.10). |
+| AGNT | Real Estate | -68 | SELL | $2.56 | Tendencia de corto plazo bajista: SMA20 (2.91) por debajo de SMA50 (3.41). |
+| CVI | Energy | -67 | SELL | $32.01 | Tendencia de corto plazo bajista: SMA20 (36.73) por debajo de SMA50 (48.84). |
+| ABR | Financials | -67 | SELL | $1.05 | Tendencia de corto plazo bajista: SMA20 (1.32) por debajo de SMA50 (2.44). |
+| WRLD | Financials | -66 | SELL | $123.11 | Tendencia de corto plazo bajista: SMA20 (140.05) por debajo de SMA50 (159.16). |
+| SHOO | Consumer Discretionary | -66 | SELL | $37.21 | Tendencia de corto plazo bajista: SMA20 (41.10) por debajo de SMA50 (43.16). |
+| MATX | Industrials | -66 | SELL | $193.69 | Tendencia de corto plazo bajista: SMA20 (204.58) por debajo de SMA50 (218.55). |
+| LZ | Industrials | -66 | SELL | $4.55 | Tendencia de corto plazo bajista: SMA20 (5.01) por debajo de SMA50 (5.70). |
+| HUBG | Industrials | -66 | SELL | $22.73 | Tendencia de corto plazo bajista: SMA20 (23.97) por debajo de SMA50 (26.15). |
+| FMC | Materials | -66 | SELL | $4.28 | Tendencia de corto plazo bajista: SMA20 (4.98) por debajo de SMA50 (6.41). |
+| ENPH | Information Technology | -66 | SELL | $22.67 | Tendencia de corto plazo bajista: SMA20 (24.90) por debajo de SMA50 (28.72). |
+| BL | Information Technology | -65 | SELL | $26.32 | Tendencia de corto plazo bajista: SMA20 (27.99) por debajo de SMA50 (29.28). |
 
 ---
-_Generado automáticamente el 2026-11-30T20:07:22.118Z. Mismo motor que lib/strategy.js, sin tilt fundamental (apagado en producción). No genera trades._
+_Generado automáticamente el 2026-12-01T20:07:28.237Z. Mismo motor que lib/strategy.js, sin tilt fundamental (apagado en producción). No genera trades._
