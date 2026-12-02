@@ -1,22 +1,22 @@
-# Reporte diario de inversión (simulado) — 2026-12-01
+# Reporte diario de inversión (simulado) — 2026-12-02
 
 > ⚠️ **Simulación educativa con dinero ficticio.** No es asesoría financiera real ni una recomendación de inversión. No constituye asesoría financiera.
 
 ## Resumen combinado (core + satellite)
 
 - Capital inicial total: $1000.00
-- Valor total hoy: **$977.70**
-- P&L acumulado: $-22.30 (-2.23%)
-- Core (70%, largo plazo): $703.09 (+0.44%) | Satellite (30%, técnico): $274.61 (-8.46%)
+- Valor total hoy: **$986.85**
+- P&L acumulado: $-13.15 (-1.31%)
+- Core (70%, largo plazo): $705.79 (+0.83%) | Satellite (30%, técnico): $281.06 (-6.31%)
 
 **Régimen de mercado: ALCISTA** (benchmark vs su SMA200) — _solo informativo, no bloquea trades del satellite: lo probamos como filtro y empeoró el resultado fuera de muestra (ver validación multi-régimen)._
 
 ## Panorama de riesgo macro (contexto, no predicción)
 
-- **VIX**: 19.32 — CALMA (Dentro del rango histórico normal.) Variación 10d: -5.2 pts.
-- **Curva de rendimientos (10 años vs 3 meses)**: +0.85 pts — normal (sin inversión).
-- **Spread de crédito (proxy HYG vs LQD, 20d)**: 0.01 pts — normal.
-- **Índice dólar (DXY)**: 104.74 (variación 10d: +1.25)
+- **VIX**: 18.52 — CALMA (Dentro del rango histórico normal.) Variación 10d: -9.9 pts.
+- **Curva de rendimientos (10 años vs 3 meses)**: +0.86 pts — normal (sin inversión).
+- **Spread de crédito (proxy HYG vs LQD, 20d)**: 0.03 pts — normal.
+- **Índice dólar (DXY)**: 104.84 (variación 10d: +0.98)
 
 ## 🏛️ Core — largo plazo, dividendos (70% del capital)
 
@@ -24,16 +24,16 @@ Comprado una sola vez, en partes iguales, en empresas de calidad con dividendo r
 
 | Ticker | Sector | Shares | Costo prom. | Precio actual | Valor total | % del sleeve | P&L no realizado | Último dividendo (de la empresa) | Cobrado este año | Cobrado desde el inicio |
 |---|---|---|---|---|---|---|---|---|---|---|
-| JNJ | Health Care | 0.270 | $259.61 | $266.76 | $71.93 | 10.2% | $1.93 (+2.75%) | $1.3400/acción (2026-11-24) | $0.00 | $0.00 |
-| PG | Consumer Staples | 0.442 | $158.20 | $171.78 | $76.01 | 10.8% | $6.01 (+8.58%) | $1.0890/acción (2026-10-23) | $0.00 | $0.00 |
-| KO | Consumer Staples | 0.755 | $92.72 | $94.00 | $70.96 | 10.1% | $0.96 (+1.37%) | $0.5300/acción (2026-09-15) | $0.00 | $0.00 |
-| XOM | Energy | 0.395 | $177.30 | $162.38 | $64.11 | 9.1% | $-5.89 (-8.42%) | $1.0700/acción (2026-11-16) | $0.00 | $0.00 |
-| CVX | Energy | 0.311 | $224.78 | $213.68 | $66.54 | 9.5% | $-3.46 (-4.94%) | $1.7800/acción (2026-11-18) | $0.00 | $0.00 |
-| JPM | Financials | 0.209 | $335.73 | $324.32 | $67.62 | 9.6% | $-2.38 (-3.40%) | $1.6500/acción (2026-10-06) | $0.00 | $0.00 |
-| MSFT | Information Technology | 0.131 | $532.73 | $476.50 | $62.61 | 8.9% | $-7.39 (-10.56%) | $0.9800/acción (2026-11-19) | $0.00 | $0.00 |
-| V | Financials | 0.172 | $406.96 | $426.04 | $73.28 | 10.4% | $3.28 (+4.69%) | $0.7800/acción (2026-11-10) | $0.00 | $0.00 |
-| LMT | Industrials | 0.127 | $549.38 | $599.65 | $76.41 | 10.9% | $6.41 (+9.15%) | $3.4500/acción (2026-09-01) | $0.00 | $0.00 |
-| TXN | Information Technology | 0.249 | $279.65 | $295.64 | $73.63 | 10.5% | $3.98 (+5.72%) | $1.5200/acción (2026-10-30) | $0.00 | $0.00 |
+| JNJ | Health Care | 0.270 | $259.61 | $267.28 | $72.07 | 10.2% | $2.07 (+2.95%) | $1.3400/acción (2026-11-24) | $0.00 | $0.00 |
+| PG | Consumer Staples | 0.442 | $158.20 | $174.09 | $77.03 | 10.9% | $7.03 (+10.05%) | $1.0890/acción (2026-10-23) | $0.00 | $0.00 |
+| KO | Consumer Staples | 0.755 | $92.72 | $94.95 | $71.68 | 10.2% | $1.68 (+2.39%) | $0.5300/acción (2026-12-01) | $0.00 | $0.00 |
+| XOM | Energy | 0.395 | $177.30 | $163.16 | $64.42 | 9.1% | $-5.58 (-7.98%) | $1.0700/acción (2026-11-16) | $0.00 | $0.00 |
+| CVX | Energy | 0.311 | $224.78 | $215.26 | $67.04 | 9.5% | $-2.96 (-4.24%) | $1.7800/acción (2026-11-18) | $0.00 | $0.00 |
+| JPM | Financials | 0.209 | $335.73 | $325.89 | $67.95 | 9.6% | $-2.05 (-2.93%) | $1.6500/acción (2026-10-06) | $0.00 | $0.00 |
+| MSFT | Information Technology | 0.131 | $532.73 | $475.94 | $62.54 | 8.9% | $-7.46 (-10.66%) | $0.9800/acción (2026-11-19) | $0.00 | $0.00 |
+| V | Financials | 0.172 | $406.96 | $433.08 | $74.49 | 10.6% | $4.49 (+6.42%) | $0.7800/acción (2026-11-10) | $0.00 | $0.00 |
+| LMT | Industrials | 0.127 | $549.38 | $602.98 | $76.83 | 10.9% | $6.83 (+9.76%) | $3.6000/acción (2026-12-01) | $0.00 | $0.00 |
+| TXN | Information Technology | 0.249 | $279.65 | $288.10 | $71.75 | 10.2% | $2.10 (+3.02%) | $1.5200/acción (2026-10-30) | $0.00 | $0.00 |
 
 **Dividendos acumulados desde el inicio: $0.00**
 
@@ -43,18 +43,18 @@ El motor multi-factor sobre el S&P 500 completo (SMA, momentum, RSI). ⚠️ Est
 
 | Ticker | Sector | Shares | Costo prom. | Precio actual | Valor total | % del sleeve | P&L no realizado |
 |---|---|---|---|---|---|---|---|
-| ISRG | Health Care | 0.221 | $438.48 | $416.13 | $92.09 | 33.5% | $-4.95 (-5.10%) |
-| TMO | Health Care | 0.114 | $690.08 | $679.79 | $77.81 | 28.3% | $-1.18 (-1.49%) |
-| CRL | Health Care | 0.062 | $339.66 | $342.92 | $21.30 | 7.8% | $0.20 (+0.96%) |
-| MAR | Consumer Discretionary | 0.027 | $396.80 | $427.32 | $11.38 | 4.1% | $0.81 (+7.69%) |
-| J | Industrials | 0.327 | $154.68 | $148.86 | $48.64 | 17.7% | $-1.90 (-3.76%) |
-| ALL | Financials | 0.038 | $268.70 | $262.69 | $9.91 | 3.6% | $-0.23 (-2.24%) |
+| ISRG | Health Care | 0.221 | $438.48 | $422.33 | $93.47 | 33.3% | $-3.57 (-3.68%) |
+| TMO | Health Care | 0.114 | $690.08 | $704.51 | $80.64 | 28.7% | $1.65 (+2.09%) |
+| CRL | Health Care | 0.062 | $339.66 | $363.03 | $22.55 | 8.0% | $1.45 (+6.88%) |
+| MAR | Consumer Discretionary | 0.027 | $396.80 | $427.39 | $11.38 | 4.1% | $0.81 (+7.71%) |
+| J | Industrials | 0.327 | $154.68 | $151.40 | $49.47 | 17.6% | $-1.07 (-2.12%) |
+| ALL | Financials | 0.038 | $268.70 | $267.13 | $10.08 | 3.6% | $-0.06 (-0.58%) |
 
 ### Concentración y correlación (informativo)
 
-- Posiciones: 6 · N efectivo por peso (1/HHI): **3.88**
-- Correlación promedio entre posiciones (retornos diarios, últimas 60 ruedas): **0.19** → N efectivo ajustado por correlación: **2.53**
-- Por sector: Health Care 73% · Industrials 19% · Consumer Discretionary 4% · Financials 4%
+- Posiciones: 6 · N efectivo por peso (1/HHI): **3.89**
+- Correlación promedio entre posiciones (retornos diarios, últimas 60 ruedas): **0.17** → N efectivo ajustado por correlación: **2.63**
+- Por sector: Health Care 73% · Industrials 18% · Consumer Discretionary 4% · Financials 4%
 
 _Solo mide el riesgo; no cambia decisiones. Un tope sectorial y otras formas de diversificar ya se probaron y empeoraron el resultado fuera de muestra (ver `GRADUATION_CRITERIA.md`)._
 
@@ -66,241 +66,245 @@ _No se ejecutaron movimientos hoy._
 
 | Ticker | Sector | Score | Señal | Precio | Motivo principal |
 |---|---|---|---|---|---|
-| MRNA | Health Care | 82 | BUY | $240.75 | Tendencia de corto plazo alcista: SMA20 (229.62) por encima de SMA50 (216.94). |
-| ARES | Financials | 69 | BUY | $138.09 | Tendencia de corto plazo alcista: SMA20 (133.02) por encima de SMA50 (124.83). |
-| GPN | Financials | 69 | BUY | $94.06 | Tendencia de corto plazo alcista: SMA20 (93.50) por encima de SMA50 (87.85). |
-| TTWO | Communication Services | 69 | BUY | $241.60 | Tendencia de corto plazo alcista: SMA20 (218.47) por encima de SMA50 (209.35). |
-| EL | Consumer Staples | 68 | BUY | $116.47 | Tendencia de corto plazo alcista: SMA20 (108.68) por encima de SMA50 (103.72). |
-| DIS | Communication Services | 67 | BUY | $131.49 | Tendencia de corto plazo alcista: SMA20 (120.71) por encima de SMA50 (113.02). |
-| DD | Industrials | 65 | BUY | $157.84 | Tendencia de corto plazo alcista: SMA20 (151.60) por encima de SMA50 (140.03). |
-| NCLH | Consumer Discretionary | 65 | BUY | $18.92 | Tendencia de corto plazo alcista: SMA20 (17.73) por encima de SMA50 (16.31). |
-| ZBH | Health Care | 65 | BUY | $106.02 | Tendencia de corto plazo alcista: SMA20 (105.51) por encima de SMA50 (97.96). |
-| RCL | Consumer Discretionary | 64 | BUY | $329.55 | Tendencia de corto plazo alcista: SMA20 (320.22) por encima de SMA50 (294.13). |
-| TKO | Communication Services | 64 | BUY | $203.40 | Tendencia de corto plazo alcista: SMA20 (191.87) por encima de SMA50 (183.62). |
-| CDW | Information Technology | 63 | BUY | $173.37 | Tendencia de corto plazo alcista: SMA20 (166.67) por encima de SMA50 (154.65). |
-| MMM | Industrials | 62 | BUY | $190.32 | Tendencia de corto plazo alcista: SMA20 (185.38) por encima de SMA50 (174.50). |
-| IR | Industrials | 62 | BUY | $87.75 | Tendencia de corto plazo alcista: SMA20 (83.81) por encima de SMA50 (79.81). |
-| LOW | Consumer Discretionary | 62 | BUY | $237.69 | Tendencia de corto plazo alcista: SMA20 (227.86) por encima de SMA50 (206.37). |
-| MAR | Consumer Discretionary | 52 | BUY | $427.32 | Tendencia de corto plazo alcista: SMA20 (420.03) por encima de SMA50 (392.71). |
-| CRL | Health Care | 49 | BUY | $342.92 | Tendencia de corto plazo alcista: SMA20 (336.30) por encima de SMA50 (323.46). |
-| ALL | Financials | 40 | BUY | $262.69 | Tendencia de corto plazo alcista: SMA20 (264.70) por encima de SMA50 (248.44). |
-| J | Industrials | 34 | HOLD | $148.86 | Tendencia de corto plazo alcista: SMA20 (153.99) por encima de SMA50 (147.01). |
-| TMO | Health Care | 28 | HOLD | $679.79 | Tendencia de corto plazo alcista: SMA20 (694.13) por encima de SMA50 (683.45). |
-| ISRG | Health Care | 0 | HOLD | $416.13 | Tendencia de corto plazo alcista: SMA20 (436.82) por encima de SMA50 (428.25). |
-| ADI | Information Technology | -54 | SELL | $368.88 | Tendencia de corto plazo bajista: SMA20 (375.88) por debajo de SMA50 (393.33). |
-| CEG | Utilities | -54 | SELL | $252.61 | Tendencia de corto plazo bajista: SMA20 (256.83) por debajo de SMA50 (263.87). |
-| NWS | Communication Services | -54 | SELL | $28.50 | Tendencia de corto plazo bajista: SMA20 (29.37) por debajo de SMA50 (31.14). |
-| NWSA | Communication Services | -55 | SELL | $25.80 | Tendencia de corto plazo bajista: SMA20 (26.56) por debajo de SMA50 (28.26). |
-| FCX | Materials | -57 | SELL | $52.37 | Tendencia de corto plazo bajista: SMA20 (55.15) por debajo de SMA50 (63.78). |
-| IBKR | Financials | -57 | SELL | $76.28 | Tendencia de corto plazo bajista: SMA20 (77.12) por debajo de SMA50 (81.99). |
-| ADM | Consumer Staples | -58 | SELL | $67.96 | Tendencia de corto plazo bajista: SMA20 (68.69) por debajo de SMA50 (75.34). |
-| BG | Consumer Staples | -63 | SELL | $92.32 | Tendencia de corto plazo bajista: SMA20 (94.62) por debajo de SMA50 (100.37). |
-| COIN | Financials | -64 | SELL | $110.33 | Tendencia de corto plazo bajista: SMA20 (121.18) por debajo de SMA50 (154.57). |
-| FIS | Financials | -64 | SELL | $26.64 | Tendencia de corto plazo bajista: SMA20 (28.49) por debajo de SMA50 (32.64). |
-| TPL | Energy | -67 | SELL | $275.40 | Tendencia de corto plazo bajista: SMA20 (278.00) por debajo de SMA50 (316.78). |
-| SNDK | Information Technology | -68 | SELL | $91.85 | Tendencia de corto plazo bajista: SMA20 (123.41) por debajo de SMA50 (168.44). |
-| NOW | Information Technology | -69 | SELL | $89.89 | Tendencia de corto plazo bajista: SMA20 (96.93) por debajo de SMA50 (122.14). |
-| CRM | Information Technology | -70 | SELL | $194.15 | Tendencia de corto plazo bajista: SMA20 (204.64) por debajo de SMA50 (223.27). |
-| ORCL | Information Technology | -71 | SELL | $109.03 | Tendencia de corto plazo bajista: SMA20 (115.66) por debajo de SMA50 (127.58). |
+| GPN | Financials | 83 | BUY | $96.28 | Tendencia de corto plazo alcista: SMA20 (93.39) por encima de SMA50 (88.07). |
+| MRNA | Health Care | 79 | BUY | $252.70 | Tendencia de corto plazo alcista: SMA20 (230.72) por encima de SMA50 (218.29). |
+| NCLH | Consumer Discretionary | 76 | BUY | $19.21 | Tendencia de corto plazo alcista: SMA20 (17.82) por encima de SMA50 (16.42). |
+| TTWO | Communication Services | 76 | BUY | $241.46 | Tendencia de corto plazo alcista: SMA20 (220.75) por encima de SMA50 (210.05). |
+| EL | Consumer Staples | 75 | BUY | $117.80 | Tendencia de corto plazo alcista: SMA20 (109.31) por encima de SMA50 (104.07). |
+| ARES | Financials | 74 | BUY | $137.68 | Tendencia de corto plazo alcista: SMA20 (133.40) por encima de SMA50 (125.07). |
+| RCL | Consumer Discretionary | 73 | BUY | $329.39 | Tendencia de corto plazo alcista: SMA20 (321.11) por encima de SMA50 (296.05). |
+| CDW | Information Technology | 71 | BUY | $173.99 | Tendencia de corto plazo alcista: SMA20 (167.89) por encima de SMA50 (155.18). |
+| TKO | Communication Services | 71 | BUY | $203.71 | Tendencia de corto plazo alcista: SMA20 (192.66) por encima de SMA50 (183.90). |
+| BBY | Consumer Discretionary | 69 | BUY | $104.40 | Tendencia de corto plazo alcista: SMA20 (101.84) por encima de SMA50 (95.86). |
+| LOW | Consumer Discretionary | 68 | BUY | $237.06 | Tendencia de corto plazo alcista: SMA20 (228.99) por encima de SMA50 (207.19). |
+| GEN | Information Technology | 67 | BUY | $31.54 | Tendencia de corto plazo alcista: SMA20 (30.16) por encima de SMA50 (26.48). |
+| NDAQ | Financials | 67 | BUY | $113.30 | Tendencia de corto plazo alcista: SMA20 (107.86) por encima de SMA50 (101.22). |
+| DIS | Communication Services | 67 | BUY | $131.11 | Tendencia de corto plazo alcista: SMA20 (121.53) por encima de SMA50 (113.55). |
+| FERG | Industrials | 66 | BUY | $259.60 | Tendencia de corto plazo alcista: SMA20 (252.10) por encima de SMA50 (236.27). |
+| CRL | Health Care | 61 | BUY | $363.03 | Tendencia de corto plazo alcista: SMA20 (336.95) por encima de SMA50 (325.05). |
+| MAR | Consumer Discretionary | 54 | BUY | $427.39 | Tendencia de corto plazo alcista: SMA20 (420.64) por encima de SMA50 (394.31). |
+| ALL | Financials | 43 | BUY | $267.13 | Tendencia de corto plazo alcista: SMA20 (264.98) por encima de SMA50 (249.19). |
+| J | Industrials | 36 | BUY | $151.40 | Tendencia de corto plazo alcista: SMA20 (153.64) por encima de SMA50 (147.20). |
+| TMO | Health Care | 32 | HOLD | $704.51 | Tendencia de corto plazo alcista: SMA20 (694.29) por encima de SMA50 (684.32). |
+| ISRG | Health Care | 4 | HOLD | $422.33 | Tendencia de corto plazo alcista: SMA20 (435.91) por encima de SMA50 (428.66). |
+| APTV | Consumer Discretionary | -48 | SELL | $37.56 | Tendencia de corto plazo bajista: SMA20 (38.58) por debajo de SMA50 (41.82). |
+| NWS | Communication Services | -48 | SELL | $28.78 | Tendencia de corto plazo bajista: SMA20 (29.21) por debajo de SMA50 (31.07). |
+| ADM | Consumer Staples | -50 | SELL | $67.70 | Tendencia de corto plazo bajista: SMA20 (68.56) por debajo de SMA50 (75.06). |
+| FCX | Materials | -50 | SELL | $53.51 | Tendencia de corto plazo bajista: SMA20 (54.74) por debajo de SMA50 (63.37). |
+| NWSA | Communication Services | -50 | SELL | $25.94 | Tendencia de corto plazo bajista: SMA20 (26.38) por debajo de SMA50 (28.20). |
+| NVDA | Information Technology | -50 | SELL | $152.71 | Tendencia de corto plazo bajista: SMA20 (161.75) por debajo de SMA50 (197.95). |
+| SKYD | Communication Services | -51 | SELL | $6.47 | Tendencia de corto plazo bajista: SMA20 (7.15) por debajo de SMA50 (8.02). |
+| BG | Consumer Staples | -53 | SELL | $92.63 | Tendencia de corto plazo bajista: SMA20 (94.55) por debajo de SMA50 (100.03). |
+| AMAT | Information Technology | -54 | SELL | $335.23 | Tendencia de corto plazo bajista: SMA20 (345.73) por debajo de SMA50 (410.25). |
+| COIN | Financials | -55 | SELL | $108.06 | Tendencia de corto plazo bajista: SMA20 (119.28) por debajo de SMA50 (152.69). |
+| LRCX | Information Technology | -55 | SELL | $201.80 | Tendencia de corto plazo bajista: SMA20 (207.86) por debajo de SMA50 (255.39). |
+| ORCL | Information Technology | -57 | SELL | $108.18 | Tendencia de corto plazo bajista: SMA20 (114.77) por debajo de SMA50 (126.77). |
+| TPL | Energy | -61 | SELL | $273.96 | Tendencia de corto plazo bajista: SMA20 (274.52) por debajo de SMA50 (314.46). |
+| ADI | Information Technology | -64 | SELL | $356.56 | Tendencia de corto plazo bajista: SMA20 (372.74) por debajo de SMA50 (392.66). |
+| SNDK | Information Technology | -68 | SELL | $90.91 | Tendencia de corto plazo bajista: SMA20 (123.36) por debajo de SMA50 (168.42). |
 
 #### Detalle de razonamiento (señales destacadas)
 
-**MRNA** (score 82, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (229.62) por encima de SMA50 (216.94).
+**GPN** (score 83, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (93.39) por encima de SMA50 (88.07).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 11.8%.
+  - Momentum 10d: 12.8%.
   - RSI 46: zona neutral.
-**ARES** (score 69, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (133.02) por encima de SMA50 (124.83).
+**MRNA** (score 79, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (230.72) por encima de SMA50 (218.29).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 22.2%.
+  - RSI 51: zona neutral.
+**NCLH** (score 76, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (17.82) por encima de SMA50 (16.42).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 9.1%.
+  - RSI 53: zona neutral.
+**TTWO** (score 76, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (220.75) por encima de SMA50 (210.05).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 18.4%.
+  - RSI 56: zona neutral.
+**EL** (score 75, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (109.31) por encima de SMA50 (104.07).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 13.1%.
+  - RSI 59: zona neutral.
+**ARES** (score 74, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (133.40) por encima de SMA50 (125.07).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 7.8%.
+  - RSI 50: zona neutral.
+**RCL** (score 73, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (321.11) por encima de SMA50 (296.05).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 7.2%.
+  - RSI 47: zona neutral.
+**CDW** (score 71, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (167.89) por encima de SMA50 (155.18).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 7.1%.
+  - RSI 51: zona neutral.
+**TKO** (score 71, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (192.66) por encima de SMA50 (183.90).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 8.4%.
+  - RSI 54: zona neutral.
+**BBY** (score 69, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (101.84) por encima de SMA50 (95.86).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
   - Momentum 10d: 6.1%.
   - RSI 48: zona neutral.
-**GPN** (score 69, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (93.50) por encima de SMA50 (87.85).
+**LOW** (score 68, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (228.99) por encima de SMA50 (207.19).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 4.7%.
-  - RSI 41: zona neutral.
-**TTWO** (score 69, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (218.47) por encima de SMA50 (209.35).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 13.2%.
-  - RSI 59: zona neutral.
-**EL** (score 68, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (108.68) por encima de SMA50 (103.72).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 7.6%.
-  - RSI 55: zona neutral.
-**DIS** (score 67, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (120.71) por encima de SMA50 (113.02).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 10.8%.
-  - RSI 72: sobrecompra, riesgo de corrección.
-**DD** (score 65, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (151.60) por encima de SMA50 (140.03).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 5.6%.
-  - RSI 53: zona neutral.
-**NCLH** (score 65, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (17.73) por encima de SMA50 (16.31).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 5.7%.
-  - RSI 53: zona neutral.
-**ZBH** (score 65, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (105.51) por encima de SMA50 (97.96).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 4.5%.
-  - RSI 47: zona neutral.
-**RCL** (score 64, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (320.22) por encima de SMA50 (294.13).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 3.7%.
-  - RSI 45: zona neutral.
-**TKO** (score 64, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (191.87) por encima de SMA50 (183.62).
+  - Momentum 10d: 7.5%.
+  - RSI 58: zona neutral.
+**GEN** (score 67, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (30.16) por encima de SMA50 (26.48).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
   - Momentum 10d: 6.9%.
-  - RSI 54: zona neutral.
-**CDW** (score 63, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (166.67) por encima de SMA50 (154.65).
+  - RSI 56: zona neutral.
+**NDAQ** (score 67, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (107.86) por encima de SMA50 (101.22).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 5.0%.
-  - RSI 53: zona neutral.
-**MMM** (score 62, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (185.38) por encima de SMA50 (174.50).
+  - Momentum 10d: 7.8%.
+  - RSI 60: zona neutral.
+**DIS** (score 67, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (121.53) por encima de SMA50 (113.55).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 4.8%.
-  - RSI 53: zona neutral.
-**IR** (score 62, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (83.81) por encima de SMA50 (79.81).
+  - Momentum 10d: 12.1%.
+  - RSI 71: sobrecompra, riesgo de corrección.
+**FERG** (score 66, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (252.10) por encima de SMA50 (236.27).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 5.2%.
-  - RSI 55: zona neutral.
-**LOW** (score 62, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (227.86) por encima de SMA50 (206.37).
+  - Momentum 10d: 4.6%.
+  - RSI 47: zona neutral.
+**CRL** (score 61, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (336.95) por encima de SMA50 (325.05).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 5.7%.
+  - Momentum 10d: 9.3%.
+  - RSI 61: zona neutral.
+**MAR** (score 54, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (420.64) por encima de SMA50 (394.31).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 1.3%.
+  - RSI 49: zona neutral.
+**ALL** (score 43, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (264.98) por encima de SMA50 (249.19).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: -0.8%.
   - RSI 58: zona neutral.
-**MAR** (score 52, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (420.03) por encima de SMA50 (392.71).
+**J** (score 36, señal BUY)
+  - Tendencia de corto plazo alcista: SMA20 (153.64) por encima de SMA50 (147.20).
   - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 0.6%.
-  - RSI 50: zona neutral.
-**CRL** (score 49, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (336.30) por encima de SMA50 (323.46).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: 2.2%.
-  - RSI 48: zona neutral.
-**ALL** (score 40, señal BUY)
-  - Tendencia de corto plazo alcista: SMA20 (264.70) por encima de SMA50 (248.44).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: -2.5%.
-  - RSI 54: zona neutral.
-**J** (score 34, señal HOLD)
-  - Tendencia de corto plazo alcista: SMA20 (153.99) por encima de SMA50 (147.01).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: -6.9%.
-  - RSI 39: zona neutral.
-**TMO** (score 28, señal HOLD)
-  - Tendencia de corto plazo alcista: SMA20 (694.13) por encima de SMA50 (683.45).
-  - Precio por encima de la media de 200 días: contexto de fondo alcista.
-  - Momentum 10d: -1.7%.
-  - RSI 33: zona neutral.
-**ISRG** (score 0, señal HOLD)
-  - Tendencia de corto plazo alcista: SMA20 (436.82) por encima de SMA50 (428.25).
-  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -4.9%.
-  - RSI 36: zona neutral.
-**ADI** (score -54, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (375.88) por debajo de SMA50 (393.33).
-  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -3.7%.
-  - RSI 45: zona neutral.
-**CEG** (score -54, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (256.83) por debajo de SMA50 (263.87).
-  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -9.1%.
+  - Momentum 10d: -4.3%.
   - RSI 43: zona neutral.
-**NWS** (score -54, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (29.37) por debajo de SMA50 (31.14).
+**TMO** (score 32, señal HOLD)
+  - Tendencia de corto plazo alcista: SMA20 (694.29) por encima de SMA50 (684.32).
+  - Precio por encima de la media de 200 días: contexto de fondo alcista.
+  - Momentum 10d: 2.6%.
+  - RSI 45: zona neutral.
+**ISRG** (score 4, señal HOLD)
+  - Tendencia de corto plazo alcista: SMA20 (435.91) por encima de SMA50 (428.66).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -3.6%.
+  - Momentum 10d: -1.9%.
   - RSI 39: zona neutral.
-**NWSA** (score -55, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (26.56) por debajo de SMA50 (28.26).
+**APTV** (score -48, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (38.58) por debajo de SMA50 (41.82).
+  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
+  - Momentum 10d: -0.8%.
+  - RSI 42: zona neutral.
+**NWS** (score -48, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (29.21) por debajo de SMA50 (31.07).
+  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
+  - Momentum 10d: -1.2%.
+  - RSI 41: zona neutral.
+**ADM** (score -50, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (68.56) por debajo de SMA50 (75.06).
+  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
+  - Momentum 10d: -1.8%.
+  - RSI 41: zona neutral.
+**FCX** (score -50, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (54.74) por debajo de SMA50 (63.37).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
   - Momentum 10d: -3.2%.
-  - RSI 42: zona neutral.
-**FCX** (score -57, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (55.15) por debajo de SMA50 (63.78).
+  - RSI 35: zona neutral.
+**NWSA** (score -50, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (26.38) por debajo de SMA50 (28.20).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -5.1%.
-  - RSI 36: zona neutral.
-**IBKR** (score -57, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (77.12) por debajo de SMA50 (81.99).
+  - Momentum 10d: -1.6%.
+  - RSI 41: zona neutral.
+**NVDA** (score -50, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (161.75) por debajo de SMA50 (197.95).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -2.7%.
-  - RSI 48: zona neutral.
-**ADM** (score -58, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (68.69) por debajo de SMA50 (75.34).
+  - Momentum 10d: -1.8%.
+  - RSI 41: zona neutral.
+**SKYD** (score -51, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (7.15) por debajo de SMA50 (8.02).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -3.0%.
-  - RSI 48: zona neutral.
-**BG** (score -63, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (94.62) por debajo de SMA50 (100.37).
+  - Momentum 10d: -6.6%.
+  - RSI 19: sobreventa, posible rebote.
+**BG** (score -53, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (94.55) por debajo de SMA50 (100.03).
+  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
+  - Momentum 10d: -3.1%.
+  - RSI 40: zona neutral.
+**AMAT** (score -54, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (345.73) por debajo de SMA50 (410.25).
+  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
+  - Momentum 10d: -3.9%.
+  - RSI 37: zona neutral.
+**COIN** (score -55, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (119.28) por debajo de SMA50 (152.69).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
   - Momentum 10d: -6.1%.
-  - RSI 41: zona neutral.
-**COIN** (score -64, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (121.18) por debajo de SMA50 (154.57).
+  - RSI 27: sobreventa, posible rebote.
+**LRCX** (score -55, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (207.86) por debajo de SMA50 (255.39).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -7.9%.
-  - RSI 33: zona neutral.
-**FIS** (score -64, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (28.49) por debajo de SMA50 (32.64).
+  - Momentum 10d: -4.2%.
+  - RSI 37: zona neutral.
+**ORCL** (score -57, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (114.77) por debajo de SMA50 (126.77).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
   - Momentum 10d: -5.9%.
-  - RSI 43: zona neutral.
-**TPL** (score -67, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (278.00) por debajo de SMA50 (316.78).
+  - RSI 33: zona neutral.
+**TPL** (score -61, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (274.52) por debajo de SMA50 (314.46).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -5.7%.
-  - RSI 50: zona neutral.
+  - Momentum 10d: -4.6%.
+  - RSI 46: zona neutral.
+**ADI** (score -64, señal SELL)
+  - Tendencia de corto plazo bajista: SMA20 (372.74) por debajo de SMA50 (392.66).
+  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
+  - Momentum 10d: -7.1%.
+  - RSI 39: zona neutral.
 **SNDK** (score -68, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (123.41) por debajo de SMA50 (168.44).
+  - Tendencia de corto plazo bajista: SMA20 (123.36) por debajo de SMA50 (168.42).
   - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -12.0%.
-  - RSI 30: sobreventa, posible rebote.
-**NOW** (score -69, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (96.93) por debajo de SMA50 (122.14).
-  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -9.5%.
-  - RSI 34: zona neutral.
-**CRM** (score -70, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (204.64) por debajo de SMA50 (223.27).
-  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -9.6%.
-  - RSI 35: zona neutral.
-**ORCL** (score -71, señal SELL)
-  - Tendencia de corto plazo bajista: SMA20 (115.66) por debajo de SMA50 (127.58).
-  - Precio por debajo de la media de 200 días: contexto de fondo bajista.
-  - Momentum 10d: -8.4%.
-  - RSI 43: zona neutral.
+  - Momentum 10d: -12.9%.
+  - RSI 29: sobreventa, posible rebote.
 
 ---
-_Generado automáticamente el 2026-12-01T20:07:25.587Z. Fuente de datos: Yahoo Finance (público, retrasado). No constituye asesoría financiera._
+_Generado automáticamente el 2026-12-02T20:07:20.942Z. Fuente de datos: Yahoo Finance (público, retrasado). No constituye asesoría financiera._
 ## Análisis cualitativo de cierre (agente con búsqueda web)
 
-Las búsquedas no devolvieron un cierre oficial confirmado de hoy (2026-12-01). Los reportes intradía disponibles apuntan a una rueda alcista liderada por tecnología (Nvidia +3-5%, el S&P 500 subiendo ~0,4-0,9% y el Nasdaq ~0,5-1,2%) tras el peor noviembre desde 2008 y con el testimonio de Jensen Huang en Washington. Son datos intradía y las fuentes difieren entre sí; no se pudo verificar el cierre final.
+Las búsquedas web de hoy (2026-12-02) no devolvieron ningún artículo fechado hoy sobre el cierre de S&P 500/Nasdaq ni sobre los tickers del core (MSFT, JNJ, XOM, CVX); los resultados eran de fechas anteriores o sin fecha. Por eso no se atribuye ningún movimiento del día a una noticia concreta.
 
 ### Core (largo plazo)
-No se encontró noticia relevante y fechada de hoy para JNJ, PG, KO, XOM, CVX, JPM, MSFT, V, LMT ni TXN, así que no se comenta ninguno. Nota del sistema: JNJ tiene un gatillo de venta activo en research-notes (payout ratio por encima del 100% haría insostenible el dividendo); se envió alerta por email.
+
+- **JNJ**: J&J tiene agendado un Enterprise Business Review para el 8 de diciembre de 2026 (estrategia de largo plazo, con el CEO y el CFO). Es un catalizador próximo, no una noticia de hoy. Zacks reportó un 3T fuerte y guía 2026 elevada, lo que acompaña el caso alcista. El riesgo de litigios por talco sigue siendo un factor bajista conocido. El sellTrigger activo en research-notes (payout ratio sobre 100%) sigue vigente y no fue contradicho por nada de lo encontrado.
+- **MSFT**: no se encontró noticia fechada de hoy. Una fuente sin fecha menciona una baja de Phillip Securities a Neutral (octubre 2026). El consenso de analistas sigue siendo Strong Buy, coherente con el veredicto POSITIVO de research-notes.
 
 ### Satellite (técnico)
-Tampoco se encontró noticia fechada de hoy para los tickers destacados del satellite, así que no se menciona ninguno.
+
+Sin noticias relevantes verificadas para las posiciones abiertas ni para las señales destacadas.
 
 ### Fuentes
-- [US Markets Today: Nasdaq Jumps 1.45%, Dow Rises](https://hdfcsky.com/news/nasdaq-rises-1-45percent-as-ai-rebound-drives-us-markets-higher-at-close-december-1-2026)
-- [S&P 500 Climbs 0.82% at Midday as Nasdaq Leads December Open](https://247wallst.com/cards/ai-names-are-doing-the-heavy-lifting-again-with-the-nasdaq-gspc-market-bell-01m8s8x3aeje0fxfn3qj91e3kx)
-- [Stock Market Today: Dow Flat, S&P 500 Up 0.37%, Nasdaq Gains 0.53% as Nvidia Leads Chip Rebound](https://aroundprague.cz/en/news/us/stock-market-today-dow-flat-s-p-500-up-0-37-nasdaq-gains-0-53-as-nvidia-leads)
+
+- [Johnson & Johnson to Host Enterprise Business Review](https://www.webull.com/news/15819963754491904)
+- [J&J Stock Rallies More Than 10% in a Month (Zacks)](https://www.zacks.com/stock/news/3030408/jj-stock-rallies-more-than-10-in-a-month-time-to-buy-sell-or-hold)
+- [Microsoft (MSFT) - StockAnalysis](https://stockanalysis.com/stocks/MSFT/)
 
 ⚠️ Este análisis cualitativo es generado por un agente con búsqueda web, no está validado por backtest, y sigue siendo parte de una simulación 100% educativa — no es asesoría financiera real.
