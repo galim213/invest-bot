@@ -1,18 +1,40 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T20:07:23.683Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T20:07:24.580Z",
   "name": "global",
   "label": "Internacional (ADRs)",
   "universeLabel": "empresas internacionales en bolsas de EEUU",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-12-02",
-    "totalValue": 265.72447979072933,
-    "cash": 14.281689550158468,
-    "pnl": -34.27552020927067,
-    "pnlPct": -11.425173403090222
+    "date": "2026-12-03",
+    "totalValue": 271.7837290814227,
+    "cash": 14.010798578982987,
+    "pnl": -28.216270918577322,
+    "pnlPct": -9.405423639525774
   },
-  "trades": [],
+  "trades": [
+    {
+      "date": "2026-12-03",
+      "action": "TRIM",
+      "ticker": "RDWR",
+      "shares": 0.31478177040937333,
+      "price": 40.57500076293945,
+      "usdAmount": 12.765884439232495,
+      "fee": 0.006386135287259878,
+      "realizedPnl": 2.666111623839069,
+      "reason": "Toma de ganancias parcial: +26.5% desde la entrada (umbral +25%). Se vende el 50% de la posición."
+    },
+    {
+      "date": "2026-12-03",
+      "action": "BUY",
+      "ticker": "BN",
+      "shares": 0.29844847287694604,
+      "price": 43.65999984741211,
+      "usdAmount": 13.030260280267841,
+      "fee": 0.006515130140133921,
+      "reason": "Señal técnica de compra (score 74): Tendencia de corto plazo alcista: SMA20 (40.99) por encima de SMA50 (39.00). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 10.8%. RSI 60: zona neutral."
+    }
+  ],
   "positions": [
     {
       "ticker": "MTC",
@@ -59,9 +81,10 @@
     },
     {
       "ticker": "RDWR",
-      "shares": 0.6295635408187467,
+      "shares": 0.31478177040937333,
       "avgCost": 32.084999084472656,
-      "openedAt": "2026-11-20"
+      "openedAt": "2026-11-20",
+      "trimmedProfit": true
     },
     {
       "ticker": "STN",
@@ -80,6 +103,12 @@
       "shares": 0.2648394508812035,
       "avgCost": 78.58999633789062,
       "openedAt": "2026-11-27"
+    },
+    {
+      "ticker": "BN",
+      "shares": 0.29844847287694604,
+      "avgCost": 43.65999984741211,
+      "openedAt": "2026-12-03"
     }
   ],
   "dailySnapshots": [
@@ -271,6 +300,13 @@
       "cash": 14.281689550158468,
       "pnl": -34.27552020927067,
       "pnlPct": -11.425173403090222
+    },
+    {
+      "date": "2026-12-03",
+      "totalValue": 271.7837290814227,
+      "cash": 14.010798578982987,
+      "pnl": -28.216270918577322,
+      "pnlPct": -9.405423639525774
     }
   ]
 }
