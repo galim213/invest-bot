@@ -1,15 +1,14 @@
-# Cartera paralela — Mid + Small cap — 2026-12-03
+# Cartera paralela — Mid + Small cap — 2026-12-04
 
 > 🧪 **Experimento en vivo, no validado por backtest** (no hay dataset point-in-time gratuito para S&P MidCap 400 + SmallCap 600, así que no se puede correr validate.js con el mismo rigor que el S&P 500). Mismo motor técnico y mismos umbrales que el satellite de producción, aplicados sobre S&P MidCap 400 + SmallCap 600 en vez de S&P 500. Capital ficticio independiente — simulación 100% educativa, no es asesoría financiera real.
 
 - Capital inicial: $300.00
-- Valor hoy: **$257.65**
-- P&L: $-42.35 (-14.12%)
+- Valor hoy: **$257.59**
+- P&L: $-42.41 (-14.14%)
 
 ## Movimientos de hoy
 
-- **SELL VSXY**: 0.1448 shares @ $70.25 ($10.17). Stop-loss: precio -30.0% desde el precio de entrada (umbral -12%).
-- **BUY G**: 0.2491 shares @ $45.21 ($11.26). Señal técnica de compra (score 67): Tendencia de corto plazo alcista: SMA20 (43.28) por encima de SMA50 (39.27). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 7.7%. RSI 60: zona neutral.
+_Sin movimientos hoy._
 
 ## Posiciones abiertas
 
@@ -28,4 +27,4 @@
 | LCII | 0.0994 | $105.42 |
 | G | 0.2491 | $45.21 |
 
-_Generado automáticamente el 2026-12-03T20:07:24.571Z. Simulación 100% educativa, no es asesoría financiera real._
+_Generado automáticamente el 2026-12-04T20:07:03.888Z. Simulación 100% educativa, no es asesoría financiera real._

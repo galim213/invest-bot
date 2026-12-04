@@ -1,40 +1,18 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T20:07:24.580Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T20:07:03.898Z",
   "name": "global",
   "label": "Internacional (ADRs)",
   "universeLabel": "empresas internacionales en bolsas de EEUU",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-12-03",
-    "totalValue": 271.7837290814227,
+    "date": "2026-12-04",
+    "totalValue": 268.72665168555255,
     "cash": 14.010798578982987,
-    "pnl": -28.216270918577322,
-    "pnlPct": -9.405423639525774
+    "pnl": -31.273348314447446,
+    "pnlPct": -10.424449438149148
   },
-  "trades": [
-    {
-      "date": "2026-12-03",
-      "action": "TRIM",
-      "ticker": "RDWR",
-      "shares": 0.31478177040937333,
-      "price": 40.57500076293945,
-      "usdAmount": 12.765884439232495,
-      "fee": 0.006386135287259878,
-      "realizedPnl": 2.666111623839069,
-      "reason": "Toma de ganancias parcial: +26.5% desde la entrada (umbral +25%). Se vende el 50% de la posición."
-    },
-    {
-      "date": "2026-12-03",
-      "action": "BUY",
-      "ticker": "BN",
-      "shares": 0.29844847287694604,
-      "price": 43.65999984741211,
-      "usdAmount": 13.030260280267841,
-      "fee": 0.006515130140133921,
-      "reason": "Señal técnica de compra (score 74): Tendencia de corto plazo alcista: SMA20 (40.99) por encima de SMA50 (39.00). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 10.8%. RSI 60: zona neutral."
-    }
-  ],
+  "trades": [],
   "positions": [
     {
       "ticker": "MTC",
@@ -307,6 +285,13 @@
       "cash": 14.010798578982987,
       "pnl": -28.216270918577322,
       "pnlPct": -9.405423639525774
+    },
+    {
+      "date": "2026-12-04",
+      "totalValue": 268.72665168555255,
+      "cash": 14.010798578982987,
+      "pnl": -31.273348314447446,
+      "pnlPct": -10.424449438149148
     }
   ]
 }

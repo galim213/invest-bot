@@ -1,4 +1,4 @@
-# Más allá de acciones: mercados y técnicas — 2026-12-03
+# Más allá de acciones: mercados y técnicas — 2026-12-04
 
 > 📚 **Sección educativa.** El motor de trading de este bot opera solo acciones del S&P 500 (satellite) + 10 empresas de calidad (core) — esto es contexto sobre otros mercados y herramientas que existen, para decidir con información, no es asesoría financiera real.
 
@@ -6,27 +6,27 @@
 
 | Categoría | Activo | Precio | Momentum 1m | Momentum 3m |
 |---|---|---|---|---|
-| Cripto | Bitcoin (`BTC-USD`) | $51153.66 | -28.3% | -39.7% |
-| Cripto | Ethereum (`ETH-USD`) | $1565.80 | -22.4% | -42.1% |
-| ETF — dividendos | Dividendo de calidad EEUU (ETF) (`SCHD`) | $35.49 | -0.2% | 1.2% |
-| ETF — dividendos | Alto dividendo EEUU (ETF) (`VYM`) | $162.12 | -0.7% | -1.7% |
-| ETF — internacional | Resto del mundo ex-EEUU (ETF, un solo fondo) (`VXUS`) | $81.19 | -1.3% | -7.7% |
-| ETF — internacional | Mercados desarrollados ex-EEUU (ETF) (`VEA`) | $68.36 | -1.4% | -6.9% |
-| ETF — internacional | Mercados emergentes (ETF) (`VWO`) | $55.01 | -0.6% | -9.8% |
-| ETF — mercado amplio EEUU | Nasdaq-100 (ETF, cargado a tecnología) (`QQQ`) | $670.74 | -2.1% | -6.5% |
-| ETF — mercado amplio EEUU | Mercado total EEUU (ETF, ~3600 empresas) (`VTI`) | $364.25 | -1.9% | -4.4% |
-| ETF — renta fija diversificada | Bonos EEUU diversificados (ETF) (`BND`) | $70.67 | -0.7% | -1.8% |
-| Forex | EUR/USD (`EURUSD=X`) | $1.08 | -3.5% | -6.9% |
-| Forex — relevante para Chile | USD/CLP (`USDCLP=X`) | $1029.38 | 4.9% | 10.6% |
-| Materias primas — diversificado | Canasta amplia de commodities (ETF) (`DBC`) | $29.98 | -7.6% | -6.2% |
-| Materias primas — energía | Gas natural (futuro) (`NG=F`) | $3.66 | 26.5% | 25.7% |
-| Materias primas — energía | Petróleo WTI (futuro) (`CL=F`) | $84.25 | -12.3% | -7.7% |
-| Materias primas — metales | Cobre (futuro) (`HG=F`) | $5.70 | -10.6% | -13.3% |
-| Materias primas — metales | Plata (futuro) (`SI=F`) | $46.63 | -6.0% | -30.4% |
-| Materias primas — metales | Oro (futuro) (`GC=F`) | $3788.60 | -3.9% | -16.5% |
-| Real estate | REITs — bienes raíces EEUU (ETF) (`VNQ`) | $95.35 | 0.4% | -1.4% |
-| Renta fija | Bonos del Tesoro EEUU 20+ años (ETF) (`TLT`) | $79.89 | -1.5% | -2.7% |
-| Renta fija | Bonos del Tesoro EEUU 7-10 años (ETF) (`IEF`) | $90.40 | -0.8% | -2.0% |
+| Cripto | Bitcoin (`BTC-USD`) | $48416.30 | -29.1% | -42.7% |
+| Cripto | Ethereum (`ETH-USD`) | $1534.06 | -20.4% | -42.5% |
+| ETF — dividendos | Dividendo de calidad EEUU (ETF) (`SCHD`) | $35.71 | -1.4% | 2.6% |
+| ETF — dividendos | Alto dividendo EEUU (ETF) (`VYM`) | $161.18 | -2.5% | -1.9% |
+| ETF — internacional | Resto del mundo ex-EEUU (ETF, un solo fondo) (`VXUS`) | $80.45 | -4.1% | -9.0% |
+| ETF — internacional | Mercados desarrollados ex-EEUU (ETF) (`VEA`) | $67.89 | -4.1% | -8.0% |
+| ETF — internacional | Mercados emergentes (ETF) (`VWO`) | $54.19 | -3.7% | -11.8% |
+| ETF — mercado amplio EEUU | Nasdaq-100 (ETF, cargado a tecnología) (`QQQ`) | $653.78 | -5.5% | -9.1% |
+| ETF — mercado amplio EEUU | Mercado total EEUU (ETF, ~3600 empresas) (`VTI`) | $359.28 | -4.7% | -5.4% |
+| ETF — renta fija diversificada | Bonos EEUU diversificados (ETF) (`BND`) | $70.93 | -0.8% | -1.4% |
+| Forex | EUR/USD (`EURUSD=X`) | $1.08 | -3.6% | -6.8% |
+| Forex — relevante para Chile | USD/CLP (`USDCLP=X`) | $1032.10 | 7.0% | 10.5% |
+| Materias primas — diversificado | Canasta amplia de commodities (ETF) (`DBC`) | $29.72 | -5.0% | -6.8% |
+| Materias primas — energía | Petróleo WTI (futuro) (`CL=F`) | $83.17 | -5.6% | -9.1% |
+| Materias primas — energía | Gas natural (futuro) (`NG=F`) | $3.56 | 20.4% | 19.8% |
+| Materias primas — metales | Plata (futuro) (`SI=F`) | $46.42 | -10.9% | -29.7% |
+| Materias primas — metales | Cobre (futuro) (`HG=F`) | $5.66 | -11.6% | -14.2% |
+| Materias primas — metales | Oro (futuro) (`GC=F`) | $3805.70 | -6.6% | -15.0% |
+| Real estate | REITs — bienes raíces EEUU (ETF) (`VNQ`) | $96.41 | -1.7% | 0.4% |
+| Renta fija | Bonos del Tesoro EEUU 20+ años (ETF) (`TLT`) | $80.57 | -1.5% | -2.0% |
+| Renta fija | Bonos del Tesoro EEUU 7-10 años (ETF) (`IEF`) | $90.91 | -0.8% | -1.5% |
 
 _Futuros de materias primas (`=F`) y pares de forex (`=X`) pueden tener mayor volatilidad y mecánica de apalancamiento distinta a una acción — ver la sección de técnicas abajo. Cripto cotiza 24/7, el resto sigue horario de mercado._
 
@@ -94,4 +94,4 @@ Cada técnica tiene un nivel de riesgo y un caso de uso típico. "Implementado e
 **En este bot:** No implementado todavía (mismo motivo: necesita modelo de pricing). Candidato natural para posiciones del satellite con ganancia no realizada grande antes de resultados.
 
 ---
-_Generado automáticamente el 2026-12-03T20:07:24.758Z. Precios: Yahoo Finance (público, retrasado). Las técnicas son contenido educativo estático (investment-techniques.json) — no son recomendaciones de uso, cada una tiene riesgo real de pérdida. No es asesoría financiera real._
+_Generado automáticamente el 2026-12-04T20:07:04.044Z. Precios: Yahoo Finance (público, retrasado). Las técnicas son contenido educativo estático (investment-techniques.json) — no son recomendaciones de uso, cada una tiene riesgo real de pérdida. No es asesoría financiera real._
