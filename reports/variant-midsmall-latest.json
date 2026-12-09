@@ -1,18 +1,50 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T20:06:54.608Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T20:06:58.451Z",
   "name": "midsmall",
   "label": "Mid + Small cap",
   "universeLabel": "S&P MidCap 400 + SmallCap 600",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-12-08",
-    "totalValue": 254.01950583126327,
-    "cash": 12.877282278240221,
-    "pnl": -45.980494168736726,
-    "pnlPct": -15.32683138957891
+    "date": "2026-12-09",
+    "totalValue": 250.12560240857246,
+    "cash": 17.90416705854154,
+    "pnl": -49.87439759142754,
+    "pnlPct": -16.62479919714251
   },
-  "trades": [],
+  "trades": [
+    {
+      "date": "2026-12-09",
+      "action": "SELL",
+      "ticker": "KMPR",
+      "shares": 1.1165441143490114,
+      "price": 29.3700008392334,
+      "usdAmount": 32.77650512468384,
+      "fee": 0.016396450787735786,
+      "realizedPnl": -4.828700987333085,
+      "reason": "Stop-loss: precio -12.8% desde el precio de entrada (umbral -12%)."
+    },
+    {
+      "date": "2026-12-09",
+      "action": "BUY",
+      "ticker": "HRI",
+      "shares": 0.10926561013071662,
+      "price": 151.67999267578125,
+      "usdAmount": 16.573406944341865,
+      "fee": 0.008286703472170934,
+      "reason": "Señal técnica de compra (score 78): Tendencia de corto plazo alcista: SMA20 (151.50) por encima de SMA50 (145.08). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 11.7%. RSI 46: zona neutral."
+    },
+    {
+      "date": "2026-12-09",
+      "action": "BUY",
+      "ticker": "ALSN",
+      "shares": 0.08607275886914567,
+      "price": 129.68499755859375,
+      "usdAmount": 11.162345523806584,
+      "fee": 0.005581172761903292,
+      "reason": "Señal técnica de compra (score 77): Tendencia de corto plazo alcista: SMA20 (125.32) por encima de SMA50 (117.78). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 10.2%. RSI 55: zona neutral."
+    }
+  ],
   "positions": [
     {
       "ticker": "CERT",
@@ -37,12 +69,6 @@
       "shares": 0.15125888400567475,
       "avgCost": 68.91500091552734,
       "openedAt": "2026-11-05"
-    },
-    {
-      "ticker": "KMPR",
-      "shares": 1.1165441143490114,
-      "avgCost": 33.68000030517578,
-      "openedAt": "2026-11-06"
     },
     {
       "ticker": "SEZL",
@@ -85,6 +111,18 @@
       "shares": 0.24907185337053053,
       "avgCost": 45.209999084472656,
       "openedAt": "2026-12-03"
+    },
+    {
+      "ticker": "HRI",
+      "shares": 0.10926561013071662,
+      "avgCost": 151.67999267578125,
+      "openedAt": "2026-12-09"
+    },
+    {
+      "ticker": "ALSN",
+      "shares": 0.08607275886914567,
+      "avgCost": 129.68499755859375,
+      "openedAt": "2026-12-09"
     }
   ],
   "dailySnapshots": [
@@ -304,6 +342,13 @@
       "cash": 12.877282278240221,
       "pnl": -45.980494168736726,
       "pnlPct": -15.32683138957891
+    },
+    {
+      "date": "2026-12-09",
+      "totalValue": 250.12560240857246,
+      "cash": 17.90416705854154,
+      "pnl": -49.87439759142754,
+      "pnlPct": -16.62479919714251
     }
   ]
 }

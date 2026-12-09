@@ -7,61 +7,61 @@
         "shares": 0.26963003922387324,
         "avgCost": 259.614990234375,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "PG": {
         "shares": 0.4424778846418163,
         "avgCost": 158.1999969482422,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "KO": {
         "shares": 0.7549204761597976,
         "avgCost": 92.7249984741211,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "XOM": {
         "shares": 0.39479993734864277,
         "avgCost": 177.30499267578125,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "CVX": {
         "shares": 0.31141560806186497,
         "avgCost": 224.77999877929688,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "JPM": {
         "shares": 0.20850087185935426,
         "avgCost": 335.7300109863281,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "MSFT": {
         "shares": 0.13139864953424787,
         "avgCost": 532.72998046875,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "V": {
         "shares": 0.1720070804742163,
         "avgCost": 406.9599914550781,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "LMT": {
         "shares": 0.1274163591281987,
         "avgCost": 549.3800048828125,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       },
       "TXN": {
         "shares": 0.2490619575637314,
         "avgCost": 279.6499938964844,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-08"
+        "lastDividendCheck": "2026-12-09"
       }
     },
     "history": [
@@ -411,19 +411,21 @@
         "cash": 0,
         "pnl": 5.533160542535484,
         "pnlPct": 0.7904515060764977
+      },
+      {
+        "date": "2026-12-09",
+        "totalValue": 702.0260752318353,
+        "cash": 0,
+        "pnl": 2.026075231835307,
+        "pnlPct": 0.2894393188336153
       }
     ],
     "createdAt": "2026-10-20T18:09:30.329Z"
   },
   "satellite": {
     "startingCapital": 300,
-    "cash": 13.47105719102251,
+    "cash": 13.755800580213815,
     "positions": {
-      "ISRG": {
-        "shares": 0.22130792920459166,
-        "avgCost": 438.4800109863281,
-        "openedAt": "2026-10-20"
-      },
       "TMO": {
         "shares": 0.11445624574396125,
         "avgCost": 690.0800170898438,
@@ -448,6 +450,26 @@
         "shares": 0.03772332690847972,
         "avgCost": 268.70001220703125,
         "openedAt": "2026-11-20"
+      },
+      "CVNA": {
+        "shares": 0.5663111360426171,
+        "avgCost": 76.02999877929688,
+        "openedAt": "2026-12-09"
+      },
+      "NCLH": {
+        "shares": 1.3852420840452095,
+        "avgCost": 18.979999542236328,
+        "openedAt": "2026-12-09"
+      },
+      "APP": {
+        "shares": 0.02315548896335052,
+        "avgCost": 439.25,
+        "openedAt": "2026-12-09"
+      },
+      "HAS": {
+        "shares": 0.08493222798619325,
+        "avgCost": 119.69499969482422,
+        "openedAt": "2026-12-09"
       }
     },
     "history": [
@@ -552,6 +574,57 @@
         "usdAmount": 10.13625840079833,
         "fee": 0.0050681292003991645,
         "reason": "Señal técnica de compra (score 63): Tendencia de corto plazo alcista: SMA20 (262.20) por encima de SMA50 (247.56). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 5.5%. RSI 55: zona neutral."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "SELL",
+        "ticker": "ISRG",
+        "shares": 0.22130792920459166,
+        "price": 406.94500732421875,
+        "usdAmount": 90.0151267926347,
+        "fee": 0.045030078435535116,
+        "realizedPnl": -7.023976436356175,
+        "reason": "Señal técnica de venta (score -35): Tendencia de corto plazo bajista: SMA20 (424.62) por debajo de SMA50 (429.83). Precio por debajo de la media de 200 días: contexto de fondo bajista. Momentum 10d: -6.3%. RSI 44: zona neutral."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "BUY",
+        "ticker": "CVNA",
+        "shares": 0.5663111360426171,
+        "price": 76.02999877929688,
+        "usdAmount": 43.0566349820224,
+        "fee": 0.021528317491011202,
+        "reason": "Señal técnica de compra (score 76): Tendencia de corto plazo alcista: SMA20 (71.15) por encima de SMA50 (66.98). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 15.3%. RSI 57: zona neutral."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "BUY",
+        "ticker": "NCLH",
+        "shares": 1.3852420840452095,
+        "price": 18.979999542236328,
+        "usdAmount": 26.291894121064576,
+        "fee": 0.013145947060532289,
+        "reason": "Señal técnica de compra (score 76): Tendencia de corto plazo alcista: SMA20 (17.92) por encima de SMA50 (16.84). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 11.0%. RSI 57: zona neutral."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "BUY",
+        "ticker": "APP",
+        "shares": 0.02315548896335052,
+        "price": 439.25,
+        "usdAmount": 10.171048527151715,
+        "fee": 0.0050855242635758574,
+        "reason": "Señal técnica de compra (score 73): Tendencia de corto plazo alcista: SMA20 (399.11) por encima de SMA50 (329.44). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 15.3%. RSI 61: zona neutral."
+      },
+      {
+        "date": "2026-12-09",
+        "action": "BUY",
+        "ticker": "HAS",
+        "shares": 0.08493222798619325,
+        "price": 119.69499969482422,
+        "usdAmount": 10.165963002888143,
+        "fee": 0.0050829815014440715,
+        "reason": "Señal técnica de compra (score 69): Tendencia de corto plazo alcista: SMA20 (115.20) por encima de SMA50 (109.70). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 6.6%. RSI 52: zona neutral."
       }
     ],
     "dailySnapshots": [
@@ -799,6 +872,13 @@
         "cash": 13.47105719102251,
         "pnl": -17.81689172863031,
         "pnlPct": -5.938963909543437
+      },
+      {
+        "date": "2026-12-09",
+        "totalValue": 275.17282846398865,
+        "cash": 13.755800580213815,
+        "pnl": -24.82717153601135,
+        "pnlPct": -8.275723845337115
       }
     ],
     "createdAt": "2026-10-20T18:09:30.329Z"
