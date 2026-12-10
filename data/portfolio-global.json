@@ -1,12 +1,7 @@
 {
   "startingCapital": 300,
-  "cash": 14.010798578982987,
+  "cash": 12.832561723775996,
   "positions": {
-    "MTC": {
-      "shares": 6.805807339795702,
-      "avgCost": 5.510000228881836,
-      "openedAt": "2026-10-26"
-    },
     "GMAB": {
       "shares": 0.4739364167580363,
       "avgCost": 44.685001373291016,
@@ -63,6 +58,16 @@
       "shares": 0.29844847287694604,
       "avgCost": 43.65999984741211,
       "openedAt": "2026-12-03"
+    },
+    "ENTX": {
+      "shares": 4.566677455122664,
+      "avgCost": 3.434999942779541,
+      "openedAt": "2026-12-10"
+    },
+    "BEP": {
+      "shares": 0.4653121730417705,
+      "avgCost": 33.69499969482422,
+      "openedAt": "2026-12-10"
     }
   },
   "shorts": {},
@@ -440,6 +445,37 @@
       "usdAmount": 13.030260280267841,
       "fee": 0.006515130140133921,
       "reason": "Señal técnica de compra (score 74): Tendencia de corto plazo alcista: SMA20 (40.99) por encima de SMA50 (39.00). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 10.8%. RSI 60: zona neutral."
+    },
+    {
+      "date": "2026-12-10",
+      "action": "SELL",
+      "ticker": "MTC",
+      "shares": 6.805807339795702,
+      "price": 4.440000057220459,
+      "usdAmount": 30.202676085635275,
+      "fee": 0.01510889248906217,
+      "realizedPnl": -7.297323914364723,
+      "reason": "Stop-loss: precio -19.4% desde el precio de entrada (umbral -12%)."
+    },
+    {
+      "date": "2026-12-10",
+      "action": "BUY",
+      "ticker": "ENTX",
+      "shares": 4.566677455122664,
+      "price": 3.434999942779541,
+      "usdAmount": 15.686536797038972,
+      "fee": 0.007843268398519487,
+      "reason": "Señal técnica de compra (score 78): Tendencia de corto plazo alcista: SMA20 (3.36) por encima de SMA50 (3.09). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 11.5%. RSI 54: zona neutral."
+    },
+    {
+      "date": "2026-12-10",
+      "action": "BUY",
+      "ticker": "BEP",
+      "shares": 0.4653121730417705,
+      "price": 33.69499969482422,
+      "usdAmount": 15.678693528640451,
+      "fee": 0.007839346764320226,
+      "reason": "Señal técnica de compra (score 64): Tendencia de corto plazo alcista: SMA20 (31.58) por encima de SMA50 (29.99). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 11.9%. RSI 76: sobrecompra, riesgo de corrección."
     }
   ],
   "dailySnapshots": [
@@ -666,6 +702,13 @@
       "cash": 14.010798578982987,
       "pnl": -34.450218392011664,
       "pnlPct": -11.483406130670556
+    },
+    {
+      "date": "2026-12-10",
+      "totalValue": 256.79233879564345,
+      "cash": 12.832561723775996,
+      "pnl": -43.207661204356555,
+      "pnlPct": -14.402553734785517
     }
   ],
   "createdAt": "2026-10-26T20:07:55.797Z"
