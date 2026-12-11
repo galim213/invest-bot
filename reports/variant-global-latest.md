@@ -1,16 +1,14 @@
-# Cartera paralela — Internacional (ADRs) — 2026-12-10
+# Cartera paralela — Internacional (ADRs) — 2026-12-11
 
 > 🧪 **Experimento en vivo, no validado por backtest** (no hay dataset point-in-time gratuito para empresas internacionales en bolsas de EEUU, así que no se puede correr validate.js con el mismo rigor que el S&P 500). Mismo motor técnico y mismos umbrales que el satellite de producción, aplicados sobre empresas internacionales en bolsas de EEUU en vez de S&P 500. Capital ficticio independiente — simulación 100% educativa, no es asesoría financiera real.
 
 - Capital inicial: $300.00
-- Valor hoy: **$256.79**
-- P&L: $-43.21 (-14.40%)
+- Valor hoy: **$255.89**
+- P&L: $-44.11 (-14.70%)
 
 ## Movimientos de hoy
 
-- **SELL MTC**: 6.8058 shares @ $4.44 ($30.20). Stop-loss: precio -19.4% desde el precio de entrada (umbral -12%).
-- **BUY ENTX**: 4.5667 shares @ $3.43 ($15.69). Señal técnica de compra (score 78): Tendencia de corto plazo alcista: SMA20 (3.36) por encima de SMA50 (3.09). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 11.5%. RSI 54: zona neutral.
-- **BUY BEP**: 0.4653 shares @ $33.69 ($15.68). Señal técnica de compra (score 64): Tendencia de corto plazo alcista: SMA20 (31.58) por encima de SMA50 (29.99). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 11.9%. RSI 76: sobrecompra, riesgo de corrección.
+_Sin movimientos hoy._
 
 ## Posiciones abiertas
 
@@ -30,4 +28,4 @@
 | ENTX | 4.5667 | $3.43 |
 | BEP | 0.4653 | $33.69 |
 
-_Generado automáticamente el 2026-12-10T20:06:48.353Z. Simulación 100% educativa, no es asesoría financiera real._
+_Generado automáticamente el 2026-12-11T20:06:50.722Z. Simulación 100% educativa, no es asesoría financiera real._

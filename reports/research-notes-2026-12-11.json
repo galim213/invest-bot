@@ -1,0 +1,866 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T20:06:50.649Z",
+  "notes": [
+    {
+      "ticker": "APP",
+      "sector": "Communication Services",
+      "why": null,
+      "currentPrice": 445.02,
+      "nextEarningsDate": "2027-02-10",
+      "analystTarget": 470.22455,
+      "analystRecommendation": "buy",
+      "qualityScore": 81.35416666666667,
+      "secFundamentals": {
+        "ticker": "APP",
+        "cik": 1751008,
+        "entityName": "AppLovin Corporation",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-19",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 5480717000,
+        "netIncome": 3333751000,
+        "eps": null,
+        "totalAssets": 8582749000,
+        "totalLiabilities": 5284047000,
+        "stockholdersEquity": 3298702000,
+        "longTermDebt": 3516136000,
+        "debtToEquityPct": 106.59150174826341,
+        "netMarginPct": 60.82691370490394,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 27 → 29 recomendaciones de compra en los últimos meses.",
+        "P/E futuro (21.2) más bajo que el actual (30.0) — el mercado espera que las ganancias crezcan.",
+        "Margen neto de 60.8% según su último resultado presentado a la SEC — rentabilidad sólida.",
+        "Percentil de calidad fundamental 81/100 — entre lo mejor del universo en ROE/margen/crecimiento/deuda."
+      ],
+      "bear": [],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 42.86689286689287,
+        "low": 225.19,
+        "high": 738.01
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "sector": "Technology",
+      "why": "Ingresos recurrentes de software empresarial (Office 365, Azure) que generan flujo de caja predecible década tras década — el ejemplo de libro de texto de 'switching costs' altos: migrar una empresa entera fuera de Microsoft es carísimo y lento.",
+      "currentPrice": 441.065,
+      "nextEarningsDate": "2027-01-27",
+      "analystTarget": 636.5469,
+      "analystRecommendation": "strong_buy",
+      "qualityScore": 70.14501633986929,
+      "secFundamentals": {
+        "ticker": "MSFT",
+        "cik": 789019,
+        "entityName": "MICROSOFT CORP",
+        "fiscalYear": 2026,
+        "filedDate": "2026-07-29",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-07-01 a 2026-06-30)",
+        "revenue": 331839000000,
+        "netIncome": 133749000000,
+        "eps": null,
+        "totalAssets": 779403000000,
+        "totalLiabilities": 308894000000,
+        "stockholdersEquity": 470509000000,
+        "longTermDebt": 31090000000,
+        "debtToEquityPct": 6.607737577814666,
+        "netMarginPct": 40.30538905915218,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 53 → 55 recomendaciones de compra en los últimos meses.",
+        "P/E futuro (18.2) más bajo que el actual (23.0) — el mercado espera que las ganancias crezcan.",
+        "Margen neto de 40.3% según su último resultado presentado a la SEC — rentabilidad sólida.",
+        "Percentil de calidad fundamental 70/100 — entre lo mejor del universo en ROE/margen/crecimiento/deuda."
+      ],
+      "bear": [
+        "4 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 43.75565610859729,
+        "low": 349.2,
+        "high": 559.15
+      }
+    },
+    {
+      "ticker": "V",
+      "sector": "Financial Services",
+      "why": "No presta plata, solo procesa transacciones — negocio de infraestructura con márgenes altísimos y casi sin riesgo crediticio directo, a diferencia de un banco tradicional.",
+      "currentPrice": 429.58,
+      "nextEarningsDate": "2027-01-26",
+      "analystTarget": 458.28842,
+      "analystRecommendation": "strong_buy",
+      "qualityScore": 71.4562908496732,
+      "secFundamentals": {
+        "ticker": "V",
+        "cik": 1403161,
+        "entityName": "VISA INC.",
+        "fiscalYear": 2026,
+        "filedDate": "2026-11-05",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-10-01 a 2026-09-30)",
+        "revenue": 45903000000,
+        "netIncome": 23504000000,
+        "eps": null,
+        "totalAssets": 94360000000,
+        "totalLiabilities": 58249000000,
+        "stockholdersEquity": 36111000000,
+        "longTermDebt": 19355000000,
+        "debtToEquityPct": 53.59862645731218,
+        "netMarginPct": 51.203625035400734,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 36 → 37 recomendaciones de compra en los últimos meses.",
+        "P/E futuro (25.1) más bajo que el actual (34.9) — el mercado espera que las ganancias crezcan.",
+        "Margen neto de 51.2% según su último resultado presentado a la SEC — rentabilidad sólida.",
+        "Percentil de calidad fundamental 71/100 — entre lo mejor del universo en ROE/margen/crecimiento/deuda."
+      ],
+      "bear": [
+        "3 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 91.47229338007278,
+        "low": 293.89,
+        "high": 442.23
+      }
+    },
+    {
+      "ticker": "TXN",
+      "sector": "Technology",
+      "why": "Líder en chips analógicos (no los de IA de moda, los que están en cada electrodoméstico, auto, sensor). Negocio menos glamoroso pero con márgenes altísimos y ciclos de producto mucho más largos que los chips digitales.",
+      "currentPrice": 277.1486,
+      "nextEarningsDate": "2027-01-26",
+      "analystTarget": 342.2414,
+      "analystRecommendation": "buy",
+      "qualityScore": 61.28063725490196,
+      "secFundamentals": {
+        "ticker": "TXN",
+        "cik": 97476,
+        "entityName": "TEXAS INSTRUMENTS INC",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-06",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 17682000000,
+        "netIncome": 5001000000,
+        "eps": null,
+        "totalAssets": 36839000000,
+        "totalLiabilities": 17654000000,
+        "stockholdersEquity": 19185000000,
+        "longTermDebt": 12905000000,
+        "debtToEquityPct": 67.2660933020589,
+        "netMarginPct": 28.28299966067187,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 20 → 21 recomendaciones de compra en los últimos meses.",
+        "P/E futuro (23.5) más bajo que el actual (35.9) — el mercado espera que las ganancias crezcan.",
+        "Margen neto de 28.3% según su último resultado presentado a la SEC — rentabilidad sólida."
+      ],
+      "bear": [
+        "5 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 64.57973721900491,
+        "low": 173.44,
+        "high": 334.03
+      }
+    },
+    {
+      "ticker": "XOM",
+      "sector": "Energy",
+      "why": "Integración vertical completa (exploración, refinación, química) que le da control de costos en todo el ciclo del petróleo. Balance históricamente más conservador que la mayoría de sus pares, lo que le permitió seguir pagando dividendo incluso en los peores años del sector (2015-2016, 2020).",
+      "currentPrice": 152.94,
+      "nextEarningsDate": "2027-01-29",
+      "analystTarget": 184.27274,
+      "analystRecommendation": "buy",
+      "qualityScore": 55.049019607843135,
+      "secFundamentals": {
+        "ticker": "XOM",
+        "cik": 2115436,
+        "entityName": "ExxonMobil Holdings Corporation",
+        "fiscalYear": 2026,
+        "filedDate": "2026-11-02",
+        "resultsArePartial": true,
+        "resultsPeriodLabel": "10-Q Q3 (2026-01-01 a 2026-09-30)",
+        "revenue": 314319000000,
+        "netIncome": 34121000000,
+        "eps": null,
+        "totalAssets": 470917000000,
+        "totalLiabilities": 198397000000,
+        "stockholdersEquity": 265789000000,
+        "longTermDebt": null,
+        "debtToEquityPct": null,
+        "netMarginPct": 10.855532118643799,
+        "source": "SEC EDGAR (último período disponible, no un año completo)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.",
+        "P/E futuro (12.3) más bajo que el actual (15.7) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 51.87440790364054,
+        "low": 114.61,
+        "high": 188.5
+      }
+    },
+    {
+      "ticker": "TMO",
+      "sector": "Healthcare",
+      "why": null,
+      "currentPrice": 668.115,
+      "nextEarningsDate": "2027-01-28",
+      "analystTarget": 761.9696,
+      "analystRecommendation": "strong_buy",
+      "qualityScore": 31.830065359477125,
+      "secFundamentals": {
+        "ticker": "TMO",
+        "cik": 97745,
+        "entityName": "THERMO FISHER SCIENTIFIC INC.",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-26",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 44556000000,
+        "netIncome": 6704000000,
+        "eps": null,
+        "totalAssets": 114233000000,
+        "totalLiabilities": null,
+        "stockholdersEquity": 54761000000,
+        "longTermDebt": 41108000000,
+        "debtToEquityPct": 75.06802286298642,
+        "netMarginPct": 15.046233952778525,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 23 → 24 recomendaciones de compra en los últimos meses.",
+        "P/E futuro (24.0) más bajo que el actual (35.2) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [
+        "5 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 79.66232166683776,
+        "low": 435.27,
+        "high": 727.56
+      }
+    },
+    {
+      "ticker": "KO",
+      "sector": "Consumer Defensive",
+      "why": "Más de 60 años aumentando el dividendo. El negocio real no es la bebida, es la distribución global y la marca — Warren Buffett la tiene en Berkshire desde 1988 como ejemplo clásico de moat de marca.",
+      "currentPrice": 94.58,
+      "nextEarningsDate": "2027-02-09",
+      "analystTarget": 100.64,
+      "analystRecommendation": "buy",
+      "qualityScore": 51.119281045751634,
+      "secFundamentals": {
+        "ticker": "KO",
+        "cik": 21344,
+        "entityName": "COCA COLA CO",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-20",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 47941000000,
+        "netIncome": 13107000000,
+        "eps": null,
+        "totalAssets": 107950000000,
+        "totalLiabilities": null,
+        "stockholdersEquity": 37372000000,
+        "longTermDebt": 35104000000,
+        "debtToEquityPct": 93.93128545435086,
+        "netMarginPct": 27.33985523873094,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "Margen neto de 27.3% según su último resultado presentado a la SEC — rentabilidad sólida."
+      ],
+      "bear": [
+        "5 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 82.03664764193451,
+        "low": 67.27,
+        "high": 100.56
+      }
+    },
+    {
+      "ticker": "CVX",
+      "sector": "Energy",
+      "why": "Segunda integrada de EEUU, con activos de bajo costo de extracción en Permian Basin. Historial de más de 35 años consecutivos aumentando el dividendo — ese tipo de constancia solo se sostiene con disciplina de capital real, no promesas.",
+      "currentPrice": 199.165,
+      "nextEarningsDate": "2027-01-29",
+      "analystTarget": 243.16667,
+      "analystRecommendation": "buy",
+      "qualityScore": 55.974264705882355,
+      "secFundamentals": {
+        "ticker": "CVX",
+        "cik": 93410,
+        "entityName": "Chevron Corp",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-24",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 189031000000,
+        "netIncome": 12299000000,
+        "eps": null,
+        "totalAssets": 333786000000,
+        "totalLiabilities": 133809000000,
+        "stockholdersEquity": 194327000000,
+        "longTermDebt": 25676000000,
+        "debtToEquityPct": 13.212780519433737,
+        "netMarginPct": 6.50634022990938,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "P/E futuro (12.1) más bajo que el actual (14.6) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [
+        "6 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 58.53428158684297,
+        "low": 146.49,
+        "high": 236.48
+      }
+    },
+    {
+      "ticker": "LMT",
+      "sector": "Industrials",
+      "why": "Fabricante del F-35, el programa de defensa más caro de la historia — contratos gubernamentales plurianuales que dan visibilidad de ingresos a 10+ años, algo rarísimo fuera de este sector. Barrera de entrada altísima: nadie nuevo puede competir por estos contratos.",
+      "currentPrice": 609.705,
+      "nextEarningsDate": "2027-01-26",
+      "analystTarget": 665.9167,
+      "analystRecommendation": "buy",
+      "qualityScore": 48.37826797385621,
+      "secFundamentals": {
+        "ticker": "LMT",
+        "cik": 936468,
+        "entityName": "LOCKHEED MARTIN CORPORATION",
+        "fiscalYear": 2025,
+        "filedDate": "2026-01-29",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 75048000000,
+        "netIncome": 5017000000,
+        "eps": null,
+        "totalAssets": 64510000000,
+        "totalLiabilities": 54447000000,
+        "stockholdersEquity": 10063000000,
+        "longTermDebt": 20498000000,
+        "debtToEquityPct": 203.69671072244859,
+        "netMarginPct": 6.685054898198486,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 10 → 14 recomendaciones de compra en los últimos meses.",
+        "P/E futuro (18.3) más bajo que el actual (21.7) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [
+        "Deuda/equity de 204% — nivel de apalancamiento alto, más sensible a subas de tasas.",
+        "3 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 64.18063112078349,
+        "low": 462.25,
+        "high": 692
+      }
+    },
+    {
+      "ticker": "J",
+      "sector": "Industrials",
+      "why": null,
+      "currentPrice": 150.06,
+      "nextEarningsDate": "2027-02-02",
+      "analystTarget": 173.33333,
+      "analystRecommendation": "buy",
+      "qualityScore": 25.394199346405227,
+      "secFundamentals": {
+        "ticker": "J",
+        "cik": 52988,
+        "entityName": "Jacobs Solutions Inc.",
+        "fiscalYear": 2018,
+        "filedDate": "2018-11-21",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2017-09-30 a 2018-09-28)",
+        "revenue": 14984646000,
+        "netIncome": 381661000,
+        "eps": null,
+        "totalAssets": 12023728000,
+        "totalLiabilities": null,
+        "stockholdersEquity": 3345064000,
+        "longTermDebt": 3580483000,
+        "debtToEquityPct": 107.03780256521252,
+        "netMarginPct": 2.5470137899820924,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "P/E futuro (15.9) más bajo que el actual (44.7) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [
+        "Percentil de calidad fundamental 25/100 — por debajo de la mayoría del universo."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 78.7997159090909,
+        "low": 105.68,
+        "high": 162
+      }
+    },
+    {
+      "ticker": "CVNA",
+      "sector": "Consumer Cyclical",
+      "why": null,
+      "currentPrice": 78.07,
+      "nextEarningsDate": "2027-02-17",
+      "analystTarget": 82,
+      "analystRecommendation": "buy",
+      "qualityScore": 48.63153594771242,
+      "secFundamentals": {
+        "ticker": "CVNA",
+        "cik": 1690820,
+        "entityName": "CARVANA CO.",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-18",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 20322000000,
+        "netIncome": 1407000000,
+        "eps": null,
+        "totalAssets": 15195000000,
+        "totalLiabilities": 9542000000,
+        "stockholdersEquity": 4352000000,
+        "longTermDebt": 4874000000,
+        "debtToEquityPct": 111.99448529411764,
+        "netMarginPct": 6.923531148509005,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "POSITIVO",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 16 → 17 recomendaciones de compra en los últimos meses."
+      ],
+      "bear": [
+        "6 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 55.00768979820104,
+        "low": 54.464,
+        "high": 97.378
+      }
+    },
+    {
+      "ticker": "JNJ",
+      "sector": "Healthcare",
+      "why": "Más de 60 años aumentando el dividendo, diversificada entre farmacéutica y dispositivos médicos — la demanda de salud es mucho menos sensible a recesiones que casi cualquier otro sector.",
+      "currentPrice": 259.898,
+      "nextEarningsDate": "2027-01-26",
+      "analystTarget": 284.66544,
+      "analystRecommendation": "buy",
+      "qualityScore": 38.12908496732026,
+      "secFundamentals": {
+        "ticker": "JNJ",
+        "cik": 200406,
+        "entityName": "Johnson & Johnson",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-11",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2024-12-30 a 2025-12-28)",
+        "revenue": 94193000000,
+        "netIncome": 26804000000,
+        "eps": null,
+        "totalAssets": 197425000000,
+        "totalLiabilities": 115896000000,
+        "stockholdersEquity": 81529000000,
+        "longTermDebt": 35799000000,
+        "debtToEquityPct": 43.90952912460597,
+        "netMarginPct": 28.45646704107524,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "NEUTRAL",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.",
+        "P/E futuro (23.0) más bajo que el actual (39.4) — el mercado espera que las ganancias crezcan.",
+        "Margen neto de 28.5% según su último resultado presentado a la SEC — rentabilidad sólida."
+      ],
+      "bear": [
+        "Los analistas se pusieron más cautos: recomendaciones de compra bajaron de 16 a 16.",
+        "Payout ratio de 80% — reparte más del 80% de las ganancias como dividendo, poco margen de error.",
+        "5 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [
+        "Si el payout ratio sigue subiendo por encima del 100%, el dividendo actual no es sostenible con las ganancias actuales."
+      ],
+      "priceContext": {
+        "pctOfRange": 66.02641593910906,
+        "low": 200.91,
+        "high": 290.25
+      }
+    },
+    {
+      "ticker": "PG",
+      "sector": "Consumer Defensive",
+      "why": "Más de 65 años consecutivos aumentando el dividendo (\"Dividend King\") — marcas (Tide, Gillette, Pampers) que la gente sigue comprando en recesiones, lo que hace el negocio muy predecible aunque poco emocionante.",
+      "currentPrice": 173.62,
+      "nextEarningsDate": "2027-01-22",
+      "analystTarget": 178.56522,
+      "analystRecommendation": "buy",
+      "qualityScore": 45.224673202614376,
+      "secFundamentals": {
+        "ticker": "PG",
+        "cik": 80424,
+        "entityName": "PROCTER & GAMBLE Co",
+        "fiscalYear": 2026,
+        "filedDate": "2026-08-04",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-07-01 a 2026-06-30)",
+        "revenue": 87032000000,
+        "netIncome": 16046000000,
+        "eps": null,
+        "totalAssets": 133132000000,
+        "totalLiabilities": 77795000000,
+        "stockholdersEquity": 55337000000,
+        "longTermDebt": 21897000000,
+        "debtToEquityPct": 39.57026943997687,
+        "netMarginPct": 18.436896773600512,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "NEUTRAL",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "P/E futuro (23.3) más bajo que el actual (26.1) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [
+        "Los analistas se pusieron más cautos: recomendaciones de compra bajaron de 14 a 15.",
+        "4 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 88.62629246676514,
+        "low": 137.62,
+        "high": 178.24
+      }
+    },
+    {
+      "ticker": "JPM",
+      "sector": "Financial Services",
+      "why": "El banco más grande de EEUU por activos, con el balance más sólido entre los grandes bancos — salió de la crisis de 2008 y de los problemas bancarios de 2023 (SVB, etc.) comprando activos de competidores en problemas, no necesitando rescate.",
+      "currentPrice": 302.715,
+      "nextEarningsDate": "2027-01-14",
+      "analystTarget": 372.91666,
+      "analystRecommendation": "buy",
+      "qualityScore": 56.36293733179547,
+      "secFundamentals": {
+        "ticker": "JPM",
+        "cik": 19617,
+        "entityName": "JPMORGAN CHASE & CO",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-13",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 182447000000,
+        "netIncome": 57048000000,
+        "eps": null,
+        "totalAssets": 5091545000000,
+        "totalLiabilities": 4719177000000,
+        "stockholdersEquity": 372368000000,
+        "longTermDebt": 269929000000,
+        "debtToEquityPct": 72.48984875177244,
+        "netMarginPct": 31.268258727192006,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "NEUTRAL",
+      "bull": [
+        "Los analistas se pusieron más optimistas: 15 → 16 recomendaciones de compra en los últimos meses.",
+        "Margen neto de 31.3% según su último resultado presentado a la SEC — rentabilidad sólida."
+      ],
+      "bear": [
+        "Le falló a las expectativas de ganancias en 2/4 de los últimos trimestres.",
+        "4 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 27.019450800915283,
+        "low": 279.1,
+        "high": 366.5
+      }
+    },
+    {
+      "ticker": "CRL",
+      "sector": "Healthcare",
+      "why": null,
+      "currentPrice": 326.78,
+      "nextEarningsDate": "2027-02-17",
+      "analystTarget": 355.26666,
+      "analystRecommendation": "buy",
+      "qualityScore": 6.5625,
+      "secFundamentals": {
+        "ticker": "CRL",
+        "cik": 1100682,
+        "entityName": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-18",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2024-12-29 a 2025-12-27)",
+        "revenue": 4015382000,
+        "netIncome": -144338000,
+        "eps": null,
+        "totalAssets": 7451507000,
+        "totalLiabilities": 4176241000,
+        "stockholdersEquity": 3227011000,
+        "longTermDebt": 1626760000,
+        "debtToEquityPct": 50.4107361270228,
+        "netMarginPct": -3.5946268624006383,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "NEUTRAL",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "Los analistas se pusieron más optimistas: 14 → 15 recomendaciones de compra en los últimos meses.",
+        "P/E futuro (25.2) más bajo que el actual (355.2) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [
+        "Margen neto negativo (-3.6%) según su último resultado presentado a la SEC.",
+        "5 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite.",
+        "Percentil de calidad fundamental 7/100 — por debajo de la mayoría del universo."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 77.35937968555882,
+        "low": 146.2,
+        "high": 379.63
+      }
+    },
+    {
+      "ticker": "MAR",
+      "sector": "Consumer Cyclical",
+      "why": null,
+      "currentPrice": 419.815,
+      "nextEarningsDate": "2027-02-09",
+      "analystTarget": 425.23077,
+      "analystRecommendation": "buy",
+      "qualityScore": 54.16666666666667,
+      "secFundamentals": {
+        "ticker": "MAR",
+        "cik": 1048286,
+        "entityName": "MARRIOTT INTERNATIONAL INC /MD/",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-10",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 26186000000,
+        "netIncome": 2601000000,
+        "eps": null,
+        "totalAssets": 28022000000,
+        "totalLiabilities": null,
+        "stockholdersEquity": -5084000000,
+        "longTermDebt": 23000000,
+        "debtToEquityPct": -0.45239968528717545,
+        "netMarginPct": 9.93278851294585,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "NEUTRAL",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.",
+        "P/E futuro (31.0) más bajo que el actual (41.9) — el mercado espera que las ganancias crezcan."
+      ],
+      "bear": [
+        "Los analistas se pusieron más cautos: recomendaciones de compra bajaron de 14 a 13.",
+        "8 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 88.70445052570935,
+        "low": 296.64,
+        "high": 435.5
+      }
+    },
+    {
+      "ticker": "NCLH",
+      "sector": "Consumer Cyclical",
+      "why": null,
+      "currentPrice": 19.105,
+      "nextEarningsDate": "2027-03-01",
+      "analystTarget": 19.625,
+      "analystRecommendation": "buy",
+      "qualityScore": 31.209150326797385,
+      "secFundamentals": {
+        "ticker": "NCLH",
+        "cik": 1513761,
+        "entityName": "NORWEGIAN CRUISE LINE HOLDINGS LTD.",
+        "fiscalYear": 2017,
+        "filedDate": "2018-02-27",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2017-01-01 a 2017-12-31)",
+        "revenue": 5396175000,
+        "netIncome": 423246000,
+        "eps": null,
+        "totalAssets": 24013109000,
+        "totalLiabilities": 20864161000,
+        "stockholdersEquity": 3148948000,
+        "longTermDebt": 1552480000,
+        "debtToEquityPct": 49.30154451581925,
+        "netMarginPct": 7.843444662191275,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "NEUTRAL",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres.",
+        "7 compra(s) de insiders registrada(s) — ejecutivos poniendo plata propia en la empresa."
+      ],
+      "bear": [
+        "P/E futuro (13.5) más alto que el actual (10.1) — el mercado espera que las ganancias se achiquen.",
+        "Deuda/equity de 509% — nivel de apalancamiento alto, más sensible a subas de tasas."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 47.608695652173914,
+        "low": 13.63,
+        "high": 25.13
+      }
+    },
+    {
+      "ticker": "ALL",
+      "sector": "Financial Services",
+      "why": null,
+      "currentPrice": 253.0326,
+      "nextEarningsDate": "2027-02-03",
+      "analystTarget": 279.5909,
+      "analystRecommendation": "buy",
+      "qualityScore": 57.5531045751634,
+      "secFundamentals": {
+        "ticker": "ALL",
+        "cik": 899051,
+        "entityName": "ALLSTATE CORP",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-20",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 67685000000,
+        "netIncome": 10282000000,
+        "eps": null,
+        "totalAssets": 127849000000,
+        "totalLiabilities": 95557000000,
+        "stockholdersEquity": 32311000000,
+        "longTermDebt": 7494000000,
+        "debtToEquityPct": 23.193339729503883,
+        "netMarginPct": 15.190958114796485,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "CAUTELA",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres."
+      ],
+      "bear": [
+        "P/E futuro (8.8) más alto que el actual (5.8) — el mercado espera que las ganancias se achiquen.",
+        "4 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 68.79595465659035,
+        "low": 191.13,
+        "high": 281.11
+      }
+    },
+    {
+      "ticker": "HAS",
+      "sector": "Consumer Cyclical",
+      "why": null,
+      "currentPrice": 119.03,
+      "nextEarningsDate": "2027-02-09",
+      "analystTarget": 128.46153,
+      "analystRecommendation": "strong_buy",
+      "qualityScore": 62.80024509803921,
+      "secFundamentals": {
+        "ticker": "HAS",
+        "cik": 46080,
+        "entityName": "HASBRO, INC.",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-25",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2024-12-30 a 2025-12-28)",
+        "revenue": 5365900000,
+        "netIncome": -322400000,
+        "eps": null,
+        "totalAssets": 6404900000,
+        "totalLiabilities": 5466700000,
+        "stockholdersEquity": 938200000,
+        "longTermDebt": 2616400000,
+        "debtToEquityPct": 278.87444041782135,
+        "netMarginPct": -6.008311746398554,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "CAUTELA",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 4/4 de los últimos trimestres."
+      ],
+      "bear": [
+        "Los analistas se pusieron más cautos: recomendaciones de compra bajaron de 12 a 12.",
+        "Deuda/equity de 410% — nivel de apalancamiento alto, más sensible a subas de tasas.",
+        "Margen neto negativo (-6.0%) según su último resultado presentado a la SEC.",
+        "7 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 88.6910782925349,
+        "low": 75.19,
+        "high": 124.62
+      }
+    }
+  ]
+}
