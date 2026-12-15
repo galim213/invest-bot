@@ -1,10 +1,10 @@
-# Cartera paralela — Internacional (ADRs) — 2026-12-14
+# Cartera paralela — Internacional (ADRs) — 2026-12-15
 
 > 🧪 **Experimento en vivo, no validado por backtest** (no hay dataset point-in-time gratuito para empresas internacionales en bolsas de EEUU, así que no se puede correr validate.js con el mismo rigor que el S&P 500). Mismo motor técnico y mismos umbrales que el satellite de producción, aplicados sobre empresas internacionales en bolsas de EEUU en vez de S&P 500. Capital ficticio independiente — simulación 100% educativa, no es asesoría financiera real.
 
 - Capital inicial: $300.00
-- Valor hoy: **$258.19**
-- P&L: $-41.81 (-13.94%)
+- Valor hoy: **$261.65**
+- P&L: $-38.35 (-12.78%)
 
 ## Movimientos de hoy
 
@@ -28,4 +28,4 @@ _Sin movimientos hoy._
 | ENTX | 4.5667 | $3.43 |
 | BEP | 0.4653 | $33.69 |
 
-_Generado automáticamente el 2026-12-14T20:06:57.695Z. Simulación 100% educativa, no es asesoría financiera real._
+_Generado automáticamente el 2026-12-15T20:06:58.501Z. Simulación 100% educativa, no es asesoría financiera real._
