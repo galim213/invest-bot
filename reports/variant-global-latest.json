@@ -1,18 +1,40 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T20:01:55.130Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T20:02:02.830Z",
   "name": "global",
   "label": "Internacional (ADRs)",
   "universeLabel": "empresas internacionales en bolsas de EEUU",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-12-16",
-    "totalValue": 260.66143671345606,
-    "cash": 12.832561723775996,
-    "pnl": -39.338563286543945,
-    "pnlPct": -13.112854428847982
+    "date": "2026-12-17",
+    "totalValue": 262.210066821615,
+    "cash": 13.103381624391215,
+    "pnl": -37.78993317838501,
+    "pnlPct": -12.596644392795003
   },
-  "trades": [],
+  "trades": [
+    {
+      "date": "2026-12-17",
+      "action": "TRIM",
+      "ticker": "DMRA",
+      "shares": 0.4554111499630526,
+      "price": 33.54999923706055,
+      "usdAmount": 15.271404211942377,
+      "fee": 0.007639521866904641,
+      "realizedPnl": 3.3988356713860486,
+      "reason": "Toma de ganancias parcial: +28.7% desde la entrada (umbral +25%). Se vende el 50% de la posición."
+    },
+    {
+      "date": "2026-12-17",
+      "action": "BUY",
+      "ticker": "LBTYA",
+      "shares": 1.2689875835744235,
+      "price": 11.8149995803833,
+      "usdAmount": 14.993087767443434,
+      "fee": 0.007496543883721717,
+      "reason": "Señal técnica de compra (score 66): Tendencia de corto plazo alcista: SMA20 (10.82) por encima de SMA50 (9.64). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 14.0%. RSI 74: sobrecompra, riesgo de corrección."
+    }
+  ],
   "positions": [
     {
       "ticker": "GMAB",
@@ -66,9 +88,10 @@
     },
     {
       "ticker": "DMRA",
-      "shares": 0.9108222999261052,
+      "shares": 0.4554111499630526,
       "avgCost": 26.06999969482422,
-      "openedAt": "2026-11-27"
+      "openedAt": "2026-11-27",
+      "trimmedProfit": true
     },
     {
       "ticker": "ALC",
@@ -93,6 +116,12 @@
       "shares": 0.4653121730417705,
       "avgCost": 33.69499969482422,
       "openedAt": "2026-12-10"
+    },
+    {
+      "ticker": "LBTYA",
+      "shares": 1.2689875835744235,
+      "avgCost": 11.8149995803833,
+      "openedAt": "2026-12-17"
     }
   ],
   "dailySnapshots": [
@@ -354,6 +383,13 @@
       "cash": 12.832561723775996,
       "pnl": -39.338563286543945,
       "pnlPct": -13.112854428847982
+    },
+    {
+      "date": "2026-12-17",
+      "totalValue": 262.210066821615,
+      "cash": 13.103381624391215,
+      "pnl": -37.78993317838501,
+      "pnlPct": -12.596644392795003
     }
   ]
 }

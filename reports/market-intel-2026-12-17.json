@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T20:02:01.885Z",
+  "sectorRotation": {
+    "rows": [
+      {
+        "ticker": "XLC",
+        "sector": "Comunicaciones",
+        "lastClose": 111.30999755859375,
+        "momentum1m": 0.05747667964639794,
+        "momentum3m": 0.004512228237669725
+      },
+      {
+        "ticker": "ITA",
+        "sector": "Aeroespacial y Defensa",
+        "lastClose": 71.32009887695312,
+        "momentum1m": 0.024714086789407112,
+        "momentum3m": 0.0005625715255749554
+      },
+      {
+        "ticker": "XLRE",
+        "sector": "Bienes raíces",
+        "lastClose": 44.23500061035156,
+        "momentum1m": 0.014796982232297123,
+        "momentum3m": 0.04008939289894039
+      },
+      {
+        "ticker": "XLK",
+        "sector": "Tecnología",
+        "lastClose": 165.1649932861328,
+        "momentum1m": 0.01166849714194441,
+        "momentum3m": -0.12887664573197358
+      },
+      {
+        "ticker": "SMH",
+        "sector": "Semiconductores",
+        "lastClose": 464.7799987792969,
+        "momentum1m": 0.010171685750267783,
+        "momentum3m": -0.18886562167661977
+      },
+      {
+        "ticker": "XLI",
+        "sector": "Industrial",
+        "lastClose": 163.39999389648438,
+        "momentum1m": -0.008194270734540971,
+        "momentum3m": -0.03740798882777982
+      },
+      {
+        "ticker": "XLY",
+        "sector": "Consumo discrecional",
+        "lastClose": 115.23999786376953,
+        "momentum1m": -0.015883865367962574,
+        "momentum3m": 0.03791767207744643
+      },
+      {
+        "ticker": "XLU",
+        "sector": "Servicios públicos",
+        "lastClose": 42.595001220703125,
+        "momentum1m": -0.019000391133877078,
+        "momentum3m": 0.03637476404101013
+      },
+      {
+        "ticker": "XLP",
+        "sector": "Consumo básico",
+        "lastClose": 87.8949966430664,
+        "momentum1m": -0.03897881562532715,
+        "momentum3m": 0.0615337367575185
+      },
+      {
+        "ticker": "XLV",
+        "sector": "Salud",
+        "lastClose": 177.47999572753906,
+        "momentum1m": -0.041891651562876726,
+        "momentum3m": 0.05398180634739892
+      },
+      {
+        "ticker": "XLB",
+        "sector": "Materiales",
+        "lastClose": 48.45000076293945,
+        "momentum1m": -0.04701021602036286,
+        "momentum3m": -0.03080617851210634
+      },
+      {
+        "ticker": "XLF",
+        "sector": "Financiero",
+        "lastClose": 54.27000045776367,
+        "momentum1m": -0.04906254165118708,
+        "momentum3m": -0.02846401960642377
+      },
+      {
+        "ticker": "XLE",
+        "sector": "Energía",
+        "lastClose": 58.76499938964844,
+        "momentum1m": -0.07252211452713288,
+        "momentum3m": -0.0862229572298333
+      }
+    ],
+    "errors": []
+  },
+  "qualityCompanies": {
+    "companies": [
+      {
+        "ticker": "XOM",
+        "name": "ExxonMobil",
+        "sector": "Energía",
+        "why": "Integración vertical completa (exploración, refinación, química) que le da control de costos en todo el ciclo del petróleo. Balance históricamente más conservador que la mayoría de sus pares, lo que le permitió seguir pagando dividendo incluso en los peores años del sector (2015-2016, 2020).",
+        "fundamentals": {
+          "marketCap": 612903157760,
+          "trailingPE": 15.950106,
+          "forwardPE": 12.317533,
+          "dividendYield": 0.0291,
+          "profitMargin": 0.10463,
+          "returnOnEquity": 0.15528,
+          "revenueGrowth": 0.326,
+          "debtToEquity": 12.568,
+          "currentPrice": 150.25,
+          "analystTargetMean": 183.34782,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "CVX",
+        "name": "Chevron",
+        "sector": "Energía",
+        "why": "Segunda integrada de EEUU, con activos de bajo costo de extracción en Permian Basin. Historial de más de 35 años consecutivos aumentando el dividendo — ese tipo de constancia solo se sostiene con disciplina de capital real, no promesas.",
+        "fundamentals": {
+          "marketCap": 384953090048,
+          "trailingPE": 14.484949,
+          "forwardPE": 11.958813,
+          "dividendYield": 0.0369,
+          "profitMargin": 0.11873999,
+          "returnOnEquity": 0.13853,
+          "revenueGrowth": 0.348,
+          "debtToEquity": 16.769,
+          "currentPrice": 197.285,
+          "analystTargetMean": 241.52,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "COP",
+        "name": "ConocoPhillips",
+        "sector": "Energía",
+        "why": "Pure-play de exploración y producción (sin refinación), lo que la hace más sensible al precio del crudo pero con menor costo de producción por barril que la mayoría — eficiencia operativa como ventaja central.",
+        "fundamentals": {
+          "marketCap": 150487613440,
+          "trailingPE": 13.412013,
+          "forwardPE": 11.496173,
+          "dividendYield": 0.0301,
+          "profitMargin": 0.16758,
+          "returnOnEquity": 0.17656,
+          "revenueGrowth": 0.293,
+          "debtToEquity": 35.25,
+          "currentPrice": 127.28,
+          "analystTargetMean": 154.31033,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "SLB",
+        "name": "Schlumberger (SLB)",
+        "sector": "Energía",
+        "why": "Líder mundial en servicios petroleros (no produce petróleo, vende la tecnología para extraerlo) — modelo de negocio distinto al de las integradas, se beneficia de la inversión en exploración de TODA la industria, no de un solo pozo.",
+        "fundamentals": {
+          "marketCap": 63875182592,
+          "trailingPE": 21.007282,
+          "forwardPE": 14.058723,
+          "dividendYield": 0.028199999,
+          "profitMargin": 0.08396,
+          "returnOnEquity": 0.1166,
+          "revenueGrowth": 0.058,
+          "debtToEquity": 47.08,
+          "currentPrice": 43.275,
+          "analystTargetMean": 61.86207,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "NEE",
+        "name": "NextEra Energy",
+        "sector": "Energía (renovable/utility)",
+        "why": "La mayor generadora de energía eólica y solar de EEUU, combinada con un negocio regulado de utility (ingresos estables). Puente entre energía tradicional y transición energética, con el perfil de riesgo más bajo de utility.",
+        "fundamentals": {
+          "marketCap": 169598648320,
+          "trailingPE": 14.57027,
+          "forwardPE": 18.506186,
+          "dividendYield": 0.0311,
+          "profitMargin": 0.40370998,
+          "returnOnEquity": 0.14064,
+          "revenueGrowth": 0.016,
+          "debtToEquity": 153.254,
+          "currentPrice": 80.865,
+          "analystTargetMean": 95.04737,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "sector": "Semiconductores",
+        "why": "Dominancia casi total en GPUs para entrenamiento de IA, reforzada por CUDA (su software propietario) que hace costoso para los clientes migrar a la competencia — el moat no es solo el chip, es el ecosistema de software alrededor.",
+        "fundamentals": {
+          "marketCap": 3317400076288,
+          "trailingPE": 14.846939,
+          "forwardPE": 8.315571,
+          "dividendYield": 0.0081,
+          "profitMargin": 0.62535,
+          "returnOnEquity": 1.17364,
+          "revenueGrowth": 1.032,
+          "debtToEquity": 14.517,
+          "currentPrice": 138.225,
+          "analystTargetMean": 232.0731,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "sector": "Semiconductores",
+        "why": "Diversificación real entre semiconductores (redes, chips a medida para los grandes de la nube) y software empresarial (tras comprar VMware) — menos dependiente de un solo ciclo que un fabricante puro de chips.",
+        "fundamentals": {
+          "marketCap": 1844769325056,
+          "trailingPE": 41.287395,
+          "forwardPE": 12.593257,
+          "dividendYield": 0.008,
+          "profitMargin": 0.42679,
+          "returnOnEquity": 0.46925,
+          "revenueGrowth": 0.967,
+          "debtToEquity": 50.87,
+          "currentPrice": 386.45,
+          "analystTargetMean": 502.06512,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "sector": "Semiconductores",
+        "why": "Pasó de ser el competidor débil de Intel a liderar en varios segmentos (servidores con EPYC, GPUs para IA con la línea MI) — ejemplo de que el liderazgo en este sector puede cambiar de manos más rápido que en otros.",
+        "fundamentals": {
+          "marketCap": 832042893312,
+          "trailingPE": 107.419876,
+          "forwardPE": 28.553944,
+          "dividendYield": 0,
+          "profitMargin": 0.16769,
+          "returnOnEquity": 0.1196,
+          "revenueGrowth": 0.447,
+          "debtToEquity": 13.469,
+          "currentPrice": 502.725,
+          "analystTargetMean": 643.1306,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor (TSMC)",
+        "sector": "Semiconductores",
+        "why": "Fabrica los chips más avanzados del mundo para Nvidia, Apple, AMD y casi todos los demás — es el 'foundry' que nadie más puede replicar al mismo nodo tecnológico. Riesgo geopolítico real (Taiwán) que hay que tener en cuenta, no es solo una historia de moat.",
+        "fundamentals": {
+          "marketCap": 1845544222720,
+          "trailingPE": 23.06144,
+          "forwardPE": 15.190828,
+          "dividendYield": 0.0121,
+          "profitMargin": 0.51116,
+          "returnOnEquity": 0.4186,
+          "revenueGrowth": 0.509,
+          "debtToEquity": 15.188,
+          "currentPrice": 355.838,
+          "analystTargetMean": 592.09296,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "ASML",
+        "name": "ASML Holding",
+        "sector": "Semiconductores",
+        "why": "Monopolio efectivo en litografía ultravioleta extrema (EUV) — la máquina que hace posible fabricar los chips más avanzados. Sin ASML, no hay chips de última generación; es uno de los moats más puros que existen en toda la industria.",
+        "fundamentals": {
+          "marketCap": 536409931776,
+          "trailingPE": 34.34754,
+          "forwardPE": 21.741442,
+          "dividendYield": 0.0069999998,
+          "profitMargin": 0.34135,
+          "returnOnEquity": 0.65636003,
+          "revenueGrowth": 0.552,
+          "debtToEquity": 8.897,
+          "currentPrice": 1391.7625,
+          "analystTargetMean": 1978.2074,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "INTC",
+        "name": "Intel",
+        "sector": "Semiconductores",
+        "why": "Ejemplo de advertencia, no solo de calidad: perdió años de liderazgo tecnológico frente a TSMC/Samsung en manufactura. Útil para aprender que ni el nombre más histórico del sector está garantizado — el moat se puede erosionar.",
+        "fundamentals": {
+          "marketCap": 308748353536,
+          "trailingPE": null,
+          "forwardPE": 32.428238,
+          "dividendYield": 0,
+          "profitMargin": -0.20089,
+          "returnOnEquity": -0.0962,
+          "revenueGrowth": 0.209,
+          "debtToEquity": 38.108,
+          "currentPrice": 58.09,
+          "analystTargetMean": 87.52381,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "TXN",
+        "name": "Texas Instruments",
+        "sector": "Semiconductores (analógicos)",
+        "why": "Líder en chips analógicos (no los de IA de moda, los que están en cada electrodoméstico, auto, sensor). Negocio menos glamoroso pero con márgenes altísimos y ciclos de producto mucho más largos que los chips digitales.",
+        "fundamentals": {
+          "marketCap": 262169837568,
+          "trailingPE": 37.21271,
+          "forwardPE": 24.370625,
+          "dividendYield": 0.0223,
+          "profitMargin": 0.34252998,
+          "returnOnEquity": 0.39723998,
+          "revenueGrowth": 0.277,
+          "debtToEquity": 70.654,
+          "currentPrice": 286.91,
+          "analystTargetMean": 341.55173,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "LMT",
+        "name": "Lockheed Martin",
+        "sector": "Aeroespacial y Defensa",
+        "why": "Fabricante del F-35, el programa de defensa más caro de la historia — contratos gubernamentales plurianuales que dan visibilidad de ingresos a 10+ años, algo rarísimo fuera de este sector. Barrera de entrada altísima: nadie nuevo puede competir por estos contratos.",
+        "fundamentals": {
+          "marketCap": 134436618240,
+          "trailingPE": 20.666372,
+          "forwardPE": 17.458643,
+          "dividendYield": 0.0249,
+          "profitMargin": 0.082320005,
+          "returnOnEquity": 0.8019,
+          "revenueGrowth": 0.113,
+          "debtToEquity": 203.697,
+          "currentPrice": 581.965,
+          "analystTargetMean": 660.125,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "RTX",
+        "name": "RTX Corporation (ex-Raytheon)",
+        "sector": "Aeroespacial y Defensa",
+        "why": "Combina defensa (misiles, sistemas de radar) con motores de avión comerciales (Pratt & Whitney) — expuesto tanto al gasto militar como a la recuperación de la aviación comercial, dos ciclos distintos en una sola empresa.",
+        "fundamentals": {
+          "marketCap": 265326985216,
+          "trailingPE": 31.97073,
+          "forwardPE": 24.289755,
+          "dividendYield": 0.0149,
+          "profitMargin": 0.08754,
+          "returnOnEquity": 0.1285,
+          "revenueGrowth": 0.111,
+          "debtToEquity": 54.758,
+          "currentPrice": 196.62,
+          "analystTargetMean": 227.66667,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "NOC",
+        "name": "Northrop Grumman",
+        "sector": "Aeroespacial y Defensa",
+        "why": "Especializada en sistemas espaciales, drones y el bombardero B-21 — más expuesta a programas clasificados/estratégicos que a hardware convencional, lo que le da contratos de muy largo plazo con el gobierno de EEUU.",
+        "fundamentals": {
+          "marketCap": 77400997888,
+          "trailingPE": 17.197918,
+          "forwardPE": 18.196928,
+          "dividendYield": 0.0182,
+          "profitMargin": 0.103690006,
+          "returnOnEquity": 0.26073998,
+          "revenueGrowth": 0.067,
+          "debtToEquity": 93.127,
+          "currentPrice": 544.83,
+          "analystTargetMean": 632.72,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "GD",
+        "name": "General Dynamics",
+        "sector": "Aeroespacial y Defensa",
+        "why": "Diversificada entre submarinos nucleares (astilleros que literalmente nadie más tiene la capacidad de construir), vehículos blindados y jets privados (Gulfstream) — mezcla rara de defensa pura y aviación de lujo civil.",
+        "fundamentals": {
+          "marketCap": 97033281536,
+          "trailingPE": 21.67079,
+          "forwardPE": 18.914501,
+          "dividendYield": 0.0177,
+          "profitMargin": 0.082399994,
+          "returnOnEquity": 0.18006,
+          "revenueGrowth": 0.129,
+          "debtToEquity": 33.087,
+          "currentPrice": 359.085,
+          "analystTargetMean": 415.23544,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "LHX",
+        "name": "L3Harris Technologies",
+        "sector": "Aeroespacial y Defensa",
+        "why": "Fusión de dos proveedores de comunicaciones y electrónica de defensa — menos conocida que Lockheed o Boeing pero fundamental en sistemas de comunicación militar, con menor exposición a programas de un solo gran avión/barco.",
+        "fundamentals": {
+          "marketCap": 48077033472,
+          "trailingPE": 24.04097,
+          "forwardPE": 18.915697,
+          "dividendYield": 0.0195,
+          "profitMargin": 0.0876,
+          "returnOnEquity": 0.1003,
+          "revenueGrowth": 0.071,
+          "debtToEquity": 51.802,
+          "currentPrice": 258.2,
+          "analystTargetMean": 324.4762,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "HII",
+        "name": "Huntington Ingalls Industries",
+        "sector": "Aeroespacial y Defensa",
+        "why": "El único constructor de portaaviones nucleares de EEUU y uno de los dos constructores de submarinos nucleares — monopolio/duopolio literal en infraestructura que ninguna empresa privada nueva podría replicar en décadas.",
+        "fundamentals": {
+          "marketCap": 11635821568,
+          "trailingPE": 15.900916,
+          "forwardPE": 14.386008,
+          "dividendYield": 0.019199999,
+          "profitMargin": 0.054180004,
+          "returnOnEquity": 0.13994001,
+          "revenueGrowth": 0.108,
+          "debtToEquity": 53.332,
+          "currentPrice": 295.28,
+          "analystTargetMean": 357.66666,
+          "analystRecommendation": "none"
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "sector": "Tecnología (plataformas)",
+        "why": "Ingresos recurrentes de software empresarial (Office 365, Azure) que generan flujo de caja predecible década tras década — el ejemplo de libro de texto de 'switching costs' altos: migrar una empresa entera fuera de Microsoft es carísimo y lento.",
+        "fundamentals": {
+          "marketCap": 3276956762112,
+          "trailingPE": 23.030792,
+          "forwardPE": 18.213367,
+          "dividendYield": 0.0093,
+          "profitMargin": 0.41169998,
+          "returnOnEquity": 0.34221,
+          "revenueGrowth": 0.188,
+          "debtToEquity": 28.465,
+          "currentPrice": 441.27,
+          "analystTargetMean": 634.695,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "sector": "Tecnología (plataformas)",
+        "why": "El ecosistema (hardware + software + servicios) crea una de las bases de clientes más leales del mundo — los márgenes vienen cada vez más de servicios (App Store, suscripciones) y no solo de vender hardware una vez.",
+        "fundamentals": {
+          "marketCap": 4781814317056,
+          "trailingPE": 36.64254,
+          "forwardPE": 31.1219,
+          "dividendYield": 0.0033000002,
+          "profitMargin": 0.27604,
+          "returnOnEquity": 1.42257,
+          "revenueGrowth": 0.117,
+          "debtToEquity": 84.286,
+          "currentPrice": 329.05,
+          "analystTargetMean": 350.33212,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet (Google)",
+        "sector": "Tecnología (plataformas)",
+        "why": "Dominancia en búsqueda (~90% de market share global) financia apuestas de largo plazo (Waymo, IA) sin presión de rentabilidad inmediata — pocas empresas pueden permitirse invertir así de lejos gracias al flujo de caja del negocio central.",
+        "fundamentals": {
+          "marketCap": 3446254075904,
+          "trailingPE": 14.638121,
+          "forwardPE": 18.194103,
+          "dividendYield": 0.0033000002,
+          "profitMargin": 0.50031,
+          "returnOnEquity": 0.44286,
+          "revenueGrowth": 0.247,
+          "debtToEquity": 22.187,
+          "currentPrice": 280.32,
+          "analystTargetMean": 391.43307,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "sector": "Tecnología (plataformas)",
+        "why": "AWS (la nube) genera la mayoría de la ganancia operativa mientras el e-commerce, de menor margen, sigue ganando escala — dos negocios con economía muy distinta bajo una sola marca.",
+        "fundamentals": {
+          "marketCap": 2810658947072,
+          "trailingPE": 20.6786,
+          "forwardPE": 23.778399,
+          "dividendYield": 0,
+          "profitMargin": 0.16900998,
+          "returnOnEquity": 0.27416,
+          "revenueGrowth": 0.121,
+          "debtToEquity": 49.681,
+          "currentPrice": 259.93,
+          "analystTargetMean": 327.2036,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "PG",
+        "name": "Procter & Gamble",
+        "sector": "Consumo básico (dividendos)",
+        "why": "Más de 65 años consecutivos aumentando el dividendo (\"Dividend King\") — marcas (Tide, Gillette, Pampers) que la gente sigue comprando en recesiones, lo que hace el negocio muy predecible aunque poco emocionante.",
+        "fundamentals": {
+          "marketCap": 397959888896,
+          "trailingPE": 25.858208,
+          "forwardPE": 23.096195,
+          "dividendYield": 0.0252,
+          "profitMargin": 0.18229,
+          "returnOnEquity": 0.29609,
+          "revenueGrowth": 0.04,
+          "debtToEquity": 70.343,
+          "currentPrice": 171.6985,
+          "analystTargetMean": 180.73914,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "KO",
+        "name": "Coca-Cola",
+        "sector": "Consumo básico (dividendos)",
+        "why": "Más de 60 años aumentando el dividendo. El negocio real no es la bebida, es la distribución global y la marca — Warren Buffett la tiene en Berkshire desde 1988 como ejemplo clásico de moat de marca.",
+        "fundamentals": {
+          "marketCap": 399582199808,
+          "trailingPE": 27.239002,
+          "forwardPE": 26.285927,
+          "dividendYield": 0.0228,
+          "profitMargin": 0.28654,
+          "returnOnEquity": 0.40592998,
+          "revenueGrowth": 0.074,
+          "debtToEquity": 107.449,
+          "currentPrice": 92.885,
+          "analystTargetMean": 100.8,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "COST",
+        "name": "Costco",
+        "sector": "Consumo básico (retail)",
+        "why": "Modelo de membresía (no vende por margen en los productos, vende la membresía anual) que genera lealtad altísima y flujo de caja predecible — tasa de renovación de membresías típicamente >90%.",
+        "fundamentals": {
+          "marketCap": 451487629312,
+          "trailingPE": 46.410583,
+          "forwardPE": 40.588425,
+          "dividendYield": 0.0058,
+          "profitMargin": 0.03125,
+          "returnOnEquity": 0.35958,
+          "revenueGrowth": 0.126,
+          "debtToEquity": 35.62,
+          "currentPrice": 1017.32,
+          "analystTargetMean": 1117.4445,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "WMT",
+        "name": "Walmart",
+        "sector": "Consumo básico (retail)",
+        "why": "Escala logística que ninguna cadena nueva puede replicar rápido — se reinventó exitosamente para competir con Amazon en e-commerce en vez de perder relevancia, algo que muchos retailers tradicionales no lograron.",
+        "fundamentals": {
+          "marketCap": 948157612032,
+          "trailingPE": 43.384056,
+          "forwardPE": 37.09073,
+          "dividendYield": 0.0083,
+          "profitMargin": 0.02802,
+          "returnOnEquity": 0.20552999,
+          "revenueGrowth": 0.052,
+          "debtToEquity": 77.307,
+          "currentPrice": 119.74,
+          "analystTargetMean": 136.80489,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "JPM",
+        "name": "JPMorgan Chase",
+        "sector": "Financiero",
+        "why": "El banco más grande de EEUU por activos, con el balance más sólido entre los grandes bancos — salió de la crisis de 2008 y de los problemas bancarios de 2023 (SVB, etc.) comprando activos de competidores en problemas, no necesitando rescate.",
+        "fundamentals": {
+          "marketCap": 799936020480,
+          "trailingPE": 12.635277,
+          "forwardPE": 11.747604,
+          "dividendYield": 0.0226,
+          "profitMargin": 0.34592,
+          "returnOnEquity": 0.18013,
+          "revenueGrowth": 0.102,
+          "debtToEquity": null,
+          "currentPrice": 301.225,
+          "analystTargetMean": 371.83334,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "V",
+        "name": "Visa",
+        "sector": "Financiero (pagos)",
+        "why": "No presta plata, solo procesa transacciones — negocio de infraestructura con márgenes altísimos y casi sin riesgo crediticio directo, a diferencia de un banco tradicional.",
+        "fundamentals": {
+          "marketCap": 789045968896,
+          "trailingPE": 34.353897,
+          "forwardPE": 24.69254,
+          "dividendYield": 0.0074,
+          "profitMargin": 0.51203996,
+          "returnOnEquity": 0.63507,
+          "revenueGrowth": 0.132,
+          "debtToEquity": 63.568,
+          "currentPrice": 423.24,
+          "analystTargetMean": 458.28842,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "MA",
+        "name": "Mastercard",
+        "sector": "Financiero (pagos)",
+        "why": "Duopolio con Visa en procesamiento de pagos global — mismo modelo de negocio de infraestructura, se beneficia estructuralmente de la migración mundial de efectivo a pagos digitales.",
+        "fundamentals": {
+          "marketCap": 563528990720,
+          "trailingPE": 33.849293,
+          "forwardPE": 27.928905,
+          "dividendYield": 0.0062,
+          "profitMargin": 0.46732,
+          "returnOnEquity": 2.31366,
+          "revenueGrowth": 0.14,
+          "debtToEquity": 355.163,
+          "currentPrice": 646.86,
+          "analystTargetMean": 733.45874,
+          "analystRecommendation": "strong_buy"
+        }
+      },
+      {
+        "ticker": "BRK-B",
+        "name": "Berkshire Hathaway",
+        "sector": "Financiero (holding diversificado)",
+        "why": "No es una sola empresa, es una colección de negocios (seguros, ferrocarriles, energía, y una cartera de acciones) bajo la disciplina de capital de Warren Buffett — el ejemplo más estudiado del mundo de inversión de largo plazo con margen de seguridad.",
+        "fundamentals": {
+          "marketCap": 1199758376960,
+          "trailingPE": 15.805203,
+          "forwardPE": 24.750376,
+          "dividendYield": 0,
+          "profitMargin": 0.19497,
+          "returnOnEquity": 0.10574,
+          "revenueGrowth": 0.112,
+          "debtToEquity": 17.127,
+          "currentPrice": 564.7199,
+          "analystTargetMean": 564.6667,
+          "analystRecommendation": "hold"
+        }
+      },
+      {
+        "ticker": "JNJ",
+        "name": "Johnson & Johnson",
+        "sector": "Salud",
+        "why": "Más de 60 años aumentando el dividendo, diversificada entre farmacéutica y dispositivos médicos — la demanda de salud es mucho menos sensible a recesiones que casi cualquier otro sector.",
+        "fundamentals": {
+          "marketCap": 606178770944,
+          "trailingPE": 38.210545,
+          "forwardPE": 22.381397,
+          "dividendYield": 0.0211,
+          "profitMargin": 0.16203,
+          "returnOnEquity": 0.20018,
+          "revenueGrowth": 0.059,
+          "debtToEquity": 54.767,
+          "currentPrice": 251.8075,
+          "analystTargetMean": 286.12,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "UNH",
+        "name": "UnitedHealth Group",
+        "sector": "Salud (seguros)",
+        "why": "La mayor aseguradora de salud de EEUU, con Optum (su brazo de servicios de salud) creciendo más rápido que el negocio de seguros tradicional — verticalización que le da control sobre más partes de la cadena de valor de salud.",
+        "fundamentals": {
+          "marketCap": 312075714560,
+          "trailingPE": 19.879566,
+          "forwardPE": 14.747046,
+          "dividendYield": 0.0274,
+          "profitMargin": 0.03529,
+          "returnOnEquity": 0.15773,
+          "revenueGrowth": -0.004,
+          "debtToEquity": 70.426,
+          "currentPrice": 348.29,
+          "analystTargetMean": 465.46268,
+          "analystRecommendation": "buy"
+        }
+      },
+      {
+        "ticker": "LLY",
+        "name": "Eli Lilly",
+        "sector": "Salud (farmacéutica)",
+        "why": "Líder en medicamentos para diabetes/obesidad (GLP-1, la categoría de mayor crecimiento en farma en años) — ejemplo de cómo un solo avance científico puede cambiar radicalmente la trayectoria de una empresa, para bien o para mal.",
+        "fundamentals": {
+          "marketCap": 1179827437568,
+          "trailingPE": 42.99059,
+          "forwardPE": 25.917759,
+          "dividendYield": 0.006,
+          "profitMargin": 0.31898,
+          "returnOnEquity": 0.86024004,
+          "revenueGrowth": 0.386,
+          "debtToEquity": 122.925,
+          "currentPrice": 1324.54,
+          "analystTargetMean": 1528.2257,
+          "analystRecommendation": "buy"
+        }
+      }
+    ],
+    "errors": []
+  }
+}

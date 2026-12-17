@@ -1,6 +1,6 @@
 {
   "startingCapital": 300,
-  "cash": 12.832561723775996,
+  "cash": 13.103381624391215,
   "positions": {
     "GMAB": {
       "shares": 0.4739364167580363,
@@ -45,9 +45,10 @@
       "openedAt": "2026-11-20"
     },
     "DMRA": {
-      "shares": 0.9108222999261052,
+      "shares": 0.4554111499630526,
       "avgCost": 26.06999969482422,
-      "openedAt": "2026-11-27"
+      "openedAt": "2026-11-27",
+      "trimmedProfit": true
     },
     "ALC": {
       "shares": 0.2648394508812035,
@@ -68,6 +69,11 @@
       "shares": 0.4653121730417705,
       "avgCost": 33.69499969482422,
       "openedAt": "2026-12-10"
+    },
+    "LBTYA": {
+      "shares": 1.2689875835744235,
+      "avgCost": 11.8149995803833,
+      "openedAt": "2026-12-17"
     }
   },
   "shorts": {},
@@ -476,6 +482,27 @@
       "usdAmount": 15.678693528640451,
       "fee": 0.007839346764320226,
       "reason": "Señal técnica de compra (score 64): Tendencia de corto plazo alcista: SMA20 (31.58) por encima de SMA50 (29.99). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 11.9%. RSI 76: sobrecompra, riesgo de corrección."
+    },
+    {
+      "date": "2026-12-17",
+      "action": "TRIM",
+      "ticker": "DMRA",
+      "shares": 0.4554111499630526,
+      "price": 33.54999923706055,
+      "usdAmount": 15.271404211942377,
+      "fee": 0.007639521866904641,
+      "realizedPnl": 3.3988356713860486,
+      "reason": "Toma de ganancias parcial: +28.7% desde la entrada (umbral +25%). Se vende el 50% de la posición."
+    },
+    {
+      "date": "2026-12-17",
+      "action": "BUY",
+      "ticker": "LBTYA",
+      "shares": 1.2689875835744235,
+      "price": 11.8149995803833,
+      "usdAmount": 14.993087767443434,
+      "fee": 0.007496543883721717,
+      "reason": "Señal técnica de compra (score 66): Tendencia de corto plazo alcista: SMA20 (10.82) por encima de SMA50 (9.64). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 14.0%. RSI 74: sobrecompra, riesgo de corrección."
     }
   ],
   "dailySnapshots": [
@@ -737,6 +764,13 @@
       "cash": 12.832561723775996,
       "pnl": -39.338563286543945,
       "pnlPct": -13.112854428847982
+    },
+    {
+      "date": "2026-12-17",
+      "totalValue": 262.210066821615,
+      "cash": 13.103381624391215,
+      "pnl": -37.78993317838501,
+      "pnlPct": -12.596644392795003
     }
   ],
   "createdAt": "2026-10-26T20:07:55.797Z"
