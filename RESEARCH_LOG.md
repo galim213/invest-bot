@@ -510,3 +510,19 @@ Bitácora fechada de la rutina de investigación y mejora continua: qué se inve
 **Estado revisado:** `node track-record.js`: 336 entradas, 21 tickers únicos; la más vieja es del 2026-11-18 (hace 29 días) → sin 30+ días, sin lectura todavía (primera con sentido mañana, ~2026-12-18). `npm test`: 193/193 en verde.
 
 **Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
+
+## 2026-12-18
+
+**Estado revisado:** `npm test`: 193/193 en verde. `node track-record.js`: 355 entradas, 21 tickers únicos; primera lectura con 30+ días (la entrada más vieja es del 2026-11-18).
+
+**Track record (primera lectura, SIN sentido estadístico):** solo 15 de 355 entradas son evaluables, todas de un único día de verdicts (2026-11-18) y por lo tanto con un mismo régimen de mercado y muy correlacionadas entre sí.
+
+| Veredicto | N | Retorno prom. 30d+ | Win rate |
+|---|---|---|---|
+| CAUTELA | 1 | +2.45% | 100% |
+| POSITIVO | 10 | -3.51% | 40% |
+| NEUTRAL | 4 | -4.40% | 25% |
+
+POSITIVO quedó 5.96 pts por debajo de CAUTELA, pero con N=1 en CAUTELA y un solo día de origen, no se concluye nada. Se reevaluará cuando haya varias decenas de entradas evaluables de fechas distintas (~mediados de enero 2027).
+
+**Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
