@@ -1,0 +1,890 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T20:02:08.088Z",
+  "top": [
+    {
+      "ticker": "DUOL",
+      "lastClose": 179.72999572753906,
+      "score": 65,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (159.30) por encima de SMA50 (152.38).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 11.4%.",
+        "RSI 70: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 159.29949798583985,
+        "smaSlow": 152.37919921875,
+        "smaTrend": 129.73949993133544,
+        "momentum": 0.11425909688214606,
+        "rsi": 69.5694776347974,
+        "volatility": 0.03173804757403239
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "CELH",
+      "lastClose": 35.93000030517578,
+      "score": 60,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (32.95) por encima de SMA50 (31.12).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 6.2%.",
+        "RSI 64: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 32.94950008392334,
+        "smaSlow": 31.12179988861084,
+        "smaTrend": 31.515249967575073,
+        "momentum": 0.06176123354503175,
+        "rsi": 63.973321426420284,
+        "volatility": 0.03767762748754312
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "LSCC",
+      "lastClose": 185.0500030517578,
+      "score": 60,
+      "signal": "HOLD",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (135.57) por encima de SMA50 (119.14).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 28.5%.",
+        "RSI 91: sobrecompra, riesgo de corrección.",
+        "Compra bloqueada por sobrecompra extrema (RSI 91 >= 80): se espera una corrección antes de entrar."
+      ],
+      "metrics": {
+        "smaFast": 135.57249946594237,
+        "smaSlow": 119.14099975585937,
+        "smaTrend": 121.59370021820068,
+        "momentum": 0.2848018094849642,
+        "rsi": 90.9175196263364,
+        "volatility": 0.07243494021981374
+      },
+      "fundamentalTilt": null,
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "AAON",
+      "lastClose": 88.62999725341797,
+      "score": 54,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (82.11) por encima de SMA50 (77.00).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: 13.0%.",
+        "RSI 60: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 82.1131492614746,
+        "smaSlow": 76.99755020141602,
+        "smaTrend": 94.24367618560791,
+        "momentum": 0.12990813991398742,
+        "rsi": 60.40777655746031,
+        "volatility": 0.04181414652097292
+      },
+      "fundamentalTilt": null,
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "BILL",
+      "lastClose": 61.65999984741211,
+      "score": 54,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (61.78) por encima de SMA50 (55.45).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -0.5%.",
+        "RSI 41: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 61.78250007629394,
+        "smaSlow": 55.448000030517576,
+        "smaTrend": 44.96879997253418,
+        "momentum": -0.0053234686581613505,
+        "rsi": 40.93028537362582,
+        "volatility": 0.00953325126665637
+      },
+      "fundamentalTilt": null,
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "OC",
+      "lastClose": 130.88999938964844,
+      "score": 52,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (124.17) por encima de SMA50 (119.69).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 6.3%.",
+        "RSI 62: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 124.16650009155273,
+        "smaSlow": 119.68512908935547,
+        "smaTrend": 124.39753200531005,
+        "momentum": 0.06336829379981668,
+        "rsi": 62.43816217085069,
+        "volatility": 0.0321459672245098
+      },
+      "fundamentalTilt": null,
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "ATI",
+      "lastClose": 211.0399932861328,
+      "score": 50,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (194.98) por encima de SMA50 (184.98).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 4.3%.",
+        "RSI 71: sobrecompra, riesgo de corrección."
+      ],
+      "metrics": {
+        "smaFast": 194.97849960327147,
+        "smaSlow": 184.98339935302735,
+        "smaTrend": 181.6754995727539,
+        "momentum": 0.0432547347392681,
+        "rsi": 70.89351060593596,
+        "volatility": 0.032438706959000856
+      },
+      "fundamentalTilt": null,
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "TNL",
+      "lastClose": 79.67500305175781,
+      "score": 50,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (81.20) por encima de SMA50 (75.09).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -2.0%.",
+        "RSI 40: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 81.2006290435791,
+        "smaSlow": 75.08707412719727,
+        "smaTrend": 70.48034593582153,
+        "momentum": -0.02047671832243834,
+        "rsi": 40.207045906272,
+        "volatility": 0.02001299553515889
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "BCO",
+      "lastClose": 129.4600067138672,
+      "score": 49,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (123.95) por encima de SMA50 (115.05).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 1.6%.",
+        "RSI 59: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 123.94800071716308,
+        "smaSlow": 115.05108322143555,
+        "smaTrend": 108.68080951690673,
+        "momentum": 0.01569125720822459,
+        "rsi": 59.07226978766398,
+        "volatility": 0.019802239534975497
+      },
+      "fundamentalTilt": null,
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "NXST",
+      "lastClose": 204.59500122070312,
+      "score": 49,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (207.74) por encima de SMA50 (190.61).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -2.0%.",
+        "RSI 42: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 207.73625106811522,
+        "smaSlow": 190.6080480957031,
+        "smaTrend": 185.42853713989257,
+        "momentum": -0.019904185769086827,
+        "rsi": 42.33410297548121,
+        "volatility": 0.022567868918880067
+      },
+      "fundamentalTilt": null,
+      "sector": "Communication"
+    },
+    {
+      "ticker": "ANF",
+      "lastClose": 181.14999389648438,
+      "score": 48,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (176.41) por encima de SMA50 (163.52).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -1.6%.",
+        "RSI 46: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 176.40549926757814,
+        "smaSlow": 163.5204000854492,
+        "smaTrend": 116.50354988098144,
+        "momentum": -0.01639791661229527,
+        "rsi": 45.76444292789901,
+        "volatility": 0.049849536257207096
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "BAH",
+      "lastClose": 106.87000274658203,
+      "score": 48,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (97.45) por encima de SMA50 (87.82).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 4.3%.",
+        "RSI 75: sobrecompra, riesgo de corrección."
+      ],
+      "metrics": {
+        "smaFast": 97.44999961853027,
+        "smaSlow": 87.81807098388671,
+        "smaTrend": 76.94092288970947,
+        "momentum": 0.04273592520349581,
+        "rsi": 75.46875574315564,
+        "volatility": 0.0323102329857679
+      },
+      "fundamentalTilt": null,
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "WING",
+      "lastClose": 158.17999267578125,
+      "score": 48,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (155.35) por encima de SMA50 (148.53).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -0.3%.",
+        "RSI 46: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 155.35299911499024,
+        "smaSlow": 148.5310906982422,
+        "smaTrend": 145.30493370056152,
+        "momentum": -0.0027111022817955174,
+        "rsi": 45.762099843988665,
+        "volatility": 0.03483888683297289
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "CHWY",
+      "lastClose": 26.485000610351562,
+      "score": 47,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (22.53) por encima de SMA50 (21.93).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 31.0%.",
+        "RSI 75: sobrecompra, riesgo de corrección."
+      ],
+      "metrics": {
+        "smaFast": 22.529249954223634,
+        "smaSlow": 21.925100021362304,
+        "smaTrend": 22.31877498626709,
+        "momentum": 0.3104899460732777,
+        "rsi": 74.63304889403194,
+        "volatility": 0.06689992476717278
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "PFGC",
+      "lastClose": 112.75,
+      "score": 47,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (111.03) por encima de SMA50 (105.63).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 1.0%.",
+        "RSI 60: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 111.02649993896485,
+        "smaSlow": 105.62559951782227,
+        "smaTrend": 99.89850006103515,
+        "momentum": 0.009761743705373919,
+        "rsi": 59.57747114530131,
+        "volatility": 0.010981442537770069
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "TLN",
+      "lastClose": 408.67999267578125,
+      "score": 47,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (371.04) por encima de SMA50 (360.78).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: 7.3%.",
+        "RSI 63: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 371.03949584960935,
+        "smaSlow": 360.7792987060547,
+        "smaTrend": 349.92192504882814,
+        "momentum": 0.07327063917728366,
+        "rsi": 62.69064149481933,
+        "volatility": 0.03860198613517407
+      },
+      "fundamentalTilt": null,
+      "sector": "Utilities"
+    },
+    {
+      "ticker": "WWD",
+      "lastClose": 364.67498779296875,
+      "score": 46,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (356.62) por encima de SMA50 (335.59).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -0.3%.",
+        "RSI 55: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 356.62374725341795,
+        "smaSlow": 335.59393920898435,
+        "smaTrend": 359.8941596984863,
+        "momentum": -0.0031300079501534557,
+        "rsi": 54.844383173085774,
+        "volatility": 0.027878164007379504
+      },
+      "fundamentalTilt": null,
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "HR",
+      "lastClose": 20.264999389648438,
+      "score": 45,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (20.31) por encima de SMA50 (19.05).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -2.3%.",
+        "RSI 47: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 20.30674991607666,
+        "smaSlow": 19.0514778137207,
+        "smaTrend": 18.85236316680908,
+        "momentum": -0.0229026223101119,
+        "rsi": 47.261656694024694,
+        "volatility": 0.011078865647885268
+      },
+      "fundamentalTilt": null,
+      "sector": "Real Estate"
+    },
+    {
+      "ticker": "ITT",
+      "lastClose": 229.08999633789062,
+      "score": 44,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (222.74) por encima de SMA50 (210.37).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -0.9%.",
+        "RSI 56: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 222.73679962158204,
+        "smaSlow": 210.36622344970704,
+        "smaTrend": 202.22596046447754,
+        "momentum": -0.008697575562696718,
+        "rsi": 55.5765568232913,
+        "volatility": 0.023423020248838414
+      },
+      "fundamentalTilt": null,
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "KNSL",
+      "lastClose": 406.8699951171875,
+      "score": 44,
+      "signal": "BUY",
+      "reasons": [
+        "Tendencia de corto plazo alcista: SMA20 (404.31) por encima de SMA50 (386.85).",
+        "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+        "Momentum 10d: -1.1%.",
+        "RSI 48: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 404.31083984375,
+        "smaSlow": 386.85258056640623,
+        "smaTrend": 352.1093190002441,
+        "momentum": -0.010818856675560578,
+        "rsi": 48.244602560139384,
+        "volatility": 0.014956880940100928
+      },
+      "fundamentalTilt": null,
+      "sector": "Financials"
+    }
+  ],
+  "bottom": [
+    {
+      "ticker": "HL",
+      "lastClose": 11.645000457763672,
+      "score": -74,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (12.05) por debajo de SMA50 (13.40).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -10.4%.",
+        "RSI 41: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 12.051049995422364,
+        "smaSlow": 13.401556091308594,
+        "smaTrend": 16.631960258483886,
+        "momentum": -0.10423073401817909,
+        "rsi": 40.78375681171095,
+        "volatility": 0.03500442192454329
+      },
+      "fundamentalTilt": null,
+      "sector": "Materials"
+    },
+    {
+      "ticker": "ARWR",
+      "lastClose": 45.59000015258789,
+      "score": -71,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (48.37) por debajo de SMA50 (52.49).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -12.3%.",
+        "RSI 36: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 48.36500015258789,
+        "smaSlow": 52.49040016174317,
+        "smaTrend": 69.0280750656128,
+        "momentum": -0.12326922783484826,
+        "rsi": 35.52351010813199,
+        "volatility": 0.039792273261829846
+      },
+      "fundamentalTilt": null,
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "CMC",
+      "lastClose": 56.90999984741211,
+      "score": -70,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (57.37) por debajo de SMA50 (61.00).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -7.9%.",
+        "RSI 43: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 57.37449989318848,
+        "smaSlow": 61.00072975158692,
+        "smaTrend": 65.84270067214966,
+        "momentum": -0.07927522111326576,
+        "rsi": 43.36332741175563,
+        "volatility": 0.03047473333769184
+      },
+      "fundamentalTilt": null,
+      "sector": "Materials"
+    },
+    {
+      "ticker": "OVV",
+      "lastClose": 55.63999938964844,
+      "score": -68,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (59.14) por debajo de SMA50 (63.32).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -10.1%.",
+        "RSI 30: sobreventa, posible rebote."
+      ],
+      "metrics": {
+        "smaFast": 59.14062938690186,
+        "smaSlow": 63.32103019714356,
+        "smaTrend": 59.557776336669924,
+        "momentum": -0.10081591612863056,
+        "rsi": 29.55881300675648,
+        "volatility": 0.02304024925973226
+      },
+      "fundamentalTilt": null,
+      "sector": "Energy"
+    },
+    {
+      "ticker": "HIMS",
+      "lastClose": 13.251899719238281,
+      "score": -68,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (14.12) por debajo de SMA50 (20.87).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -10.9%.",
+        "RSI 29: sobreventa, posible rebote."
+      ],
+      "metrics": {
+        "smaFast": 14.117094945907592,
+        "smaSlow": 20.871037769317628,
+        "smaTrend": 26.23245942592621,
+        "momentum": -0.1088164208993848,
+        "rsi": 29.279995100296276,
+        "volatility": 0.03513451464944697
+      },
+      "fundamentalTilt": null,
+      "sector": "Health Care"
+    },
+    {
+      "ticker": "BHF",
+      "lastClose": 27.6299991607666,
+      "score": -68,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (36.68) por debajo de SMA50 (41.59).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -36.9%.",
+        "RSI 30: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 36.67874975204468,
+        "smaSlow": 41.59089984893799,
+        "smaTrend": 55.004625177383424,
+        "momentum": -0.3688899056380844,
+        "rsi": 30.474853422885545,
+        "volatility": 0.069320662544376
+      },
+      "fundamentalTilt": null,
+      "sector": "Financials"
+    },
+    {
+      "ticker": "MTDR",
+      "lastClose": 43.11000061035156,
+      "score": -67,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (46.76) por debajo de SMA50 (51.31).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -12.9%.",
+        "RSI 28: sobreventa, posible rebote."
+      ],
+      "metrics": {
+        "smaFast": 46.761000061035155,
+        "smaSlow": 51.31148147583008,
+        "smaTrend": 53.945245571136475,
+        "momentum": -0.12944264515666334,
+        "rsi": 27.535151136616477,
+        "volatility": 0.026721740581429457
+      },
+      "fundamentalTilt": null,
+      "sector": "Energy"
+    },
+    {
+      "ticker": "ACI",
+      "lastClose": 10.484999656677246,
+      "score": -67,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (11.91) por debajo de SMA50 (12.61).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -15.4%.",
+        "RSI 29: sobreventa, posible rebote."
+      ],
+      "metrics": {
+        "smaFast": 11.909249925613404,
+        "smaSlow": 12.611112442016601,
+        "smaTrend": 13.7839892578125,
+        "momentum": -0.15443548554560402,
+        "rsi": 28.554357164180118,
+        "volatility": 0.03594893663507072
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "SFM",
+      "lastClose": 47.45500183105469,
+      "score": -66,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (50.03) por debajo de SMA50 (54.44).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -7.8%.",
+        "RSI 38: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 50.0307502746582,
+        "smaSlow": 54.438700408935546,
+        "smaTrend": 72.75187515258789,
+        "momentum": -0.07818565942059431,
+        "rsi": 37.54896988202826,
+        "volatility": 0.020867150247417733
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "PR",
+      "lastClose": 19.570999145507812,
+      "score": -66,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (20.73) por debajo de SMA50 (22.34).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -8.9%.",
+        "RSI 33: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 20.726123237609862,
+        "smaSlow": 22.33512882232666,
+        "smaTrend": 20.89211185455322,
+        "momentum": -0.08882015244051886,
+        "rsi": 32.68126775207142,
+        "volatility": 0.024910727668296388
+      },
+      "fundamentalTilt": null,
+      "sector": "Energy"
+    },
+    {
+      "ticker": "MP",
+      "lastClose": 34.369998931884766,
+      "score": -66,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (36.33) por debajo de SMA50 (37.74).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -13.3%.",
+        "RSI 43: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 36.32750015258789,
+        "smaSlow": 37.74260009765625,
+        "smaTrend": 50.932549991607665,
+        "momentum": -0.13338378557438463,
+        "rsi": 43.20745203798234,
+        "volatility": 0.041147139612808435
+      },
+      "fundamentalTilt": null,
+      "sector": "Materials"
+    },
+    {
+      "ticker": "YETI",
+      "lastClose": 33.029998779296875,
+      "score": -65,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (35.84) por debajo de SMA50 (39.71).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -10.8%.",
+        "RSI 26: sobreventa, posible rebote."
+      ],
+      "metrics": {
+        "smaFast": 35.83950004577637,
+        "smaSlow": 39.70759994506836,
+        "smaTrend": 42.59729997634888,
+        "momentum": -0.10777962261289036,
+        "rsi": 25.817001068779177,
+        "volatility": 0.022376573614606213
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "OLED",
+      "lastClose": 73.66999816894531,
+      "score": -65,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (77.63) por debajo de SMA50 (81.68).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -7.6%.",
+        "RSI 37: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 77.63047714233399,
+        "smaSlow": 81.6781037902832,
+        "smaTrend": 85.1553565979004,
+        "momentum": -0.07586137988649146,
+        "rsi": 37.31703896180591,
+        "volatility": 0.03799186419239778
+      },
+      "fundamentalTilt": null,
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "MUR",
+      "lastClose": 27.780000686645508,
+      "score": -65,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (30.69) por debajo de SMA50 (35.52).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -12.1%.",
+        "RSI 25: sobreventa, posible rebote."
+      ],
+      "metrics": {
+        "smaFast": 30.688500308990477,
+        "smaSlow": 35.51732273101807,
+        "smaTrend": 36.33449116706848,
+        "momentum": -0.12144212683964585,
+        "rsi": 25.146206766548985,
+        "volatility": 0.02827664917841962
+      },
+      "fundamentalTilt": null,
+      "sector": "Energy"
+    },
+    {
+      "ticker": "CDE",
+      "lastClose": 12.669899940490723,
+      "score": -65,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (12.54) por debajo de SMA50 (13.70).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -5.3%.",
+        "RSI 48: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 12.537962818145752,
+        "smaSlow": 13.698952617645263,
+        "smaTrend": 17.135130319595337,
+        "momentum": -0.05307176142575592,
+        "rsi": 48.01851496444524,
+        "volatility": 0.03993106730222029
+      },
+      "fundamentalTilt": null,
+      "sector": "Materials"
+    },
+    {
+      "ticker": "PEGA",
+      "lastClose": 27.049999237060547,
+      "score": -64,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (28.63) por debajo de SMA50 (31.69).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -7.5%.",
+        "RSI 35: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 28.63400011062622,
+        "smaSlow": 31.690800170898438,
+        "smaTrend": 34.42780175209045,
+        "momentum": -0.07521370129707532,
+        "rsi": 35.07853952116095,
+        "volatility": 0.02672611615209155
+      },
+      "fundamentalTilt": null,
+      "sector": "Information Technology"
+    },
+    {
+      "ticker": "WHR",
+      "lastClose": 22.299999237060547,
+      "score": -62,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (23.91) por debajo de SMA50 (26.82).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -8.5%.",
+        "RSI 27: sobreventa, posible rebote."
+      ],
+      "metrics": {
+        "smaFast": 23.908999919891357,
+        "smaSlow": 26.81520004272461,
+        "smaTrend": 39.24699988365173,
+        "momentum": -0.08494056343405391,
+        "rsi": 26.746162273130707,
+        "volatility": 0.046004088379140495
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "JEF",
+      "lastClose": 40.790000915527344,
+      "score": -62,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (40.70) por debajo de SMA50 (43.61).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -4.6%.",
+        "RSI 46: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 40.700999641418456,
+        "smaSlow": 43.61056762695313,
+        "smaTrend": 48.02982837677002,
+        "momentum": -0.04562472359288417,
+        "rsi": 46.424096224076116,
+        "volatility": 0.024113463253078365
+      },
+      "fundamentalTilt": null,
+      "sector": "Financials"
+    },
+    {
+      "ticker": "FIVE",
+      "lastClose": 196.30999755859375,
+      "score": -62,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (204.27) por debajo de SMA50 (221.91).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -7.0%.",
+        "RSI 34: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 204.26850051879882,
+        "smaSlow": 221.90920043945312,
+        "smaTrend": 220.3954000854492,
+        "momentum": -0.06953264985316543,
+        "rsi": 34.4757152390671,
+        "volatility": 0.029282411044050615
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "DAR",
+      "lastClose": 47.91999816894531,
+      "score": -62,
+      "signal": "SELL",
+      "reasons": [
+        "Tendencia de corto plazo bajista: SMA20 (48.71) por debajo de SMA50 (53.06).",
+        "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+        "Momentum 10d: -5.1%.",
+        "RSI 45: zona neutral."
+      ],
+      "metrics": {
+        "smaFast": 48.71049976348877,
+        "smaSlow": 53.06359977722168,
+        "smaTrend": 58.836249809265134,
+        "momentum": -0.051089145169399754,
+        "rsi": 45.19325286045688,
+        "volatility": 0.024058042591801703
+      },
+      "fundamentalTilt": null,
+      "sector": "Consumer Staples"
+    }
+  ],
+  "totalEvaluated": 400
+}

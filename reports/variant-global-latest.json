@@ -1,40 +1,18 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T20:02:02.830Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T20:02:08.120Z",
   "name": "global",
   "label": "Internacional (ADRs)",
   "universeLabel": "empresas internacionales en bolsas de EEUU",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-12-17",
-    "totalValue": 262.210066821615,
+    "date": "2026-12-18",
+    "totalValue": 263.7995900544102,
     "cash": 13.103381624391215,
-    "pnl": -37.78993317838501,
-    "pnlPct": -12.596644392795003
+    "pnl": -36.2004099455898,
+    "pnlPct": -12.0668033151966
   },
-  "trades": [
-    {
-      "date": "2026-12-17",
-      "action": "TRIM",
-      "ticker": "DMRA",
-      "shares": 0.4554111499630526,
-      "price": 33.54999923706055,
-      "usdAmount": 15.271404211942377,
-      "fee": 0.007639521866904641,
-      "realizedPnl": 3.3988356713860486,
-      "reason": "Toma de ganancias parcial: +28.7% desde la entrada (umbral +25%). Se vende el 50% de la posición."
-    },
-    {
-      "date": "2026-12-17",
-      "action": "BUY",
-      "ticker": "LBTYA",
-      "shares": 1.2689875835744235,
-      "price": 11.8149995803833,
-      "usdAmount": 14.993087767443434,
-      "fee": 0.007496543883721717,
-      "reason": "Señal técnica de compra (score 66): Tendencia de corto plazo alcista: SMA20 (10.82) por encima de SMA50 (9.64). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 14.0%. RSI 74: sobrecompra, riesgo de corrección."
-    }
-  ],
+  "trades": [],
   "positions": [
     {
       "ticker": "GMAB",
@@ -390,6 +368,13 @@
       "cash": 13.103381624391215,
       "pnl": -37.78993317838501,
       "pnlPct": -12.596644392795003
+    },
+    {
+      "date": "2026-12-18",
+      "totalValue": 263.7995900544102,
+      "cash": 13.103381624391215,
+      "pnl": -36.2004099455898,
+      "pnlPct": -12.0668033151966
     }
   ]
 }
