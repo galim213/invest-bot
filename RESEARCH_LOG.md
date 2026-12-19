@@ -526,3 +526,17 @@ Bitácora fechada de la rutina de investigación y mejora continua: qué se inve
 POSITIVO quedó 5.96 pts por debajo de CAUTELA, pero con N=1 en CAUTELA y un solo día de origen, no se concluye nada. Se reevaluará cuando haya varias decenas de entradas evaluables de fechas distintas (~mediados de enero 2027).
 
 **Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
+
+## 2026-12-19
+
+**Estado revisado:** `npm test`: 193/193 en verde. `node track-record.js`: 374 entradas, 21 tickers únicos; 30 de 374 evaluables (solo de los días 2026-11-18 y 2026-11-19, muy correlacionadas).
+
+| Veredicto | N | Retorno prom. 30d+ | Win rate |
+|---|---|---|---|
+| CAUTELA | 2 | +4.78% | 100% |
+| POSITIVO | 22 | -0.84% | 45.5% |
+| NEUTRAL | 6 | -3.41% | 16.7% |
+
+Sigue sin sentido estadístico (N=2 en CAUTELA, pocos días de origen). Se reevaluará con varias decenas de entradas de fechas distintas (~mediados de enero 2027). Todos los archivos de `lib/` ya tienen test, así que no hay hueco de cobertura que cubrir.
+
+**Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
