@@ -540,3 +540,17 @@ POSITIVO quedó 5.96 pts por debajo de CAUTELA, pero con N=1 en CAUTELA y un sol
 Sigue sin sentido estadístico (N=2 en CAUTELA, pocos días de origen). Se reevaluará con varias decenas de entradas de fechas distintas (~mediados de enero 2027). Todos los archivos de `lib/` ya tienen test, así que no hay hueco de cobertura que cubrir.
 
 **Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
+
+## 2026-12-20
+
+**Estado revisado:** `npm test`: 193/193 en verde. `node track-record.js`: 374 entradas, 21 tickers únicos; 46 de 374 evaluables (30+ días), de solo 3 días de origen (2026-11-18 a 11-20 aprox.), muy correlacionadas.
+
+| Veredicto | N | Retorno prom. 30d+ | Win rate |
+|---|---|---|---|
+| CAUTELA | 4 | +3.89% | 75.0% |
+| POSITIVO | 32 | -0.24% | 46.9% |
+| NEUTRAL | 10 | -2.70% | 20.0% |
+
+Sigue sin sentido estadístico (N=4 en CAUTELA, pocos días de origen). Se reevaluará con varias decenas de entradas de fechas distintas (~mediados de enero 2027).
+
+**Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.

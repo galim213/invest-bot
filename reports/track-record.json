@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T08:03:46.605Z",
+  "generatedAt": "2026-12-20T08:03:43.296Z",
   "minDaysElapsed": 30,
   "benchmarkPriceToday": 727.3900146484375,
-  "totalEligible": 30,
+  "totalEligible": 46,
   "totalInHistory": 374,
   "summary": [
     {
       "verdict": "CAUTELA",
-      "count": 2,
-      "avgForwardReturnPct": 4.783619473281271,
-      "winRatePct": 100,
+      "count": 4,
+      "avgForwardReturnPct": 3.88664884519591,
+      "winRatePct": 75,
       "entries": [
         {
           "date": "2026-11-18",
@@ -32,14 +32,36 @@
           "priceAtVerdict": 326.885,
           "currentPrice": 345.6600036621094,
           "forwardReturnPct": 5.743611258427087
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "ALL",
+          "verdict": "CAUTELA",
+          "bullCount": 1,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 268.71,
+          "currentPrice": 256.239990234375,
+          "forwardReturnPct": -4.640694341715969
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "CRL",
+          "verdict": "CAUTELA",
+          "bullCount": 2,
+          "bearCount": 4,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 312.475,
+          "currentPrice": 345.6600036621094,
+          "forwardReturnPct": 10.620050775937067
         }
       ]
     },
     {
       "verdict": "POSITIVO",
-      "count": 22,
-      "avgForwardReturnPct": -0.8375015013232546,
-      "winRatePct": 45.45454545454545,
+      "count": 32,
+      "avgForwardReturnPct": -0.23517411333702581,
+      "winRatePct": 46.875,
       "entries": [
         {
           "date": "2026-11-18",
@@ -282,14 +304,124 @@
           "priceAtVerdict": 154.675,
           "currentPrice": 145.85000610351562,
           "forwardReturnPct": -5.705507610463479
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "CVX",
+          "verdict": "POSITIVO",
+          "bullCount": 4,
+          "bearCount": 1,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 209.315,
+          "currentPrice": 200.57000732421875,
+          "forwardReturnPct": -4.177910171646202
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "MSFT",
+          "verdict": "POSITIVO",
+          "bullCount": 4,
+          "bearCount": 1,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 485.6908,
+          "currentPrice": 452.1499938964844,
+          "forwardReturnPct": -6.9057939955864205
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "TXN",
+          "verdict": "POSITIVO",
+          "bullCount": 4,
+          "bearCount": 1,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 266.5099,
+          "currentPrice": 299.8999938964844,
+          "forwardReturnPct": 12.528650491589378
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "KO",
+          "verdict": "POSITIVO",
+          "bullCount": 3,
+          "bearCount": 1,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 97.09,
+          "currentPrice": 93.37999725341797,
+          "forwardReturnPct": -3.8211996565887674
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "V",
+          "verdict": "POSITIVO",
+          "bullCount": 4,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 404.27,
+          "currentPrice": 428.2099914550781,
+          "forwardReturnPct": 5.921782832037535
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "LMT",
+          "verdict": "POSITIVO",
+          "bullCount": 4,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 566.08,
+          "currentPrice": 601.1599731445312,
+          "forwardReturnPct": 6.196999212925948
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "PG",
+          "verdict": "POSITIVO",
+          "bullCount": 3,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 170.19,
+          "currentPrice": 174.27999877929688,
+          "forwardReturnPct": 2.403195710263163
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "ISRG",
+          "verdict": "POSITIVO",
+          "bullCount": 3,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 402.43,
+          "currentPrice": 417.489990234375,
+          "forwardReturnPct": 3.7422633089916237
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "MAR",
+          "verdict": "POSITIVO",
+          "bullCount": 2,
+          "bearCount": 1,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 408.135,
+          "currentPrice": 402.9700012207031,
+          "forwardReturnPct": -1.265512337657115
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "J",
+          "verdict": "POSITIVO",
+          "bullCount": 2,
+          "bearCount": 1,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 151.49,
+          "currentPrice": 145.85000610351562,
+          "forwardReturnPct": -3.7230139920023655
         }
       ]
     },
     {
       "verdict": "NEUTRAL",
-      "count": 6,
-      "avgForwardReturnPct": -3.412933398541664,
-      "winRatePct": 16.666666666666664,
+      "count": 10,
+      "avgForwardReturnPct": -2.697618558132258,
+      "winRatePct": 20,
       "entries": [
         {
           "date": "2026-11-18",
@@ -356,6 +488,50 @@
           "priceAtVerdict": 320.0752,
           "currentPrice": 304.2300109863281,
           "forwardReturnPct": -4.9504582090933225
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "JNJ",
+          "verdict": "NEUTRAL",
+          "bullCount": 3,
+          "bearCount": 3,
+          "sellTriggersCount": 1,
+          "priceAtVerdict": 271.36,
+          "currentPrice": 254.11000061035156,
+          "forwardReturnPct": -6.356868878850403
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "XOM",
+          "verdict": "NEUTRAL",
+          "bullCount": 2,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 160.46,
+          "currentPrice": 154.30999755859375,
+          "forwardReturnPct": -3.8327324201709194
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "JPM",
+          "verdict": "NEUTRAL",
+          "bullCount": 2,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 311.07,
+          "currentPrice": 304.2300109863281,
+          "forwardReturnPct": -2.1988584606911203
+        },
+        {
+          "date": "2026-11-20",
+          "ticker": "TMO",
+          "verdict": "NEUTRAL",
+          "bullCount": 2,
+          "bearCount": 2,
+          "sellTriggersCount": 0,
+          "priceAtVerdict": 672.765,
+          "currentPrice": 712.3900146484375,
+          "forwardReturnPct": 5.889874569639847
         }
       ]
     }
