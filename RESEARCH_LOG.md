@@ -554,3 +554,9 @@ Sigue sin sentido estadístico (N=2 en CAUTELA, pocos días de origen). Se reeva
 Sigue sin sentido estadístico (N=4 en CAUTELA, pocos días de origen). Se reevaluará con varias decenas de entradas de fechas distintas (~mediados de enero 2027).
 
 **Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
+
+## 2026-12-21
+
+**Estado revisado:** `npm test`: 193/193 en verde. `node track-record.js`: 374 entradas (sin cambios vs. ayer: no entraron verdicts nuevos), 46 evaluables de 3 días de origen. CAUTELA N=4 +3.89%, POSITIVO N=32 -0.24%, NEUTRAL N=10 -2.70%. Sin sentido estadístico; se reevaluará ~mediados de enero 2027.
+
+**Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
