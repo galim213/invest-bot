@@ -2,6 +2,14 @@
 
 > 📓 Cada compra/venta del satellite, junto al research note vigente ese día para ese ticker (cuando existe). El motivo técnico siempre está (viene del score); el veredicto sintetizado solo cuando el ticker tenía research note generada esa misma corrida — una venta no siempre lo tiene, porque la posición se cierra esa misma corrida.
 
+## 2026-12-21 — VENTA HAS
+
+0.085 shares a $105.11 ($8.92) — PnL realizado: $-1.24
+
+_Motivo técnico:_ Stop-loss: precio -12.2% desde el precio de entrada (umbral -12%).
+
+_Sin research note disponible para este ticker ese mismo día (frecuente en ventas, el ticker ya no está en posiciones al generarse las notas)._
+
 ## 2026-12-09 — COMPRA HAS
 
 0.085 shares a $119.69 ($10.17)

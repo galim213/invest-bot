@@ -7,61 +7,61 @@
         "shares": 0.26963003922387324,
         "avgCost": 259.614990234375,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "PG": {
         "shares": 0.4424778846418163,
         "avgCost": 158.1999969482422,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "KO": {
         "shares": 0.7549204761597976,
         "avgCost": 92.7249984741211,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "XOM": {
         "shares": 0.39479993734864277,
         "avgCost": 177.30499267578125,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "CVX": {
         "shares": 0.31141560806186497,
         "avgCost": 224.77999877929688,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "JPM": {
         "shares": 0.20850087185935426,
         "avgCost": 335.7300109863281,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "MSFT": {
         "shares": 0.13139864953424787,
         "avgCost": 532.72998046875,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "V": {
         "shares": 0.1720070804742163,
         "avgCost": 406.9599914550781,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "LMT": {
         "shares": 0.1274163591281987,
         "avgCost": 549.3800048828125,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       },
       "TXN": {
         "shares": 0.2490619575637314,
         "avgCost": 279.6499938964844,
         "openedAt": "2026-10-20",
-        "lastDividendCheck": "2026-12-18"
+        "lastDividendCheck": "2026-12-21"
       }
     },
     "history": [
@@ -467,13 +467,20 @@
         "cash": 0,
         "pnl": -12.839190213184793,
         "pnlPct": -1.8341700304549704
+      },
+      {
+        "date": "2026-12-21",
+        "totalValue": 691.0711741760138,
+        "cash": 0,
+        "pnl": -8.928825823986244,
+        "pnlPct": -1.2755465462837492
       }
     ],
     "createdAt": "2026-10-20T18:09:30.329Z"
   },
   "satellite": {
     "startingCapital": 300,
-    "cash": 13.755800580213815,
+    "cash": 22.67898771806604,
     "positions": {
       "TMO": {
         "shares": 0.11445624574396125,
@@ -513,11 +520,6 @@
       "APP": {
         "shares": 0.02315548896335052,
         "avgCost": 439.25,
-        "openedAt": "2026-12-09"
-      },
-      "HAS": {
-        "shares": 0.08493222798619325,
-        "avgCost": 119.69499969482422,
         "openedAt": "2026-12-09"
       }
     },
@@ -674,6 +676,17 @@
         "usdAmount": 10.165963002888143,
         "fee": 0.0050829815014440715,
         "reason": "Señal técnica de compra (score 69): Tendencia de corto plazo alcista: SMA20 (115.20) por encima de SMA50 (109.70). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 6.6%. RSI 52: zona neutral."
+      },
+      {
+        "date": "2026-12-21",
+        "action": "SELL",
+        "ticker": "HAS",
+        "shares": 0.08493222798619325,
+        "price": 105.11499786376953,
+        "usdAmount": 8.923187137852224,
+        "fee": 0.004463825481666945,
+        "realizedPnl": -1.2427758650359186,
+        "reason": "Stop-loss: precio -12.2% desde el precio de entrada (umbral -12%)."
       }
     ],
     "dailySnapshots": [
@@ -977,6 +990,13 @@
         "cash": 13.755800580213815,
         "pnl": -21.25321629956869,
         "pnlPct": -7.084405433189564
+      },
+      {
+        "date": "2026-12-21",
+        "totalValue": 279.42663968556985,
+        "cash": 22.67898771806604,
+        "pnl": -20.573360314430147,
+        "pnlPct": -6.857786771476716
       }
     ],
     "createdAt": "2026-10-20T18:09:30.329Z"
