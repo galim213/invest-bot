@@ -1,0 +1,1813 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T20:01:53.483Z",
+  "universeSize": 503,
+  "regimeBullish": true,
+  "combined": {
+    "totalValue": 975.3513999565216,
+    "startingCapital": 1000,
+    "pnl": -24.648600043478382,
+    "pnlPct": -2.464860004347838
+  },
+  "core": {
+    "startingCapital": 700,
+    "cash": 0,
+    "totalValue": 696.9851388541181,
+    "pnl": -3.014861145881923,
+    "pnlPct": -0.4306944494117033,
+    "dayPnl": 3.2567668224854742,
+    "dayPnlPct": 0.4694585018842176,
+    "totalDividendsEver": 0,
+    "dividendsToday": [],
+    "positions": [
+      {
+        "ticker": "JNJ",
+        "sector": "Health Care",
+        "shares": 0.26963003922387324,
+        "avgCost": 259.614990234375,
+        "currentPrice": 255.57000732421875,
+        "marketValue": 68.90935109927467,
+        "weightPct": 9.886774804490873,
+        "unrealizedPnl": -1.0906489007253266,
+        "unrealizedPct": -1.558069858179038,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-11-24",
+        "lastRealDividendPerShare": 1.34,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "PG",
+        "sector": "Consumer Staples",
+        "shares": 0.4424778846418163,
+        "avgCost": 158.1999969482422,
+        "currentPrice": 175.02999877929688,
+        "marketValue": 77.44690360872298,
+        "weightPct": 11.111700851477256,
+        "unrealizedPnl": 7.446903608722973,
+        "unrealizedPct": 10.638433726747106,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-10-23",
+        "lastRealDividendPerShare": 1.089,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "KO",
+        "sector": "Consumer Staples",
+        "shares": 0.7549204761597976,
+        "avgCost": 92.7249984741211,
+        "currentPrice": 93.5,
+        "marketValue": 70.58506452094107,
+        "weightPct": 10.127197925193471,
+        "unrealizedPnl": 0.5850645209410736,
+        "unrealizedPct": 0.835806458487248,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-12-01",
+        "lastRealDividendPerShare": 0.53,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "XOM",
+        "sector": "Energy",
+        "shares": 0.39479993734864277,
+        "avgCost": 177.30499267578125,
+        "currentPrice": 159.0399932861328,
+        "marketValue": 62.7889793852938,
+        "weightPct": 9.008653970516837,
+        "unrealizedPnl": -7.211020614706202,
+        "unrealizedPct": -10.301458021008859,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-11-16",
+        "lastRealDividendPerShare": 1.07,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "CVX",
+        "sector": "Energy",
+        "shares": 0.31141560806186497,
+        "avgCost": 224.77999877929688,
+        "currentPrice": 208.16000366210938,
+        "marketValue": 64.82427411459582,
+        "weightPct": 9.300668048843983,
+        "unrealizedPnl": -5.175725885404172,
+        "unrealizedPct": -7.39389412200596,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-11-18",
+        "lastRealDividendPerShare": 1.78,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "JPM",
+        "sector": "Financials",
+        "shares": 0.20850087185935426,
+        "avgCost": 335.7300109863281,
+        "currentPrice": 309.260009765625,
+        "marketValue": 64.48098166736523,
+        "weightPct": 9.251414136802904,
+        "unrealizedPnl": -5.519018332634773,
+        "unrealizedPct": -7.884311903763962,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-10-06",
+        "lastRealDividendPerShare": 1.65,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "MSFT",
+        "sector": "Information Technology",
+        "shares": 0.13139864953424787,
+        "avgCost": 532.72998046875,
+        "currentPrice": 458.989990234375,
+        "marketValue": 60.310664866534495,
+        "weightPct": 8.653077591537826,
+        "unrealizedPnl": -9.689335133465502,
+        "unrealizedPct": -13.841907333522146,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-11-19",
+        "lastRealDividendPerShare": 0.98,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "V",
+        "sector": "Financials",
+        "shares": 0.1720070804742163,
+        "avgCost": 406.9599914550781,
+        "currentPrice": 440.66009521484375,
+        "marketValue": 75.79665645939545,
+        "weightPct": 10.874931506288545,
+        "unrealizedPnl": 5.796656459395446,
+        "unrealizedPct": 8.28093779913635,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-11-10",
+        "lastRealDividendPerShare": 0.78,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "LMT",
+        "sector": "Industrials",
+        "shares": 0.1274163591281987,
+        "avgCost": 549.3800048828125,
+        "currentPrice": 621.2000122070312,
+        "marketValue": 79.15104384581251,
+        "weightPct": 11.35620251185573,
+        "unrealizedPnl": 9.151043845812518,
+        "unrealizedPct": 13.07291977973217,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-12-01",
+        "lastRealDividendPerShare": 3.6,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "TXN",
+        "sector": "Information Technology",
+        "shares": 0.2490619575637314,
+        "avgCost": 279.6499938964844,
+        "currentPrice": 291.8599853515625,
+        "marketValue": 72.69121928618213,
+        "weightPct": 10.429378652992586,
+        "unrealizedPnl": 3.041044373638191,
+        "unrealizedPct": 4.366169040431945,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": "2026-10-30",
+        "lastRealDividendPerShare": 1.52,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      }
+    ],
+    "dailySnapshots": [
+      {
+        "date": "2026-10-20",
+        "totalValue": 700.5815166250215,
+        "cash": 0,
+        "pnl": 0.5815166250215498,
+        "pnlPct": 0.08307380357450711
+      },
+      {
+        "date": "2026-10-21",
+        "totalValue": 701.0908745868543,
+        "cash": 0,
+        "pnl": 1.0908745868542837,
+        "pnlPct": 0.15583922669346909
+      },
+      {
+        "date": "2026-10-22",
+        "totalValue": 713.0567232829438,
+        "cash": 0,
+        "pnl": 13.056723282943835,
+        "pnlPct": 1.8652461832776908
+      },
+      {
+        "date": "2026-10-23",
+        "totalValue": 713.5288551381639,
+        "cash": 0,
+        "pnl": 13.528855138163863,
+        "pnlPct": 1.9326935911662662
+      },
+      {
+        "date": "2026-10-26",
+        "totalValue": 722.0590489399685,
+        "cash": 0,
+        "pnl": 22.059048939968534,
+        "pnlPct": 3.151292705709791
+      },
+      {
+        "date": "2026-10-27",
+        "totalValue": 719.1849345206302,
+        "cash": 0,
+        "pnl": 19.184934520630236,
+        "pnlPct": 2.740704931518605
+      },
+      {
+        "date": "2026-10-28",
+        "totalValue": 722.7969864741857,
+        "cash": 0,
+        "pnl": 22.7969864741857,
+        "pnlPct": 3.2567123534551006
+      },
+      {
+        "date": "2026-10-29",
+        "totalValue": 731.5948721724016,
+        "cash": 0,
+        "pnl": 31.59487217240155,
+        "pnlPct": 4.513553167485936
+      },
+      {
+        "date": "2026-10-30",
+        "totalValue": 729.4815648306007,
+        "cash": 0,
+        "pnl": 29.481564830600746,
+        "pnlPct": 4.21165211865725
+      },
+      {
+        "date": "2026-11-02",
+        "totalValue": 731.2235893675454,
+        "cash": 0,
+        "pnl": 31.2235893675454,
+        "pnlPct": 4.4605127667922
+      },
+      {
+        "date": "2026-11-03",
+        "totalValue": 726.7297376049996,
+        "cash": 0,
+        "pnl": 26.729737604999627,
+        "pnlPct": 3.8185339435713757
+      },
+      {
+        "date": "2026-11-04",
+        "totalValue": 729.7024056542714,
+        "cash": 0,
+        "pnl": 29.702405654271388,
+        "pnlPct": 4.243200807753055
+      },
+      {
+        "date": "2026-11-05",
+        "totalValue": 712.2315907468053,
+        "cash": 0,
+        "pnl": 12.231590746805296,
+        "pnlPct": 1.7473701066864709
+      },
+      {
+        "date": "2026-11-06",
+        "totalValue": 707.2671714289506,
+        "cash": 0,
+        "pnl": 7.267171428950633,
+        "pnlPct": 1.0381673469929475
+      },
+      {
+        "date": "2026-11-09",
+        "totalValue": 717.1023912849901,
+        "cash": 0,
+        "pnl": 17.102391284990063,
+        "pnlPct": 2.4431987549985803
+      },
+      {
+        "date": "2026-11-10",
+        "totalValue": 720.3235128579408,
+        "cash": 0,
+        "pnl": 20.32351285794084,
+        "pnlPct": 2.9033589797058346
+      },
+      {
+        "date": "2026-11-11",
+        "totalValue": 723.0011320747864,
+        "cash": 0,
+        "pnl": 23.00113207478637,
+        "pnlPct": 3.2858760106837672
+      },
+      {
+        "date": "2026-11-12",
+        "totalValue": 727.983361884236,
+        "cash": 0,
+        "pnl": 27.983361884236047,
+        "pnlPct": 3.997623126319435
+      },
+      {
+        "date": "2026-11-13",
+        "totalValue": 728.3903711673001,
+        "cash": 0,
+        "pnl": 28.390371167300145,
+        "pnlPct": 4.055767309614307
+      },
+      {
+        "date": "2026-11-16",
+        "totalValue": 721.4081926079455,
+        "cash": 0,
+        "pnl": 21.408192607945466,
+        "pnlPct": 3.058313229706495
+      },
+      {
+        "date": "2026-11-17",
+        "totalValue": 713.9851538943825,
+        "cash": 0,
+        "pnl": 13.985153894382506,
+        "pnlPct": 1.9978791277689294
+      },
+      {
+        "date": "2026-11-18",
+        "totalValue": 703.9320831242965,
+        "cash": 0,
+        "pnl": 3.9320831242964687,
+        "pnlPct": 0.5617261606137813
+      },
+      {
+        "date": "2026-11-19",
+        "totalValue": 691.057316052103,
+        "cash": 0,
+        "pnl": -8.942683947896967,
+        "pnlPct": -1.2775262782709953
+      },
+      {
+        "date": "2026-11-20",
+        "totalValue": 687.0994156491957,
+        "cash": 0,
+        "pnl": -12.900584350804252,
+        "pnlPct": -1.8429406215434645
+      },
+      {
+        "date": "2026-11-24",
+        "totalValue": 694.8532728553165,
+        "cash": 0,
+        "pnl": -5.146727144683496,
+        "pnlPct": -0.7352467349547851
+      },
+      {
+        "date": "2026-11-25",
+        "totalValue": 700.7868821278818,
+        "cash": 0,
+        "pnl": 0.7868821278817677,
+        "pnlPct": 0.11241173255453825
+      },
+      {
+        "date": "2026-11-26",
+        "totalValue": 699.3504982068762,
+        "cash": 0,
+        "pnl": -0.6495017931238181,
+        "pnlPct": -0.09278597044625972
+      },
+      {
+        "date": "2026-11-27",
+        "totalValue": 707.0828183719116,
+        "cash": 0,
+        "pnl": 7.082818371911571,
+        "pnlPct": 1.0118311959873674
+      },
+      {
+        "date": "2026-11-30",
+        "totalValue": 708.9989250082516,
+        "cash": 0,
+        "pnl": 8.998925008251604,
+        "pnlPct": 1.285560715464515
+      },
+      {
+        "date": "2026-12-01",
+        "totalValue": 703.0947031105602,
+        "cash": 0,
+        "pnl": 3.0947031105602036,
+        "pnlPct": 0.44210044436574336
+      },
+      {
+        "date": "2026-12-02",
+        "totalValue": 705.7912841641344,
+        "cash": 0,
+        "pnl": 5.7912841641343675,
+        "pnlPct": 0.8273263091620525
+      },
+      {
+        "date": "2026-12-03",
+        "totalValue": 704.1711145895039,
+        "cash": 0,
+        "pnl": 4.171114589503873,
+        "pnlPct": 0.5958735127862675
+      },
+      {
+        "date": "2026-12-04",
+        "totalValue": 701.3415355105137,
+        "cash": 0,
+        "pnl": 1.3415355105137223,
+        "pnlPct": 0.1916479300733889
+      },
+      {
+        "date": "2026-12-07",
+        "totalValue": 699.7150942616618,
+        "cash": 0,
+        "pnl": -0.28490573833823873,
+        "pnlPct": -0.040700819762605533
+      },
+      {
+        "date": "2026-12-08",
+        "totalValue": 705.5331605425355,
+        "cash": 0,
+        "pnl": 5.533160542535484,
+        "pnlPct": 0.7904515060764977
+      },
+      {
+        "date": "2026-12-09",
+        "totalValue": 702.0260752318353,
+        "cash": 0,
+        "pnl": 2.026075231835307,
+        "pnlPct": 0.2894393188336153
+      },
+      {
+        "date": "2026-12-10",
+        "totalValue": 688.9060638152406,
+        "cash": 0,
+        "pnl": -11.0939361847594,
+        "pnlPct": -1.5848480263941997
+      },
+      {
+        "date": "2026-12-11",
+        "totalValue": 682.396599848905,
+        "cash": 0,
+        "pnl": -17.603400151095002,
+        "pnlPct": -2.5147714501564287
+      },
+      {
+        "date": "2026-12-14",
+        "totalValue": 674.1438797663127,
+        "cash": 0,
+        "pnl": -25.856120233687307,
+        "pnlPct": -3.6937314619553296
+      },
+      {
+        "date": "2026-12-15",
+        "totalValue": 664.1808341530754,
+        "cash": 0,
+        "pnl": -35.81916584692465,
+        "pnlPct": -5.117023692417807
+      },
+      {
+        "date": "2026-12-16",
+        "totalValue": 663.4379983233788,
+        "cash": 0,
+        "pnl": -36.56200167662121,
+        "pnlPct": -5.223143096660173
+      },
+      {
+        "date": "2026-12-17",
+        "totalValue": 673.9275272386686,
+        "cash": 0,
+        "pnl": -26.07247276133137,
+        "pnlPct": -3.724638965904481
+      },
+      {
+        "date": "2026-12-18",
+        "totalValue": 687.1608097868152,
+        "cash": 0,
+        "pnl": -12.839190213184793,
+        "pnlPct": -1.8341700304549704
+      },
+      {
+        "date": "2026-12-21",
+        "totalValue": 691.0711741760138,
+        "cash": 0,
+        "pnl": -8.928825823986244,
+        "pnlPct": -1.2755465462837492
+      },
+      {
+        "date": "2026-12-22",
+        "totalValue": 693.7283720316326,
+        "cash": 0,
+        "pnl": -6.271627968367397,
+        "pnlPct": -0.8959468526239139
+      },
+      {
+        "date": "2026-12-23",
+        "totalValue": 696.9851388541181,
+        "cash": 0,
+        "pnl": -3.014861145881923,
+        "pnlPct": -0.4306944494117033
+      }
+    ]
+  },
+  "satellite": {
+    "startingCapital": 300,
+    "cash": 22.67898771806604,
+    "totalValue": 278.3662611024036,
+    "pnl": -21.633738897596402,
+    "pnlPct": -7.211246299198801,
+    "dayPnl": 1.2058805831674704,
+    "dayPnlPct": 0.4350840408388662,
+    "positions": [
+      {
+        "ticker": "TMO",
+        "sector": "Health Care",
+        "shares": 0.11445624574396125,
+        "avgCost": 690.0800170898438,
+        "currentPrice": 719.35498046875,
+        "marketValue": 82.33467042167369,
+        "weightPct": 29.577819558881437,
+        "unrealizedPnl": 3.35070240264156,
+        "unrealizedPct": 4.242256354902514,
+        "openedAt": "2026-10-20",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "CRL",
+        "sector": "Health Care",
+        "shares": 0.06212594969413036,
+        "avgCost": 339.6600036621094,
+        "currentPrice": 351.1050109863281,
+        "marketValue": 21.812732249893706,
+        "weightPct": 7.835982767275586,
+        "unrealizedPnl": 0.7110319492733675,
+        "unrealizedPct": 3.369548136613735,
+        "openedAt": "2026-10-22",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "MAR",
+        "sector": "Consumer Discretionary",
+        "shares": 0.026634058099047005,
+        "avgCost": 396.79998779296875,
+        "currentPrice": 399.2349853515625,
+        "marketValue": 10.633247795025696,
+        "weightPct": 3.819876644861787,
+        "unrealizedPnl": 0.06485386644662355,
+        "unrealizedPct": 0.6136586777981998,
+        "openedAt": "2026-10-22",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "J",
+        "sector": "Industrials",
+        "shares": 0.32678193693348356,
+        "avgCost": 154.67999267578125,
+        "currentPrice": 145.76499938964844,
+        "marketValue": 47.633368837657365,
+        "weightPct": 17.111760832299396,
+        "unrealizedPnl": -2.913258773791482,
+        "unrealizedPct": -5.763507698645412,
+        "openedAt": "2026-11-19",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "ALL",
+        "sector": "Financials",
+        "shares": 0.03772332690847972,
+        "avgCost": 268.70001220703125,
+        "currentPrice": 260.7799987792969,
+        "marketValue": 9.837489145144357,
+        "weightPct": 3.534009152612573,
+        "unrealizedPnl": -0.29876925565397283,
+        "unrealizedPct": -2.9475299843425637,
+        "openedAt": "2026-11-20",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "CVNA",
+        "sector": "Consumer Discretionary",
+        "shares": 0.5663111360426171,
+        "avgCost": 76.02999877929688,
+        "currentPrice": 81.8550033569336,
+        "marketValue": 46.3553999418373,
+        "weightPct": 16.65266464342975,
+        "unrealizedPnl": 3.298764959814895,
+        "unrealizedPct": 7.661455571695838,
+        "openedAt": "2026-12-09",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "NCLH",
+        "sector": "Consumer Discretionary",
+        "shares": 1.3852420840452095,
+        "avgCost": 18.979999542236328,
+        "currentPrice": 18.475000381469727,
+        "marketValue": 25.592348031163166,
+        "weightPct": 9.193767926404133,
+        "unrealizedPnl": -0.699546089901409,
+        "unrealizedPct": -2.660691111413482,
+        "openedAt": "2026-12-09",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      },
+      {
+        "ticker": "APP",
+        "sector": "Communication Services",
+        "shares": 0.02315548896335052,
+        "avgCost": 439.25,
+        "currentPrice": 496.125,
+        "marketValue": 11.488016961942277,
+        "weightPct": 4.126943012578719,
+        "unrealizedPnl": 1.3169684347905608,
+        "unrealizedPct": 12.94820717131474,
+        "openedAt": "2026-12-09",
+        "lastRealDividendDate": null,
+        "lastRealDividendPerShare": null,
+        "lastDividendDate": null,
+        "lastDividendPerShare": null,
+        "lastDividendUsd": null,
+        "dividendsYtd": null,
+        "dividendsAllTime": null
+      }
+    ],
+    "concentration": {
+      "positions": 8,
+      "sectors": [
+        {
+          "sector": "Health Care",
+          "weight": 0.40732337317007455
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "weight": 0.32297655911834977
+        },
+        {
+          "sector": "Industrials",
+          "weight": 0.18629542333949894
+        },
+        {
+          "sector": "Communication Services",
+          "weight": 0.0449299521633758
+        },
+        {
+          "sector": "Financials",
+          "weight": 0.03847469220870093
+        }
+      ],
+      "topSectorWeight": 0.40732337317007455,
+      "effectiveHoldings": 5.160173003009983,
+      "avgPairwiseCorrelation": 0.21033453157411058,
+      "correlationAdjustedN": 2.752051112477243,
+      "window": 60
+    },
+    "dailySnapshots": [
+      {
+        "date": "2026-10-20",
+        "totalValue": 300.3310320172845,
+        "cash": 14.960508015990484,
+        "pnl": 0.3310320172844854,
+        "pnlPct": 0.11034400576149513
+      },
+      {
+        "date": "2026-10-21",
+        "totalValue": 299.89263380916077,
+        "cash": 14.960508015990484,
+        "pnl": -0.1073661908392296,
+        "pnlPct": -0.035788730279743206
+      },
+      {
+        "date": "2026-10-22",
+        "totalValue": 295.09993517304775,
+        "cash": 14.750504314043825,
+        "pnl": -4.900064826952246,
+        "pnlPct": -1.6333549423174152
+      },
+      {
+        "date": "2026-10-23",
+        "totalValue": 296.8961330610795,
+        "cash": 14.750504314043825,
+        "pnl": -3.1038669389204756,
+        "pnlPct": -1.034622312973492
+      },
+      {
+        "date": "2026-10-26",
+        "totalValue": 297.80097246527885,
+        "cash": 14.750504314043825,
+        "pnl": -2.1990275347211536,
+        "pnlPct": -0.7330091782403845
+      },
+      {
+        "date": "2026-10-27",
+        "totalValue": 296.25612892101003,
+        "cash": 14.750504314043825,
+        "pnl": -3.7438710789899687,
+        "pnlPct": -1.2479570263299897
+      },
+      {
+        "date": "2026-10-28",
+        "totalValue": 299.4287577335419,
+        "cash": 14.750504314043825,
+        "pnl": -0.571242266458114,
+        "pnlPct": -0.19041408881937136
+      },
+      {
+        "date": "2026-10-29",
+        "totalValue": 299.4530393192567,
+        "cash": 14.750504314043825,
+        "pnl": -0.5469606807433252,
+        "pnlPct": -0.18232022691444172
+      },
+      {
+        "date": "2026-10-30",
+        "totalValue": 293.7504322319485,
+        "cash": 14.750504314043825,
+        "pnl": -6.24956776805152,
+        "pnlPct": -2.083189256017173
+      },
+      {
+        "date": "2026-11-02",
+        "totalValue": 292.3383197341222,
+        "cash": 14.750504314043825,
+        "pnl": -7.661680265877806,
+        "pnlPct": -2.553893421959269
+      },
+      {
+        "date": "2026-11-03",
+        "totalValue": 294.6563962330566,
+        "cash": 14.750504314043825,
+        "pnl": -5.3436037669433745,
+        "pnlPct": -1.7812012556477914
+      },
+      {
+        "date": "2026-11-04",
+        "totalValue": 304.7520873157296,
+        "cash": 14.750504314043825,
+        "pnl": 4.752087315729625,
+        "pnlPct": 1.5840291052432083
+      },
+      {
+        "date": "2026-11-05",
+        "totalValue": 296.8179550002301,
+        "cash": 14.750504314043825,
+        "pnl": -3.1820449997699143,
+        "pnlPct": -1.0606816665899714
+      },
+      {
+        "date": "2026-11-06",
+        "totalValue": 294.1587491394869,
+        "cash": 14.750504314043825,
+        "pnl": -5.841250860513128,
+        "pnlPct": -1.9470836201710429
+      },
+      {
+        "date": "2026-11-09",
+        "totalValue": 301.97920017387275,
+        "cash": 14.750504314043825,
+        "pnl": 1.979200173872755,
+        "pnlPct": 0.6597333912909183
+      },
+      {
+        "date": "2026-11-10",
+        "totalValue": 298.0142461077132,
+        "cash": 14.750504314043825,
+        "pnl": -1.985753892286823,
+        "pnlPct": -0.6619179640956077
+      },
+      {
+        "date": "2026-11-11",
+        "totalValue": 298.68708418683775,
+        "cash": 14.750504314043825,
+        "pnl": -1.312915813162249,
+        "pnlPct": -0.4376386043874163
+      },
+      {
+        "date": "2026-11-12",
+        "totalValue": 293.86391510369685,
+        "cash": 14.750504314043825,
+        "pnl": -6.136084896303146,
+        "pnlPct": -2.0453616321010486
+      },
+      {
+        "date": "2026-11-13",
+        "totalValue": 294.3995144204972,
+        "cash": 14.750504314043825,
+        "pnl": -5.600485579502788,
+        "pnlPct": -1.8668285265009292
+      },
+      {
+        "date": "2026-11-16",
+        "totalValue": 291.2667930704613,
+        "cash": 14.750504314043825,
+        "pnl": -8.73320692953871,
+        "pnlPct": -2.9110689765129036
+      },
+      {
+        "date": "2026-11-17",
+        "totalValue": 286.56358048514267,
+        "cash": 14.750504314043825,
+        "pnl": -13.436419514857334,
+        "pnlPct": -4.478806504952445
+      },
+      {
+        "date": "2026-11-18",
+        "totalValue": 282.9525713668847,
+        "cash": 14.750504314043825,
+        "pnl": -17.047428633115317,
+        "pnlPct": -5.682476211038439
+      },
+      {
+        "date": "2026-11-19",
+        "totalValue": 274.01552000992274,
+        "cash": 23.61238372102124,
+        "pnl": -25.98447999007726,
+        "pnlPct": -8.661493330025753
+      },
+      {
+        "date": "2026-11-20",
+        "totalValue": 269.5174382752578,
+        "cash": 13.47105719102251,
+        "pnl": -30.482561724742197,
+        "pnlPct": -10.1608539082474
+      },
+      {
+        "date": "2026-11-24",
+        "totalValue": 280.4546591353617,
+        "cash": 13.47105719102251,
+        "pnl": -19.54534086463832,
+        "pnlPct": -6.5151136215461065
+      },
+      {
+        "date": "2026-11-25",
+        "totalValue": 276.0760853363474,
+        "cash": 13.47105719102251,
+        "pnl": -23.923914663652624,
+        "pnlPct": -7.974638221217542
+      },
+      {
+        "date": "2026-11-26",
+        "totalValue": 275.9570912108519,
+        "cash": 13.47105719102251,
+        "pnl": -24.0429087891481,
+        "pnlPct": -8.014302929716033
+      },
+      {
+        "date": "2026-11-27",
+        "totalValue": 277.2017873451071,
+        "cash": 13.47105719102251,
+        "pnl": -22.798212654892893,
+        "pnlPct": -7.599404218297631
+      },
+      {
+        "date": "2026-11-30",
+        "totalValue": 277.5320308775532,
+        "cash": 13.47105719102251,
+        "pnl": -22.46796912244679,
+        "pnlPct": -7.489323040815596
+      },
+      {
+        "date": "2026-12-01",
+        "totalValue": 274.60962227215333,
+        "cash": 13.47105719102251,
+        "pnl": -25.39037772784667,
+        "pnlPct": -8.463459242615556
+      },
+      {
+        "date": "2026-12-02",
+        "totalValue": 281.06124006859045,
+        "cash": 13.47105719102251,
+        "pnl": -18.93875993140955,
+        "pnlPct": -6.3129199771365165
+      },
+      {
+        "date": "2026-12-03",
+        "totalValue": 279.3914376829221,
+        "cash": 13.47105719102251,
+        "pnl": -20.608562317077883,
+        "pnlPct": -6.869520772359294
+      },
+      {
+        "date": "2026-12-04",
+        "totalValue": 281.3404118020676,
+        "cash": 13.47105719102251,
+        "pnl": -18.659588197932408,
+        "pnlPct": -6.219862732644136
+      },
+      {
+        "date": "2026-12-07",
+        "totalValue": 279.99629822106755,
+        "cash": 13.47105719102251,
+        "pnl": -20.003701778932452,
+        "pnlPct": -6.667900592977484
+      },
+      {
+        "date": "2026-12-08",
+        "totalValue": 282.1831082713697,
+        "cash": 13.47105719102251,
+        "pnl": -17.81689172863031,
+        "pnlPct": -5.938963909543437
+      },
+      {
+        "date": "2026-12-09",
+        "totalValue": 275.17282846398865,
+        "cash": 13.755800580213815,
+        "pnl": -24.82717153601135,
+        "pnlPct": -8.275723845337115
+      },
+      {
+        "date": "2026-12-10",
+        "totalValue": 269.48081302004164,
+        "cash": 13.755800580213815,
+        "pnl": -30.519186979958363,
+        "pnlPct": -10.173062326652788
+      },
+      {
+        "date": "2026-12-11",
+        "totalValue": 271.3630203275132,
+        "cash": 13.755800580213815,
+        "pnl": -28.636979672486802,
+        "pnlPct": -9.545659890828933
+      },
+      {
+        "date": "2026-12-14",
+        "totalValue": 270.3759734191713,
+        "cash": 13.755800580213815,
+        "pnl": -29.624026580828684,
+        "pnlPct": -9.874675526942895
+      },
+      {
+        "date": "2026-12-15",
+        "totalValue": 265.09403369243233,
+        "cash": 13.755800580213815,
+        "pnl": -34.90596630756767,
+        "pnlPct": -11.635322102522554
+      },
+      {
+        "date": "2026-12-16",
+        "totalValue": 270.152906047077,
+        "cash": 13.755800580213815,
+        "pnl": -29.84709395292299,
+        "pnlPct": -9.949031317640996
+      },
+      {
+        "date": "2026-12-17",
+        "totalValue": 272.7561387639246,
+        "cash": 13.755800580213815,
+        "pnl": -27.243861236075418,
+        "pnlPct": -9.081287078691807
+      },
+      {
+        "date": "2026-12-18",
+        "totalValue": 278.7467837004313,
+        "cash": 13.755800580213815,
+        "pnl": -21.25321629956869,
+        "pnlPct": -7.084405433189564
+      },
+      {
+        "date": "2026-12-21",
+        "totalValue": 279.42663968556985,
+        "cash": 22.67898771806604,
+        "pnl": -20.573360314430147,
+        "pnlPct": -6.857786771476716
+      },
+      {
+        "date": "2026-12-22",
+        "totalValue": 277.1603805192361,
+        "cash": 22.67898771806604,
+        "pnl": -22.839619480763872,
+        "pnlPct": -7.613206493587957
+      },
+      {
+        "date": "2026-12-23",
+        "totalValue": 278.3662611024036,
+        "cash": 22.67898771806604,
+        "pnl": -21.633738897596402,
+        "pnlPct": -7.211246299198801
+      }
+    ],
+    "signals": [
+      {
+        "ticker": "MPWR",
+        "sector": "Information Technology",
+        "score": 71,
+        "signal": "BUY",
+        "lastClose": 1430.2950439453125,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (1358.38) por encima de SMA50 (1304.33).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 10.1%.",
+          "RSI 53: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 1358.3832580566407,
+          "smaSlow": 1304.3305053710938,
+          "smaTrend": 1350.1398977661133,
+          "momentum": 0.10082814532876654,
+          "rsi": 53.28241000149637,
+          "volatility": 0.05921600929347411
+        }
+      },
+      {
+        "ticker": "MOS",
+        "sector": "Materials",
+        "score": 70,
+        "signal": "BUY",
+        "lastClose": 22.389999389648438,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (20.98) por encima de SMA50 (20.12).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 11.1%.",
+          "RSI 57: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 20.982925987243654,
+          "smaSlow": 20.123624687194823,
+          "smaTrend": 22.202737636566162,
+          "momentum": 0.11061505749577612,
+          "rsi": 57.14285714285714,
+          "volatility": 0.022137838620282492
+        }
+      },
+      {
+        "ticker": "APP",
+        "sector": "Communication Services",
+        "score": 67,
+        "signal": "BUY",
+        "lastClose": 496.125,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (429.99) por encima de SMA50 (361.87).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 14.5%.",
+          "RSI 71: sobrecompra, riesgo de corrección."
+        ],
+        "metrics": {
+          "smaFast": 429.9877471923828,
+          "smaSlow": 361.86769927978514,
+          "smaTrend": 403.8046755218506,
+          "momentum": 0.1447805491952818,
+          "rsi": 70.86008163107478,
+          "volatility": 0.03894766903077662
+        }
+      },
+      {
+        "ticker": "GNRC",
+        "sector": "Industrials",
+        "score": 67,
+        "signal": "BUY",
+        "lastClose": 223.4199981689453,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (218.09) por encima de SMA50 (203.92).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 5.0%.",
+          "RSI 47: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 218.09149932861328,
+          "smaSlow": 203.9175991821289,
+          "smaTrend": 220.0142002105713,
+          "momentum": 0.05049842892150462,
+          "rsi": 46.60628596580767,
+          "volatility": 0.038904092046637084
+        }
+      },
+      {
+        "ticker": "HWM",
+        "sector": "Industrials",
+        "score": 64,
+        "signal": "BUY",
+        "lastClose": 247.69000244140625,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (230.14) por encima de SMA50 (218.69).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 8.2%.",
+          "RSI 68: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 230.14099884033203,
+          "smaSlow": 218.68959686279297,
+          "smaTrend": 246.36492309570312,
+          "momentum": 0.08156852706274667,
+          "rsi": 67.56756976742292,
+          "volatility": 0.021651477150119662
+        }
+      },
+      {
+        "ticker": "ANET",
+        "sector": "Information Technology",
+        "score": 61,
+        "signal": "BUY",
+        "lastClose": 230.7899932861328,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (196.49) por encima de SMA50 (188.11).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 19.2%.",
+          "RSI 74: sobrecompra, riesgo de corrección."
+        ],
+        "metrics": {
+          "smaFast": 196.48999938964843,
+          "smaSlow": 188.1085998535156,
+          "smaTrend": 174.9016500854492,
+          "momentum": 0.1919739650155882,
+          "rsi": 74.05397422268824,
+          "volatility": 0.0367960360768601
+        }
+      },
+      {
+        "ticker": "CSCO",
+        "sector": "Information Technology",
+        "score": 60,
+        "signal": "HOLD",
+        "lastClose": 131.61000061035156,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (113.19) por encima de SMA50 (106.97).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 12.5%.",
+          "RSI 87: sobrecompra, riesgo de corrección.",
+          "Compra bloqueada por sobrecompra extrema (RSI 87 >= 80): se espera una corrección antes de entrar."
+        ],
+        "metrics": {
+          "smaFast": 113.18900032043457,
+          "smaSlow": 106.97040008544921,
+          "smaTrend": 105.6377780532837,
+          "momentum": 0.12477564488139099,
+          "rsi": 87.4410563370947,
+          "volatility": 0.02649712510716135
+        }
+      },
+      {
+        "ticker": "COHR",
+        "sector": "Information Technology",
+        "score": 60,
+        "signal": "BUY",
+        "lastClose": 259.36248779296875,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (249.59) por encima de SMA50 (232.53).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: 12.5%.",
+          "RSI 50: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 249.59162521362305,
+          "smaSlow": 232.5260501098633,
+          "smaTrend": 296.79186332702636,
+          "momentum": 0.12521686678077548,
+          "rsi": 49.596172990993914,
+          "volatility": 0.06459362598582896
+        }
+      },
+      {
+        "ticker": "FTNT",
+        "sector": "Information Technology",
+        "score": 58,
+        "signal": "BUY",
+        "lastClose": 197.94500732421875,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (166.86) por encima de SMA50 (155.46).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 7.3%.",
+          "RSI 74: sobrecompra, riesgo de corrección."
+        ],
+        "metrics": {
+          "smaFast": 166.86325073242188,
+          "smaSlow": 155.45630065917967,
+          "smaTrend": 140.6352250289917,
+          "momentum": 0.07252389435785267,
+          "rsi": 73.71385381376496,
+          "volatility": 0.04202642515043488
+        }
+      },
+      {
+        "ticker": "NCLH",
+        "sector": "Consumer Discretionary",
+        "score": 58,
+        "signal": "BUY",
+        "lastClose": 18.475000381469727,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (18.36) por encima de SMA50 (17.45).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 1.8%.",
+          "RSI 45: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 18.35674991607666,
+          "smaSlow": 17.454099922180177,
+          "smaTrend": 17.920374984741212,
+          "momentum": 0.01790637849973523,
+          "rsi": 44.988870260656796,
+          "volatility": 0.03363012308266485
+        }
+      },
+      {
+        "ticker": "TKO",
+        "sector": "Communication Services",
+        "score": 58,
+        "signal": "BUY",
+        "lastClose": 224.22999572753906,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (208.37) por encima de SMA50 (193.02).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 6.6%.",
+          "RSI 70: sobrecompra, riesgo de corrección."
+        ],
+        "metrics": {
+          "smaFast": 208.3666961669922,
+          "smaSlow": 193.0235272216797,
+          "smaTrend": 190.5053254699707,
+          "momentum": 0.06634528816560786,
+          "rsi": 70.1857730555244,
+          "volatility": 0.018186899112782734
+        }
+      },
+      {
+        "ticker": "CVNA",
+        "sector": "Consumer Discretionary",
+        "score": 55,
+        "signal": "BUY",
+        "lastClose": 81.8550033569336,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (74.80) por encima de SMA50 (69.72).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 5.6%.",
+          "RSI 70: sobrecompra, riesgo de corrección."
+        ],
+        "metrics": {
+          "smaFast": 74.80375061035156,
+          "smaSlow": 69.72369995117188,
+          "smaTrend": 68.60395492553711,
+          "momentum": 0.05619359170236895,
+          "rsi": 70.36053385822733,
+          "volatility": 0.022776316682288533
+        }
+      },
+      {
+        "ticker": "MSI",
+        "sector": "Information Technology",
+        "score": 55,
+        "signal": "BUY",
+        "lastClose": 565.614990234375,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (550.57) por encima de SMA50 (517.94).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 2.5%.",
+          "RSI 55: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 550.5654937744141,
+          "smaSlow": 517.9421142578125,
+          "smaTrend": 455.70378631591797,
+          "momentum": 0.02467775353295177,
+          "rsi": 54.6498414869149,
+          "volatility": 0.01178979308569163
+        }
+      },
+      {
+        "ticker": "GE",
+        "sector": "Industrials",
+        "score": 54,
+        "signal": "BUY",
+        "lastClose": 355.2900085449219,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (335.02) por encima de SMA50 (322.83).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 6.1%.",
+          "RSI 58: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 335.01800231933595,
+          "smaSlow": 322.8260009765625,
+          "smaTrend": 324.16088928222655,
+          "momentum": 0.06148611518997879,
+          "rsi": 58.14086175519692,
+          "volatility": 0.021721824250487826
+        }
+      },
+      {
+        "ticker": "CASY",
+        "sector": "Consumer Staples",
+        "score": 53,
+        "signal": "BUY",
+        "lastClose": 791.5,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (731.06) por encima de SMA50 (705.51).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 9.9%.",
+          "RSI 77: sobrecompra, riesgo de corrección."
+        ],
+        "metrics": {
+          "smaFast": 731.0570007324219,
+          "smaSlow": 705.5126025390625,
+          "smaTrend": 752.3068557739258,
+          "momentum": 0.09854267869535045,
+          "rsi": 76.54896147797321,
+          "volatility": 0.018958490621431696
+        }
+      },
+      {
+        "ticker": "CRL",
+        "sector": "Health Care",
+        "score": 32,
+        "signal": "HOLD",
+        "lastClose": 351.1050109863281,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (341.67) por encima de SMA50 (337.62).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 2.8%.",
+          "RSI 43: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 341.66875,
+          "smaSlow": 337.62089904785154,
+          "smaTrend": 248.683974609375,
+          "momentum": 0.027554240620594046,
+          "rsi": 42.76686934581682,
+          "volatility": 0.024640139865983932
+        }
+      },
+      {
+        "ticker": "ALL",
+        "sector": "Financials",
+        "score": 14,
+        "signal": "HOLD",
+        "lastClose": 260.7799987792969,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (260.72) por encima de SMA50 (258.23).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: -2.2%.",
+          "RSI 45: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 260.7191444396973,
+          "smaSlow": 258.2309259033203,
+          "smaTrend": 237.06157455444335,
+          "momentum": -0.022307246886201462,
+          "rsi": 44.52477776934213,
+          "volatility": 0.015753941137346694
+        }
+      },
+      {
+        "ticker": "MAR",
+        "sector": "Consumer Discretionary",
+        "score": 12,
+        "signal": "HOLD",
+        "lastClose": 399.2349853515625,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (415.20) por encima de SMA50 (409.69).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: -7.6%.",
+          "RSI 27: sobreventa, posible rebote."
+        ],
+        "metrics": {
+          "smaFast": 415.19725036621094,
+          "smaSlow": 409.68909118652346,
+          "smaTrend": 369.9613801574707,
+          "momentum": -0.07603742568628179,
+          "rsi": 26.900487362060076,
+          "volatility": 0.011138140433819355
+        }
+      },
+      {
+        "ticker": "TMO",
+        "sector": "Health Care",
+        "score": 11,
+        "signal": "HOLD",
+        "lastClose": 719.35498046875,
+        "reasons": [
+          "Tendencia de corto plazo alcista: SMA20 (694.46) por encima de SMA50 (692.60).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: 0.8%.",
+          "RSI 56: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 694.4598205566406,
+          "smaSlow": 692.6013781738282,
+          "smaTrend": 576.1377308654785,
+          "momentum": 0.00799293219430821,
+          "rsi": 56.11614338870632,
+          "volatility": 0.019696723169030185
+        }
+      },
+      {
+        "ticker": "J",
+        "sector": "Industrials",
+        "score": -4,
+        "signal": "HOLD",
+        "lastClose": 145.76499938964844,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (148.40) por debajo de SMA50 (149.85).",
+          "Precio por encima de la media de 200 días: contexto de fondo alcista.",
+          "Momentum 10d: -4.5%.",
+          "RSI 38: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 148.3967025756836,
+          "smaSlow": 149.8515197753906,
+          "smaTrend": 135.67052417755127,
+          "momentum": -0.04541583298750408,
+          "rsi": 37.985460583858334,
+          "volatility": 0.019608878228555393
+        }
+      },
+      {
+        "ticker": "NWSA",
+        "sector": "Communication Services",
+        "score": -59,
+        "signal": "SELL",
+        "lastClose": 26.575000762939453,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (26.14) por debajo de SMA50 (27.49).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -1.8%.",
+          "RSI 58: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 26.14275007247925,
+          "smaSlow": 27.490299911499022,
+          "smaTrend": 27.17330739021301,
+          "momentum": -0.017923086200106814,
+          "rsi": 58.14572253441566,
+          "volatility": 0.012235550995100418
+        }
+      },
+      {
+        "ticker": "SNDK",
+        "sector": "Information Technology",
+        "score": -59,
+        "signal": "SELL",
+        "lastClose": 86.48500061035156,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (89.34) por debajo de SMA50 (117.09).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -3.5%.",
+          "RSI 47: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 89.34025001525879,
+          "smaSlow": 117.0863247680664,
+          "smaTrend": 162.141071434021,
+          "momentum": -0.03476560175019676,
+          "rsi": 47.29004515351468,
+          "volatility": 0.07373661533845352
+        }
+      },
+      {
+        "ticker": "CDNS",
+        "sector": "Information Technology",
+        "score": -60,
+        "signal": "SELL",
+        "lastClose": 275.94000244140625,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (304.35) por debajo de SMA50 (315.03).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -10.1%.",
+          "RSI 39: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 304.35350341796874,
+          "smaSlow": 315.0322021484375,
+          "smaTrend": 329.5205012512207,
+          "momentum": -0.10117263048401873,
+          "rsi": 38.50862192958624,
+          "volatility": 0.04111495611135898
+        }
+      },
+      {
+        "ticker": "LRCX",
+        "sector": "Information Technology",
+        "score": -60,
+        "signal": "SELL",
+        "lastClose": 179.35499572753906,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (190.66) por debajo de SMA50 (216.97).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -5.1%.",
+          "RSI 41: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 190.65726013183593,
+          "smaSlow": 216.96519256591796,
+          "smaTrend": 278.51054374694826,
+          "momentum": -0.050881120977156795,
+          "rsi": 41.35334730336083,
+          "volatility": 0.04873465584251635
+        }
+      },
+      {
+        "ticker": "LEN",
+        "sector": "Consumer Discretionary",
+        "score": -60,
+        "signal": "SELL",
+        "lastClose": 62.86000061035156,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (75.72) por debajo de SMA50 (80.33).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -17.6%.",
+          "RSI 15: sobreventa, posible rebote."
+        ],
+        "metrics": {
+          "smaFast": 75.72499942779541,
+          "smaSlow": 80.33239982604981,
+          "smaTrend": 84.50603952407837,
+          "momentum": -0.17636267214746165,
+          "rsi": 15.442116567807645,
+          "volatility": 0.025094120524869108
+        }
+      },
+      {
+        "ticker": "NVR",
+        "sector": "Consumer Discretionary",
+        "score": -60,
+        "signal": "SELL",
+        "lastClose": 4812.4248046875,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (5419.62) por debajo de SMA50 (5715.74).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -11.7%.",
+          "RSI 17: sobreventa, posible rebote."
+        ],
+        "metrics": {
+          "smaFast": 5419.62373046875,
+          "smaSlow": 5715.73609375,
+          "smaTrend": 6188.877080078125,
+          "momentum": -0.11739114081843191,
+          "rsi": 16.828183705576834,
+          "volatility": 0.02362848599646601
+        }
+      },
+      {
+        "ticker": "CRM",
+        "sector": "Information Technology",
+        "score": -60,
+        "signal": "SELL",
+        "lastClose": 153.876708984375,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (175.25) por debajo de SMA50 (204.12).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -15.9%.",
+          "RSI 12: sobreventa, posible rebote."
+        ],
+        "metrics": {
+          "smaFast": 175.24670944213867,
+          "smaSlow": 204.12405944824218,
+          "smaTrend": 195.21394187927245,
+          "momentum": -0.1585244047568386,
+          "rsi": 12.119044892210454,
+          "volatility": 0.022518545587825286
+        }
+      },
+      {
+        "ticker": "AMAT",
+        "sector": "Information Technology",
+        "score": -61,
+        "signal": "SELL",
+        "lastClose": 298.8450012207031,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (317.80) por debajo de SMA50 (355.78).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -5.5%.",
+          "RSI 41: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 317.7997512817383,
+          "smaSlow": 355.78376037597656,
+          "smaTrend": 442.3240914916992,
+          "momentum": -0.0554238681063437,
+          "rsi": 41.392688434385384,
+          "volatility": 0.046276423850647994
+        }
+      },
+      {
+        "ticker": "LYB",
+        "sector": "Materials",
+        "score": -61,
+        "signal": "SELL",
+        "lastClose": 46.77000045776367,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (51.58) por debajo de SMA50 (57.89).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -11.8%.",
+          "RSI 19: sobreventa, posible rebote."
+        ],
+        "metrics": {
+          "smaFast": 51.58176765441895,
+          "smaSlow": 57.8903247833252,
+          "smaTrend": 62.58679727554321,
+          "momentum": -0.11821267627331701,
+          "rsi": 18.798036936725595,
+          "volatility": 0.023455163934271373
+        }
+      },
+      {
+        "ticker": "ADBE",
+        "sector": "Information Technology",
+        "score": -62,
+        "signal": "SELL",
+        "lastClose": 204.47000122070312,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (214.15) por debajo de SMA50 (232.03).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -7.3%.",
+          "RSI 34: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 214.14699935913086,
+          "smaSlow": 232.02599914550783,
+          "smaTrend": 241.10364967346192,
+          "momentum": -0.07303472879055663,
+          "rsi": 33.8157473062826,
+          "volatility": 0.022293556795653188
+        }
+      },
+      {
+        "ticker": "DOW",
+        "sector": "Materials",
+        "score": -62,
+        "signal": "SELL",
+        "lastClose": 25.725000381469727,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (27.60) por debajo de SMA50 (29.82).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -9.3%.",
+          "RSI 23: sobreventa, posible rebote."
+        ],
+        "metrics": {
+          "smaFast": 27.60128746032715,
+          "smaSlow": 29.81794403076172,
+          "smaTrend": 31.75462242126465,
+          "momentum": -0.09291255896235932,
+          "rsi": 22.98670283919124,
+          "volatility": 0.01997712772627955
+        }
+      },
+      {
+        "ticker": "EXPE",
+        "sector": "Consumer Discretionary",
+        "score": -64,
+        "signal": "SELL",
+        "lastClose": 233.25,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (244.93) por debajo de SMA50 (261.29).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -7.4%.",
+          "RSI 37: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 244.92850036621093,
+          "smaSlow": 261.28952850341796,
+          "smaTrend": 260.6118125152588,
+          "momentum": -0.07352238207303163,
+          "rsi": 36.59833748370234,
+          "volatility": 0.024992712030150042
+        }
+      },
+      {
+        "ticker": "PFG",
+        "sector": "Financials",
+        "score": -64,
+        "signal": "SELL",
+        "lastClose": 97.74500274658203,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (102.39) por debajo de SMA50 (106.97).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -9.8%.",
+          "RSI 34: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 102.38863792419434,
+          "smaSlow": 106.96652648925782,
+          "smaTrend": 104.53124671936035,
+          "momentum": -0.09837653865198505,
+          "rsi": 33.76493746225641,
+          "volatility": 0.031262953193895555
+        }
+      },
+      {
+        "ticker": "EBAY",
+        "sector": "Consumer Discretionary",
+        "score": -65,
+        "signal": "SELL",
+        "lastClose": 98.73500061035156,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (105.90) por debajo de SMA50 (114.38).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -8.7%.",
+          "RSI 32: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 105.90153579711914,
+          "smaSlow": 114.3805158996582,
+          "smaTrend": 107.61047229766845,
+          "momentum": -0.08705502341832566,
+          "rsi": 32.16809131692537,
+          "volatility": 0.020953169683691163
+        }
+      },
+      {
+        "ticker": "NOW",
+        "sector": "Information Technology",
+        "score": -65,
+        "signal": "SELL",
+        "lastClose": 78.4800033569336,
+        "reasons": [
+          "Tendencia de corto plazo bajista: SMA20 (83.81) por debajo de SMA50 (105.49).",
+          "Precio por debajo de la media de 200 días: contexto de fondo bajista.",
+          "Momentum 10d: -8.9%.",
+          "RSI 30: zona neutral."
+        ],
+        "metrics": {
+          "smaFast": 83.81100006103516,
+          "smaSlow": 105.49240036010742,
+          "smaTrend": 110.70940017700195,
+          "momentum": -0.08924213734964549,
+          "rsi": 30.041424274245344,
+          "volatility": 0.024602324053221276
+        }
+      }
+    ],
+    "trades": []
+  },
+  "macro": {
+    "vix": 15.859999656677246,
+    "vixClass": {
+      "level": "CALMA",
+      "note": "Dentro del rango histórico normal."
+    },
+    "vixTrend10d": -4.869999885559082,
+    "yield10y": 5.0279998779296875,
+    "yield3m": 4.335000038146973,
+    "yieldSpread": 0.6929998397827148,
+    "inverted": false,
+    "creditSpreadProxy20d": 0.005061622022877527,
+    "creditStress": false,
+    "dxy": 106.3740005493164,
+    "dxyTrend10d": 1.7239990234375,
+    "errors": []
+  },
+  "warnings": []
+}
