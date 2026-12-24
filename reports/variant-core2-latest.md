@@ -1,10 +1,10 @@
-# Cartera paralela — Core v2 (screen cuantitativo) — 2026-12-23
+# Cartera paralela — Core v2 (screen cuantitativo) — 2026-12-24
 
 > 🧪 **Experimento en vivo, no validado por backtest** (no hay dataset point-in-time gratuito para fundamentals-cache.json (503 empresas, foto del 2026-10-20), así que no se puede correr validate.js con el mismo rigor que el S&P 500). Compra única en partes iguales y buy & hold (igual que el core real), pero elegido con un criterio cuantitativo objetivo (paga dividendo real >= 2%, es rentable, ranking por quality score) en vez de curación cualitativa a mano — ver lib/coreScreen.js. Capital ficticio independiente — simulación 100% educativa, no es asesoría financiera real.
 
 - Capital inicial: $700.00
-- Valor hoy: **$624.84**
-- P&L: $-75.16 (-10.74%)
+- Valor hoy: **$632.63**
+- P&L: $-67.37 (-9.62%)
 
 ## Movimientos de hoy
 
@@ -25,4 +25,4 @@ _Sin movimientos hoy._
 | APA | 1.3550 | $51.66 |
 | DVN | 1.3489 | $51.63 |
 
-_Generado automáticamente el 2026-12-23T20:01:57.276Z. Simulación 100% educativa, no es asesoría financiera real._
+_Generado automáticamente el 2026-12-24T20:02:02.437Z. Simulación 100% educativa, no es asesoría financiera real._
