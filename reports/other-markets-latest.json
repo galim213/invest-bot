@@ -1,30 +1,22 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T20:02:02.605Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T20:01:56.013Z",
   "otherMarkets": [
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
       "category": "Cripto",
-      "lastClose": 48247.08984375,
-      "momentum1m": -0.08555202021383618,
-      "momentum3m": -0.4066416427794136
+      "lastClose": 49457.48828125,
+      "momentum1m": 0.09037376196226538,
+      "momentum3m": -0.3899724461469318
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "category": "Cripto",
-      "lastClose": 1527.1800537109375,
-      "momentum1m": -0.05200325560245278,
-      "momentum3m": -0.35999205429273334
-    },
-    {
-      "ticker": "SCHD",
-      "name": "Dividendo de calidad EEUU (ETF)",
-      "category": "ETF — dividendos",
-      "lastClose": 34.81999969482422,
-      "momentum1m": -0.0020062968199703398,
-      "momentum3m": 0.04847939339764447
+      "lastClose": 1576.43994140625,
+      "momentum1m": 0.11618193783322245,
+      "momentum3m": -0.338763101267657
     },
     {
       "ticker": "VYM",
@@ -35,12 +27,12 @@
       "momentum3m": 0.022450587958871716
     },
     {
-      "ticker": "VWO",
-      "name": "Mercados emergentes (ETF)",
-      "category": "ETF — internacional",
-      "lastClose": 52.529998779296875,
-      "momentum1m": -0.006430871183219257,
-      "momentum3m": -0.12682847552306722
+      "ticker": "SCHD",
+      "name": "Dividendo de calidad EEUU (ETF)",
+      "category": "ETF — dividendos",
+      "lastClose": 34.81999969482422,
+      "momentum1m": -0.0020062968199703398,
+      "momentum3m": 0.04847939339764447
     },
     {
       "ticker": "VXUS",
@@ -57,6 +49,14 @@
       "lastClose": 66.48999786376953,
       "momentum1m": 0.014649765029080882,
       "momentum3m": -0.07447102932686732
+    },
+    {
+      "ticker": "VWO",
+      "name": "Mercados emergentes (ETF)",
+      "category": "ETF — internacional",
+      "lastClose": 52.529998779296875,
+      "momentum1m": -0.006430871183219257,
+      "momentum3m": -0.12682847552306722
     },
     {
       "ticker": "VTI",
@@ -86,17 +86,17 @@
       "ticker": "EURUSD=X",
       "name": "EUR/USD",
       "category": "Forex",
-      "lastClose": 1.0710078477859497,
-      "momentum1m": -0.02300524249232015,
-      "momentum3m": -0.05870188928799981
+      "lastClose": 1.0715816020965576,
+      "momentum1m": -0.023178366799697557,
+      "momentum3m": -0.05775831652882392
     },
     {
       "ticker": "USDCLP=X",
       "name": "USD/CLP",
       "category": "Forex — relevante para Chile",
-      "lastClose": 1012.9600219726562,
-      "momentum1m": -0.01897247196656677,
-      "momentum3m": 0.054013875281240895
+      "lastClose": 1012.9299926757812,
+      "momentum1m": -0.023267761320100437,
+      "momentum3m": 0.04722666598685061
     },
     {
       "ticker": "DBC",
@@ -107,14 +107,6 @@
       "momentum3m": -0.13243408449659969
     },
     {
-      "ticker": "NG=F",
-      "name": "Gas natural (futuro)",
-      "category": "Materias primas — energía",
-      "lastClose": 3.125,
-      "momentum1m": -0.05958469965428947,
-      "momentum3m": -0.022215299430152758
-    },
-    {
       "ticker": "CL=F",
       "name": "Petróleo WTI (futuro)",
       "category": "Materias primas — energía",
@@ -123,12 +115,20 @@
       "momentum3m": -0.12422901095112399
     },
     {
+      "ticker": "NG=F",
+      "name": "Gas natural (futuro)",
+      "category": "Materias primas — energía",
+      "lastClose": 3.444000005722046,
+      "momentum1m": 0.03641289592695251,
+      "momentum3m": 0.07759696459439451
+    },
+    {
       "ticker": "SI=F",
       "name": "Plata (futuro)",
       "category": "Materias primas — metales",
-      "lastClose": 42.75299835205078,
-      "momentum1m": 0.048895979209711865,
-      "momentum3m": -0.3345319242853433
+      "lastClose": 42.42399978637695,
+      "momentum1m": 0.0408243752052529,
+      "momentum3m": -0.33965292283166726
     },
     {
       "ticker": "GC=F",
@@ -142,9 +142,9 @@
       "ticker": "HG=F",
       "name": "Cobre (futuro)",
       "category": "Materias primas — metales",
-      "lastClose": 5.513500213623047,
-      "momentum1m": 0.028158511425151286,
-      "momentum3m": -0.17653643515238884
+      "lastClose": 5.454999923706055,
+      "momentum1m": 0.01724936684030504,
+      "momentum3m": -0.1852736901470721
     },
     {
       "ticker": "VNQ",
@@ -155,20 +155,20 @@
       "momentum3m": 0.07748107723129191
     },
     {
-      "ticker": "IEF",
-      "name": "Bonos del Tesoro EEUU 7-10 años (ETF)",
-      "category": "Renta fija",
-      "lastClose": 90.7300033569336,
-      "momentum1m": -0.009930118275596977,
-      "momentum3m": 0.008111148410373263
-    },
-    {
       "ticker": "TLT",
       "name": "Bonos del Tesoro EEUU 20+ años (ETF)",
       "category": "Renta fija",
       "lastClose": 79.66999816894531,
       "momentum1m": -0.02233402555571045,
       "momentum3m": 0.004412487083556202
+    },
+    {
+      "ticker": "IEF",
+      "name": "Bonos del Tesoro EEUU 7-10 años (ETF)",
+      "category": "Renta fija",
+      "lastClose": 90.7300033569336,
+      "momentum1m": -0.009930118275596977,
+      "momentum3m": 0.008111148410373263
     }
   ],
   "techniques": [

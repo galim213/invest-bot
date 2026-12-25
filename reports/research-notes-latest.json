@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T20:02:02.366Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T20:01:55.798Z",
   "notes": [
     {
       "ticker": "APP",
@@ -100,7 +100,7 @@
       "why": "No presta plata, solo procesa transacciones — negocio de infraestructura con márgenes altísimos y casi sin riesgo crediticio directo, a diferencia de un banco tradicional.",
       "currentPrice": 447.41,
       "nextEarningsDate": "2027-01-26",
-      "analystTarget": 460.55157,
+      "analystTarget": 462.65683,
       "analystRecommendation": "strong_buy",
       "qualityScore": 73.34558823529412,
       "secFundamentals": {
@@ -136,9 +136,9 @@
       ],
       "sellTriggers": [],
       "priceContext": {
-        "pctOfRange": 99.94141006444895,
+        "pctOfRange": 99.91539212495933,
         "low": 293.89,
-        "high": 447.5
+        "high": 447.54
       }
     },
     {
@@ -453,50 +453,6 @@
       }
     },
     {
-      "ticker": "CVNA",
-      "sector": "Consumer Cyclical",
-      "why": null,
-      "currentPrice": 80.65,
-      "nextEarningsDate": "2027-02-17",
-      "analystTarget": 82.45455,
-      "analystRecommendation": "buy",
-      "qualityScore": 51.19485294117648,
-      "secFundamentals": {
-        "ticker": "CVNA",
-        "cik": 1690820,
-        "entityName": "CARVANA CO.",
-        "fiscalYear": 2025,
-        "filedDate": "2026-02-18",
-        "resultsArePartial": false,
-        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
-        "revenue": 20322000000,
-        "netIncome": 1407000000,
-        "eps": null,
-        "totalAssets": 15195000000,
-        "totalLiabilities": 9542000000,
-        "stockholdersEquity": 4352000000,
-        "longTermDebt": 4874000000,
-        "debtToEquityPct": 111.99448529411764,
-        "netMarginPct": 6.923531148509005,
-        "source": "SEC EDGAR (10-K más reciente)"
-      },
-      "yahooDataAvailable": true,
-      "verdict": "POSITIVO",
-      "bull": [
-        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.",
-        "Los analistas se pusieron más optimistas: 16 → 17 recomendaciones de compra en los últimos meses."
-      ],
-      "bear": [
-        "6 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
-      ],
-      "sellTriggers": [],
-      "priceContext": {
-        "pctOfRange": 61.019713846297265,
-        "low": 54.464,
-        "high": 97.378
-      }
-    },
-    {
       "ticker": "JNJ",
       "sector": "Healthcare",
       "why": "Más de 60 años aumentando el dividendo, diversificada entre farmacéutica y dispositivos médicos — la demanda de salud es mucho menos sensible a recesiones que casi cualquier otro sector.",
@@ -688,7 +644,7 @@
       "why": null,
       "currentPrice": 403.45,
       "nextEarningsDate": "2027-02-09",
-      "analystTarget": 426.65384,
+      "analystTarget": 428.19232,
       "analystRecommendation": "buy",
       "qualityScore": 54.90196078431372,
       "secFundamentals": {
@@ -733,7 +689,7 @@
       "why": null,
       "currentPrice": 18.45,
       "nextEarningsDate": "2027-03-01",
-      "analystTarget": 19.625,
+      "analystTarget": 19.70833,
       "analystRecommendation": "buy",
       "qualityScore": 32.20588235294118,
       "secFundamentals": {
@@ -814,6 +770,50 @@
         "pctOfRange": 81.28472993998663,
         "low": 191.13,
         "high": 281.11
+      }
+    },
+    {
+      "ticker": "CVNA",
+      "sector": "Consumer Cyclical",
+      "why": null,
+      "currentPrice": 80.65,
+      "nextEarningsDate": "2027-02-17",
+      "analystTarget": 82.45455,
+      "analystRecommendation": "buy",
+      "qualityScore": 51.19485294117648,
+      "secFundamentals": {
+        "ticker": "CVNA",
+        "cik": 1690820,
+        "entityName": "CARVANA CO.",
+        "fiscalYear": 2025,
+        "filedDate": "2026-02-18",
+        "resultsArePartial": false,
+        "resultsPeriodLabel": "10-K FY (2025-01-01 a 2025-12-31)",
+        "revenue": 20322000000,
+        "netIncome": 1407000000,
+        "eps": null,
+        "totalAssets": 15195000000,
+        "totalLiabilities": 9542000000,
+        "stockholdersEquity": 4352000000,
+        "longTermDebt": 4874000000,
+        "debtToEquityPct": 111.99448529411764,
+        "netMarginPct": 6.923531148509005,
+        "source": "SEC EDGAR (10-K más reciente)"
+      },
+      "yahooDataAvailable": true,
+      "verdict": "CAUTELA",
+      "bull": [
+        "Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres."
+      ],
+      "bear": [
+        "Los analistas se pusieron más cautos: recomendaciones de compra bajaron de 16 a 17.",
+        "6 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite."
+      ],
+      "sellTriggers": [],
+      "priceContext": {
+        "pctOfRange": 61.019713846297265,
+        "low": 54.464,
+        "high": 97.378
       }
     }
   ]

@@ -1,6 +1,4 @@
-> 🚨 **Alerta activa:** JNJ (core, posición abierta) tiene un sellTrigger en research-notes (payout ratio >100% haría insostenible el dividendo). Email de alerta enviado a Gmail.
-
-# Reporte diario de inversión (simulado) — 2026-12-24
+# Reporte diario de inversión (simulado) — 2026-12-25
 
 > ⚠️ **Simulación educativa con dinero ficticio.** No es asesoría financiera real ni una recomendación de inversión. No constituye asesoría financiera.
 
@@ -298,21 +296,20 @@ _No se ejecutaron movimientos hoy._
   - RSI 20: sobreventa, posible rebote.
 
 ---
-_Generado automáticamente el 2026-12-24T20:02:00.156Z. Fuente de datos: Yahoo Finance (público, retrasado). No constituye asesoría financiera._
+_Generado automáticamente el 2026-12-25T20:01:53.913Z. Fuente de datos: Yahoo Finance (público, retrasado). No constituye asesoría financiera._
 ## Análisis cualitativo de cierre (agente con búsqueda web)
 
-No se encontró cobertura periodística indexada del cierre del 2026-12-24 (las búsquedas devolvieron sobre todo notas de 2025). Lo último verificable de 2026 es el 21-dic: S&P 500 +0,66% a 7.349,16 y Nasdaq +0,52% a 25.017,28 (cuarta suba seguida), con Microsoft arriba y semiconductores débiles. Hoy el portfolio combinado subió de $975,35 a $983,42 (+0,8%), con régimen ALCISTA y VIX en 14,82.
+**Hoy (25-dic-2026) Wall Street estuvo cerrada por Navidad**, así que no hubo sesión ni movimiento de precios: los valores del bot son los del cierre del 24-dic. El último cierre (sesión acortada de Nochebuena) fue positivo: S&P 500 7.430,93 (+0,71%), Nasdaq 25.187,15 (+0,63%), Dow 50.539,15 (+0,86%), con ~+1,8% semanal en el S&P y apertura de la "ventana" del Santa Claus rally con volumen bajo. Los mercados reabren el lunes 28-dic.
 
 ### Core (largo plazo)
-- **MSFT**: el 21-dic subió ~1,5–2,6% con Citigroup reiterando compra (objetivo $650). Refuerza el caso alcista de research-notes (consenso strong_buy, objetivo de analistas $635); sigue siendo la posición con mayor pérdida del core (-12,4%).
-- **JPM**: un reporte la lista como top pick 2027 (objetivo $1.000 según esa fuente, dato no verificado). Es consistente con el veredicto neutral solo de forma débil; sin evidencia fechada hoy.
-- **CVX**: subió ~1,2% el 21-dic; sin noticia específica de hoy.
+No se encontró noticia específica y relevante de hoy para los tickers del core (feriado). Nota del paso de alertas: JNJ tiene un gatillo de venta activo en research-notes (payout ratio por encima del 100% haría insostenible el dividendo); se vigila, sin acción en un core buy & hold.
 
 ### Satellite (técnico)
-Sin noticias relevantes encontradas para las posiciones o señales destacadas.
+Sin trades hoy y sin noticias relevantes de hoy para las posiciones o señales destacadas.
 
 ### Fuentes
-- [Honolulu Star-Advertiser — Wall Street rises for 4th day](https://www.staradvertiser.com/2026/12/21/breaking-news/wall-street-rises-for-4th-day-offsetting-chip-weakness/)
-- [Stock Market Today (TheStreet)](https://pro.thestreet.com/stock-market-today/companies-are-issuing-stock-at-the-fastest-pace-since-1993-the-last-two-times-the-sp-500-went-nowhere-for-a-year)
+- [S&P 500 Closed for Christmas at 7,430.93 After 1.8% Weekly Gain](https://bbntimes.com/global-economy/s-p-500-closed-for-christmas-at-7-430-93-after-1-8-weekly-gain-what-to-expect-on-monday-when-wall-street-reopens)
+- [Stock Market Today December 25 2026: Wall Street Shut for Christmas](https://vufine.com/stock-market-today-december-25-2026/)
+- [Dow and S&P 500 closed at record highs on Christmas Eve](https://seekingalpha.com/news/4535076-wall-street-dow-sp500-nasdaq)
 
 ⚠️ Este análisis cualitativo es generado por un agente con búsqueda web, no está validado por backtest, y sigue siendo parte de una simulación 100% educativa — no es asesoría financiera real.

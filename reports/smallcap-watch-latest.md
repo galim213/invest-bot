@@ -1,4 +1,4 @@
-# Seguimiento S&P SmallCap 600 (candidatos, sin operar) — 2026-12-24
+# Seguimiento S&P SmallCap 600 (candidatos, sin operar) — 2026-12-25
 
 > 🔭 **Solo seguimiento — el satellite NO compra ni vende nada de esta lista todavía.** El motor técnico puntúa estas 600 empresas igual que el S&P 500, pero no hay dataset gratuito de membresía histórica para validar esto con `validate.js` (a diferencia del S&P 500). Hasta tener esa validación o un track record real en papel, esto es contexto — ver GRADUATION_CRITERIA.md. No es asesoría financiera real.
 
@@ -55,4 +55,4 @@ _602 empresas evaluadas hoy._
 | MBC | Industrials | -63 | SELL | $5.17 | Tendencia de corto plazo bajista: SMA20 (5.93) por debajo de SMA50 (6.41). |
 
 ---
-_Generado automáticamente el 2026-12-24T20:02:02.398Z. Mismo motor que lib/strategy.js, sin tilt fundamental (apagado en producción). No genera trades._
+_Generado automáticamente el 2026-12-25T20:01:55.820Z. Mismo motor que lib/strategy.js, sin tilt fundamental (apagado en producción). No genera trades._

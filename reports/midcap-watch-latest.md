@@ -1,4 +1,4 @@
-# Seguimiento S&P MidCap 400 (candidatos, sin operar) — 2026-12-24
+# Seguimiento S&P MidCap 400 (candidatos, sin operar) — 2026-12-25
 
 > 🔭 **Solo seguimiento — el satellite NO compra ni vende nada de esta lista todavía.** El motor técnico puntúa estas 400 empresas igual que el S&P 500, pero no hay dataset gratuito de membresía histórica para validar esto con `validate.js` (a diferencia del S&P 500). Hasta tener esa validación o un track record real en papel, esto es contexto para ir viendo qué aparecería si algún día se habilita — ver GRADUATION_CRITERIA.md. No es asesoría financiera real.
 
@@ -52,7 +52,7 @@ _400 empresas evaluadas hoy._
 | ARWR | Health Care | -53 | SELL | $44.27 | Tendencia de corto plazo bajista: SMA20 (48.01) por debajo de SMA50 (51.21). |
 | OVV | Energy | -51 | SELL | $58.15 | Tendencia de corto plazo bajista: SMA20 (58.60) por debajo de SMA50 (62.69). |
 | MUR | Energy | -51 | SELL | $29.39 | Tendencia de corto plazo bajista: SMA20 (30.02) por debajo de SMA50 (34.73). |
-| KTOS | Industrials | -51 | SELL | $33.60 | Tendencia de corto plazo bajista: SMA20 (32.21) por debajo de SMA50 (34.55). |
+| KTOS | Industrials | -51 | SELL | $33.61 | Tendencia de corto plazo bajista: SMA20 (32.21) por debajo de SMA50 (34.55). |
 
 ---
-_Generado automáticamente el 2026-12-24T20:02:02.386Z. Mismo motor que lib/strategy.js, sin tilt fundamental (apagado en producción). No genera trades._
+_Generado automáticamente el 2026-12-25T20:01:55.812Z. Mismo motor que lib/strategy.js, sin tilt fundamental (apagado en producción). No genera trades._

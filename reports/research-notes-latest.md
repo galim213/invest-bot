@@ -1,4 +1,4 @@
-# Research notes — core y posiciones actuales — 2026-12-24
+# Research notes — core y posiciones actuales — 2026-12-25
 
 > 📊 **Veredicto sintetizado, no solo datos.** Cada flag sale de una regla objetiva sobre datos reales (tendencia de analistas, historial de resultados, insiders, valuación) — no es una opinión libre. Es apoyo para decidir, no una recomendación de compra/venta. No es asesoría financiera real.
 
@@ -36,7 +36,7 @@ Datos oficiales SEC (10-K FY2026): Ingresos $331.8B | Utilidad neta $133.7B | Ma
 
 _No presta plata, solo procesa transacciones — negocio de infraestructura con márgenes altísimos y casi sin riesgo crediticio directo, a diferencia de un banco tradicional._
 
-Precio: $447.41 | Precio objetivo analistas: $460.55 | Consenso: strong_buy | Próximos resultados: 2027-01-26 | Percentil de calidad: 73/100
+Precio: $447.41 | Precio objetivo analistas: $462.66 | Consenso: strong_buy | Próximos resultados: 2027-01-26 | Percentil de calidad: 73/100
 Datos oficiales SEC (10-K FY2026): Ingresos $45.9B | Utilidad neta $23.5B | Margen neto 51.2% | Deuda/equity 54%
 
 **Caso alcista:**
@@ -146,19 +146,6 @@ Datos oficiales SEC (10-K FY2018): Ingresos $15.0B | Utilidad neta $0.4B | Marge
 **Caso bajista / riesgos:**
 - ⚠️ Percentil de calidad fundamental 25/100 — por debajo de la mayoría del universo.
 
-## CVNA — 🟢 POSITIVO
-
-
-Precio: $80.65 | Precio objetivo analistas: $82.45 | Consenso: buy | Próximos resultados: 2027-02-17 | Percentil de calidad: 51/100
-Datos oficiales SEC (10-K FY2025): Ingresos $20.3B | Utilidad neta $1.4B | Margen neto 6.9% | Deuda/equity 112%
-
-**Caso alcista:**
-- ✅ Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.
-- ✅ Los analistas se pusieron más optimistas: 16 → 17 recomendaciones de compra en los últimos meses.
-
-**Caso bajista / riesgos:**
-- ⚠️ 6 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite.
-
 ## JNJ — ⚪ NEUTRAL
 
 _Más de 60 años aumentando el dividendo, diversificada entre farmacéutica y dispositivos médicos — la demanda de salud es mucho menos sensible a recesiones que casi cualquier otro sector._
@@ -228,7 +215,7 @@ Datos oficiales SEC (10-K FY2025): Ingresos $4.0B | Utilidad neta $-0.1B | Marge
 ## MAR — ⚪ NEUTRAL
 
 
-Precio: $403.45 | Precio objetivo analistas: $426.65 | Consenso: buy | Próximos resultados: 2027-02-09 | Percentil de calidad: 55/100
+Precio: $403.45 | Precio objetivo analistas: $428.19 | Consenso: buy | Próximos resultados: 2027-02-09 | Percentil de calidad: 55/100
 Datos oficiales SEC (10-K FY2025): Ingresos $26.2B | Utilidad neta $2.6B | Margen neto 9.9% | Deuda/equity -0%
 
 **Caso alcista:**
@@ -242,7 +229,7 @@ Datos oficiales SEC (10-K FY2025): Ingresos $26.2B | Utilidad neta $2.6B | Marge
 ## NCLH — ⚪ NEUTRAL
 
 
-Precio: $18.45 | Precio objetivo analistas: $19.63 | Consenso: buy | Próximos resultados: 2027-03-01 | Percentil de calidad: 32/100
+Precio: $18.45 | Precio objetivo analistas: $19.71 | Consenso: buy | Próximos resultados: 2027-03-01 | Percentil de calidad: 32/100
 Datos oficiales SEC (10-K FY2017): Ingresos $5.4B | Utilidad neta $0.4B | Margen neto 7.8% | Deuda/equity 49%
 
 **Caso alcista:**
@@ -266,5 +253,18 @@ Datos oficiales SEC (10-K FY2025): Ingresos $67.7B | Utilidad neta $10.3B | Marg
 - ⚠️ P/E futuro (9.1) más alto que el actual (6.0) — el mercado espera que las ganancias se achiquen.
 - ⚠️ 4 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite.
 
+## CVNA — 🟡 CAUTELA
+
+
+Precio: $80.65 | Precio objetivo analistas: $82.45 | Consenso: buy | Próximos resultados: 2027-02-17 | Percentil de calidad: 51/100
+Datos oficiales SEC (10-K FY2025): Ingresos $20.3B | Utilidad neta $1.4B | Margen neto 6.9% | Deuda/equity 112%
+
+**Caso alcista:**
+- ✅ Le ganó a las expectativas de ganancias en 3/4 de los últimos trimestres.
+
+**Caso bajista / riesgos:**
+- ⚠️ Los analistas se pusieron más cautos: recomendaciones de compra bajaron de 16 a 17.
+- ⚠️ 6 ventas de insiders registradas sin compras — señal débil por sí sola (puede ser solo diversificación personal), pero vale la pena vigilar si se repite.
+
 ---
-_Generado automáticamente el 2026-12-24T20:02:02.366Z. Reglas de síntesis en lib/researchNote.js — totalmente auditables, no son una "opinión de IA". No es asesoría financiera real._
+_Generado automáticamente el 2026-12-25T20:01:55.798Z. Reglas de síntesis en lib/researchNote.js — totalmente auditables, no son una "opinión de IA". No es asesoría financiera real._
