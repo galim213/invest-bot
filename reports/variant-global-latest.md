@@ -1,10 +1,10 @@
-# Cartera paralela — Internacional (ADRs) — 2026-12-25
+# Cartera paralela — Internacional (ADRs) — 2026-12-28
 
 > 🧪 **Experimento en vivo, no validado por backtest** (no hay dataset point-in-time gratuito para empresas internacionales en bolsas de EEUU, así que no se puede correr validate.js con el mismo rigor que el S&P 500). Mismo motor técnico y mismos umbrales que el satellite de producción, aplicados sobre empresas internacionales en bolsas de EEUU en vez de S&P 500. Capital ficticio independiente — simulación 100% educativa, no es asesoría financiera real.
 
 - Capital inicial: $300.00
-- Valor hoy: **$267.21**
-- P&L: $-32.79 (-10.93%)
+- Valor hoy: **$265.16**
+- P&L: $-34.84 (-11.61%)
 
 ## Movimientos de hoy
 
@@ -29,4 +29,4 @@ _Sin movimientos hoy._
 | BEP | 0.4653 | $33.69 |
 | LBTYA | 1.2690 | $11.81 |
 
-_Generado automáticamente el 2026-12-25T20:01:55.849Z. Simulación 100% educativa, no es asesoría financiera real._
+_Generado automáticamente el 2026-12-28T20:02:14.490Z. Simulación 100% educativa, no es asesoría financiera real._
