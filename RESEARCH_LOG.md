@@ -602,3 +602,9 @@ Sigue sin sentido estadístico (N=4 en CAUTELA, pocos días de origen). Se reeva
 **Estado revisado:** `npm test`: 193/193 en verde. `node track-record.js`: 464 entradas (sin verdicts nuevos), 21 tickers únicos; 110 evaluables (30+ días), de pocos días de origen, muy correlacionadas. CAUTELA N=16 +3.77% (68.8% win), POSITIVO N=69 +1.42% (56.5%), NEUTRAL N=25 -0.41% (44.0%). Sin sentido estadístico; se reevaluará ~mediados de enero 2027.
 
 **Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
+
+## 2026-12-29
+
+**Estado revisado:** `npm test`: 193/193 en verde. `node track-record.js`: 482 entradas, 21 tickers únicos; 110 evaluables (30+ días), de pocos días de origen, muy correlacionadas. CAUTELA N=16 +3.69% (68.8% win), POSITIVO N=69 +1.61% (62.3%), NEUTRAL N=25 -0.14% (52.0%). Sin sentido estadístico; se reevaluará ~mediados de enero 2027. Todos los archivos de `lib/` ya tienen su test.
+
+**Decisión:** sin mejora genuina hoy; no se investigó una idea nueva con fuente real y no se inventó ninguna. Sin cambios de código, sin `validate.js`, sin impacto en dashboard ni reportes.
