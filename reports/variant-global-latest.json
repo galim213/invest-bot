@@ -1,18 +1,40 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T20:02:00.997Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T20:02:00.933Z",
   "name": "global",
   "label": "Internacional (ADRs)",
   "universeLabel": "empresas internacionales en bolsas de EEUU",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-12-30",
-    "totalValue": 266.6976143929074,
-    "cash": 13.103381624391215,
-    "pnl": -33.30238560709262,
-    "pnlPct": -11.100795202364205
+    "date": "2026-12-31",
+    "totalValue": 263.44340357342406,
+    "cash": 16.518821168727328,
+    "pnl": -36.556596426575936,
+    "pnlPct": -12.18553214219198
   },
-  "trades": [],
+  "trades": [
+    {
+      "date": "2026-12-31",
+      "action": "SELL",
+      "ticker": "ENTX",
+      "shares": 4.566677455122664,
+      "price": 2.9800000190734863,
+      "usdAmount": 13.601894553916315,
+      "fee": 0.0068043494516839996,
+      "realizedPnl": -2.084642243122656,
+      "reason": "Stop-loss: precio -13.2% desde el precio de entrada (umbral -12%)."
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "ticker": "DCBO",
+      "shares": 0.2606929777969353,
+      "price": 39.05500030517578,
+      "usdAmount": 10.18136432741649,
+      "fee": 0.005090682163708246,
+      "reason": "Señal técnica de compra (score 66): Tendencia de corto plazo alcista: SMA20 (36.57) por encima de SMA50 (32.23). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 13.9%. RSI 74: sobrecompra, riesgo de corrección."
+    }
+  ],
   "positions": [
     {
       "ticker": "GMAB",
@@ -84,12 +106,6 @@
       "openedAt": "2026-12-03"
     },
     {
-      "ticker": "ENTX",
-      "shares": 4.566677455122664,
-      "avgCost": 3.434999942779541,
-      "openedAt": "2026-12-10"
-    },
-    {
       "ticker": "BEP",
       "shares": 0.4653121730417705,
       "avgCost": 33.69499969482422,
@@ -100,6 +116,12 @@
       "shares": 1.2689875835744235,
       "avgCost": 11.8149995803833,
       "openedAt": "2026-12-17"
+    },
+    {
+      "ticker": "DCBO",
+      "shares": 0.2606929777969353,
+      "avgCost": 39.05500030517578,
+      "openedAt": "2026-12-31"
     }
   ],
   "dailySnapshots": [
@@ -431,6 +453,13 @@
       "cash": 13.103381624391215,
       "pnl": -33.30238560709262,
       "pnlPct": -11.100795202364205
+    },
+    {
+      "date": "2026-12-31",
+      "totalValue": 263.44340357342406,
+      "cash": 16.518821168727328,
+      "pnl": -36.556596426575936,
+      "pnlPct": -12.18553214219198
     }
   ]
 }

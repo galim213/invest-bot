@@ -1,14 +1,15 @@
-# Cartera paralela — Internacional (ADRs) — 2026-12-30
+# Cartera paralela — Internacional (ADRs) — 2026-12-31
 
 > 🧪 **Experimento en vivo, no validado por backtest** (no hay dataset point-in-time gratuito para empresas internacionales en bolsas de EEUU, así que no se puede correr validate.js con el mismo rigor que el S&P 500). Mismo motor técnico y mismos umbrales que el satellite de producción, aplicados sobre empresas internacionales en bolsas de EEUU en vez de S&P 500. Capital ficticio independiente — simulación 100% educativa, no es asesoría financiera real.
 
 - Capital inicial: $300.00
-- Valor hoy: **$266.70**
-- P&L: $-33.30 (-11.10%)
+- Valor hoy: **$263.44**
+- P&L: $-36.56 (-12.19%)
 
 ## Movimientos de hoy
 
-_Sin movimientos hoy._
+- **SELL ENTX**: 4.5667 shares @ $2.98 ($13.60). Stop-loss: precio -13.2% desde el precio de entrada (umbral -12%).
+- **BUY DCBO**: 0.2607 shares @ $39.06 ($10.18). Señal técnica de compra (score 66): Tendencia de corto plazo alcista: SMA20 (36.57) por encima de SMA50 (32.23). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 13.9%. RSI 74: sobrecompra, riesgo de corrección.
 
 ## Posiciones abiertas
 
@@ -25,8 +26,8 @@ _Sin movimientos hoy._
 | DMRA | 0.4554 | $26.07 |
 | ALC | 0.2648 | $78.59 |
 | BN | 0.2984 | $43.66 |
-| ENTX | 4.5667 | $3.43 |
 | BEP | 0.4653 | $33.69 |
 | LBTYA | 1.2690 | $11.81 |
+| DCBO | 0.2607 | $39.06 |
 
-_Generado automáticamente el 2026-12-30T20:02:00.997Z. Simulación 100% educativa, no es asesoría financiera real._
+_Generado automáticamente el 2026-12-31T20:02:00.933Z. Simulación 100% educativa, no es asesoría financiera real._
