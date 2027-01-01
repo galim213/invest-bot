@@ -1,10 +1,10 @@
-# Cartera paralela — Mid + Small cap — 2026-12-31
+# Cartera paralela — Mid + Small cap — 2027-01-01
 
 > 🧪 **Experimento en vivo, no validado por backtest** (no hay dataset point-in-time gratuito para S&P MidCap 400 + SmallCap 600, así que no se puede correr validate.js con el mismo rigor que el S&P 500). Mismo motor técnico y mismos umbrales que el satellite de producción, aplicados sobre S&P MidCap 400 + SmallCap 600 en vez de S&P 500. Capital ficticio independiente — simulación 100% educativa, no es asesoría financiera real.
 
 - Capital inicial: $300.00
-- Valor hoy: **$239.00**
-- P&L: $-61.00 (-20.33%)
+- Valor hoy: **$240.30**
+- P&L: $-59.70 (-19.90%)
 
 ## Movimientos de hoy
 
@@ -28,4 +28,4 @@ _Sin movimientos hoy._
 | HRI | 0.1093 | $151.68 |
 | ALSN | 0.0861 | $129.68 |
 
-_Generado automáticamente el 2026-12-31T20:02:00.924Z. Simulación 100% educativa, no es asesoría financiera real._
+_Generado automáticamente el 2027-01-01T20:02:00.378Z. Simulación 100% educativa, no es asesoría financiera real._

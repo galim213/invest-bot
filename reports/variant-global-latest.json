@@ -1,40 +1,18 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T20:02:00.933Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T20:02:00.387Z",
   "name": "global",
   "label": "Internacional (ADRs)",
   "universeLabel": "empresas internacionales en bolsas de EEUU",
   "startingCapital": 300,
   "snapshot": {
-    "date": "2026-12-31",
-    "totalValue": 263.44340357342406,
+    "date": "2027-01-01",
+    "totalValue": 264.5194533377026,
     "cash": 16.518821168727328,
-    "pnl": -36.556596426575936,
-    "pnlPct": -12.18553214219198
+    "pnl": -35.4805466622974,
+    "pnlPct": -11.826848887432465
   },
-  "trades": [
-    {
-      "date": "2026-12-31",
-      "action": "SELL",
-      "ticker": "ENTX",
-      "shares": 4.566677455122664,
-      "price": 2.9800000190734863,
-      "usdAmount": 13.601894553916315,
-      "fee": 0.0068043494516839996,
-      "realizedPnl": -2.084642243122656,
-      "reason": "Stop-loss: precio -13.2% desde el precio de entrada (umbral -12%)."
-    },
-    {
-      "date": "2026-12-31",
-      "action": "BUY",
-      "ticker": "DCBO",
-      "shares": 0.2606929777969353,
-      "price": 39.05500030517578,
-      "usdAmount": 10.18136432741649,
-      "fee": 0.005090682163708246,
-      "reason": "Señal técnica de compra (score 66): Tendencia de corto plazo alcista: SMA20 (36.57) por encima de SMA50 (32.23). Precio por encima de la media de 200 días: contexto de fondo alcista. Momentum 10d: 13.9%. RSI 74: sobrecompra, riesgo de corrección."
-    }
-  ],
+  "trades": [],
   "positions": [
     {
       "ticker": "GMAB",
@@ -460,6 +438,13 @@
       "cash": 16.518821168727328,
       "pnl": -36.556596426575936,
       "pnlPct": -12.18553214219198
+    },
+    {
+      "date": "2027-01-01",
+      "totalValue": 264.5194533377026,
+      "cash": 16.518821168727328,
+      "pnl": -35.4805466622974,
+      "pnlPct": -11.826848887432465
     }
   ]
 }
